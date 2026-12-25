@@ -4,7 +4,7 @@ title_en: Authentication, MFA, SSO and Federation
 summary_th: รู้จักปัจจัยยืนยันตัวตน เลือก MFA ที่ทนต่อ phishing แยก SSO กับ federation และเข้าใจบทบาทของ Kerberos, RADIUS, SAML และ OAuth
 minutes: 14
 level: beginner
-quiz: [cc-d3-008, cc-d3-012, cc-d3-017, cc-d3-018, cc-d3-019, cc-d3-020, cc-d3-025, cc-d3-026, cc-d3-027]
+quiz: [cc-d3-008, cc-d3-012, cc-d3-017, cc-d3-018, cc-d3-019, cc-d3-020, cc-d3-025, cc-d3-026, cc-d3-027, cc-d3-033, cc-d3-034, cc-d3-035, cc-d3-036, cc-d3-037]
 sources:
   - { name: "NIST SP 800-63B-4: Authentication and Authenticator Management", url: "https://pages.nist.gov/800-63-4/sp800-63b.html" }
 ---

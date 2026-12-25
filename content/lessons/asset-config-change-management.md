@@ -4,7 +4,7 @@ title_en: Asset, Configuration and Change Management
 summary_th: ทำทะเบียนสินทรัพย์ วางแผนก่อน end-of-life ใช้ baseline ป้องกันการตั้งค่าเพี้ยน และเปลี่ยนระบบอย่างปลอดภัยด้วย change และ patch management
 minutes: 12
 level: beginner
-quiz: [cc-d5-005, cc-d5-013, cc-d5-020, cc-d5-021]
+quiz: [cc-d5-005, cc-d5-013, cc-d5-020, cc-d5-021, cc-d5-049, cc-d5-050]
 sources:
   - { name: "NIST SP 800-40 Rev. 4: Enterprise Patch Management", url: "https://csrc.nist.gov/pubs/sp/800/40/r4/final" }
   - { name: "NIST SP 800-128: Security-Focused Configuration Management", url: "https://csrc.nist.gov/pubs/sp/800/128/upd1/final" }

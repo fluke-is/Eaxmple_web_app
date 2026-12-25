@@ -1552,5 +1552,758 @@
    "url": null,
    "license": "original"
   }
+ },
+ {
+  "id": "cc-d1-034",
+  "topics": [
+   "cc-d1-security-principles",
+   "security-fundamentals"
+  ],
+  "type": "multiple",
+  "difficulty": 3,
+  "stem_en": "Ransomware encrypts a clinic's files, and the attacker also threatens to publish patient records copied before the encryption. Which TWO CIA principles are affected? (Choose two.)",
+  "stem_th": "Ransomware เข้ารหัสไฟล์ของคลินิก และผู้โจมตียังขู่จะเผยแพร่ประวัติคนไข้ที่คัดลอกไปก่อนหน้า หลัก CIA ใดได้รับผลกระทบ (เลือกสองข้อ)",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Availability",
+    "th": "ความพร้อมใช้งาน (Availability)",
+    "why_th": "ถูก คลินิกเปิดไฟล์ไม่ได้"
+   },
+   {
+    "key": "B",
+    "en": "Non-repudiation",
+    "th": "การปฏิเสธความรับผิดไม่ได้ (Non-repudiation)",
+    "why_th": "ผิด ไม่อยู่ใน CIA triad"
+   },
+   {
+    "key": "C",
+    "en": "Authentication",
+    "th": "การยืนยันตัวตน (Authentication)",
+    "why_th": "ผิด ไม่อยู่ใน CIA triad"
+   },
+   {
+    "key": "D",
+    "en": "Confidentiality",
+    "th": "การรักษาความลับ (Confidentiality)",
+    "why_th": "ถูก ประวัติคนไข้ถูกคัดลอกไปแล้ว"
+   },
+   {
+    "key": "E",
+    "en": "Accounting",
+    "th": "การบันทึกการใช้งาน (Accounting)",
+    "why_th": "ผิด อยู่ใน AAA ไม่ใช่ CIA"
+   }
+  ],
+  "answer": [
+   "A",
+   "D"
+  ],
+  "explanation_th": "แบบนี้เรียกว่า **double extortion** backup ช่วยเรื่อง availability ได้ แต่ช่วยเรื่องข้อมูลที่ถูกขโมยไปแล้วไม่ได้",
+  "lesson": "cia-triad-aaa",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d1-035",
+  "topics": [
+   "cc-d1-security-principles",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "A bank wants proof that a transfer order was approved by a specific manager and was not changed afterward. Which mechanism BEST provides this?",
+  "stem_th": "ธนาคารต้องการหลักฐานว่าคำสั่งโอนได้รับอนุมัติจากผู้จัดการคนหนึ่งจริง และไม่ถูกแก้หลังจากนั้น กลไกใดเหมาะที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "A digital signature",
+    "th": "ลายเซ็นดิจิทัล",
+    "why_th": "ถูก ให้ทั้ง non-repudiation และ integrity"
+   },
+   {
+    "key": "B",
+    "en": "A shared password",
+    "th": "รหัสผ่านร่วม",
+    "why_th": "ผิด หลายคนใช้ได้ จึงระบุตัวไม่ได้"
+   },
+   {
+    "key": "C",
+    "en": "Disk encryption",
+    "th": "การเข้ารหัสดิสก์",
+    "why_th": "ผิด ให้ความลับ ไม่ได้พิสูจน์ผู้อนุมัติ"
+   },
+   {
+    "key": "D",
+    "en": "A daily backup",
+    "th": "การสำรองข้อมูลรายวัน",
+    "why_th": "ผิด ช่วยเรื่องการกู้คืน"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "ต้องการสองอย่าง คือ **ใครอนุมัติ** และ **ไม่ถูกแก้** ลายเซ็นดิจิทัลตอบได้ทั้งคู่",
+  "lesson": "cia-triad-aaa",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d1-036",
+  "topics": [
+   "cc-d1-security-principles",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "After logging in, a user tries to open a payroll file and is denied. Which statement BEST explains this result?",
+  "stem_th": "ผู้ใช้ล็อกอินแล้วพยายามเปิดไฟล์เงินเดือน แต่ถูกปฏิเสธ ข้อความใดอธิบายได้ดีที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Authorization succeeded, but authentication failed",
+    "th": "มีสิทธิ์ แต่ยืนยันตัวตนไม่ผ่าน",
+    "why_th": "ผิด ล็อกอินได้แล้ว"
+   },
+   {
+    "key": "B",
+    "en": "Identification failed before the login",
+    "th": "อ้างตัวตนไม่สำเร็จก่อนล็อกอิน",
+    "why_th": "ผิด ผ่านขั้นนี้มาแล้ว"
+   },
+   {
+    "key": "C",
+    "en": "Accounting blocked the access to the file",
+    "th": "Accounting ปิดกั้นการเข้าถึง",
+    "why_th": "ผิด accounting บันทึก ไม่ได้ปิดกั้น"
+   },
+   {
+    "key": "D",
+    "en": "Authentication succeeded, but authorization failed",
+    "th": "ยืนยันตัวตนผ่าน แต่ไม่มีสิทธิ์",
+    "why_th": "ถูก ระบบรู้ว่าเป็นใคร แต่ไม่อนุญาตให้เปิด"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "ล็อกอินได้ = authentication ผ่าน เปิดไฟล์ไม่ได้ = **authorization** ไม่ผ่าน",
+  "lesson": "cia-triad-aaa",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d1-037",
+  "topics": [
+   "cc-d1-security-principles",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "A flood is expected to damage a warehouse about once every 10 years, with a loss of $400,000 each time. What is the expected average loss per year?",
+  "stem_th": "คาดว่าน้ำท่วมจะทำโกดังเสียหายราว 10 ปีต่อครั้ง ครั้งละ $400,000 ความเสียหายเฉลี่ยที่คาดต่อปีคือเท่าใด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "$4,000",
+    "th": "$4,000",
+    "why_th": "ผิด หารมากเกินไปสิบเท่า"
+   },
+   {
+    "key": "B",
+    "en": "$40,000",
+    "th": "$40,000",
+    "why_th": "ถูก 400,000 คูณ 0.1"
+   },
+   {
+    "key": "C",
+    "en": "$400,000",
+    "th": "$400,000",
+    "why_th": "ผิด เป็นความเสียหายต่อครั้ง"
+   },
+   {
+    "key": "D",
+    "en": "$4,000,000",
+    "th": "$4,000,000",
+    "why_th": "ผิด คูณ 10 แทนที่จะหาร"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "ความเสียหายต่อครั้ง (SLE) คูณจำนวนครั้งต่อปี (ARO) ได้ความเสียหายต่อปี (ALE): 400,000 x 0.1 = **40,000**",
+  "lesson": "risk-management",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d1-038",
+  "topics": [
+   "cc-d1-security-principles",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "A risk remains above the organization's risk tolerance after controls are applied. What should happen NEXT?",
+  "stem_th": "ความเสี่ยงหนึ่งยังสูงกว่าระดับที่องค์กรทนได้ แม้ใส่ control แล้ว ควรทำอะไรต่อ",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Close the risk because controls are in place",
+    "th": "ปิดรายการเพราะมี control แล้ว",
+    "why_th": "ผิด ความเสี่ยงยังสูงเกินไป"
+   },
+   {
+    "key": "B",
+    "en": "Delete the risk from the risk register",
+    "th": "ลบออกจาก risk register",
+    "why_th": "ผิด ซ่อนความเสี่ยงไม่ใช่การจัดการ"
+   },
+   {
+    "key": "C",
+    "en": "Apply further treatment or ask management to decide",
+    "th": "จัดการเพิ่ม หรือให้ผู้บริหารตัดสินใจ",
+    "why_th": "ถูก residual risk ต้องอยู่ในระดับที่รับได้ หรือมีผู้มีอำนาจรับไว้"
+   },
+   {
+    "key": "D",
+    "en": "Let the help desk accept the risk",
+    "th": "ให้ help desk ยอมรับความเสี่ยง",
+    "why_th": "ผิด ไม่มีอำนาจรับความเสี่ยง"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "เทียบ **residual risk** กับ **risk tolerance** ถ้าเกินต้องลด โอน เลี่ยง หรือให้ผู้มีอำนาจยอมรับอย่างเป็นทางการ",
+  "lesson": "risk-management",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d1-039",
+  "topics": [
+   "cc-d1-security-principles",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "A company rates risks as high, medium or low based on expert opinion. Which type of risk assessment is this?",
+  "stem_th": "บริษัทให้ระดับความเสี่ยงเป็นสูง กลาง ต่ำ จากความเห็นผู้เชี่ยวชาญ นี่คือการประเมินแบบใด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Qualitative",
+    "th": "เชิงคุณภาพ (Qualitative)",
+    "why_th": "ถูก ใช้ระดับและดุลยพินิจ"
+   },
+   {
+    "key": "B",
+    "en": "Quantitative",
+    "th": "เชิงปริมาณ (Quantitative)",
+    "why_th": "ผิด ใช้ตัวเลข เช่น เงินและความถี่"
+   },
+   {
+    "key": "C",
+    "en": "Residual",
+    "th": "คงเหลือ (Residual)",
+    "why_th": "ผิด เป็นชนิดของความเสี่ยง ไม่ใช่วิธีประเมิน"
+   },
+   {
+    "key": "D",
+    "en": "Automated",
+    "th": "อัตโนมัติ (Automated)",
+    "why_th": "ผิด โจทย์บอกว่าใช้ความเห็นคน"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "**Quali**tative = คุณภาพ ใช้คำ, **quanti**tative = ปริมาณ ใช้ตัวเลข",
+  "lesson": "risk-management",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d1-040",
+  "topics": [
+   "cc-d1-security-principles",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "Who should formally accept a significant business risk?",
+  "stem_th": "ใครควรเป็นผู้ยอมรับความเสี่ยงสำคัญของธุรกิจอย่างเป็นทางการ",
+  "choices": [
+   {
+    "key": "A",
+    "en": "The analyst who found the risk",
+    "th": "นักวิเคราะห์ที่พบความเสี่ยง",
+    "why_th": "ผิด มีหน้าที่ให้ข้อมูล ไม่ใช่ตัดสินใจแทน"
+   },
+   {
+    "key": "B",
+    "en": "The vendor who sold the system",
+    "th": "ผู้ขายระบบ",
+    "why_th": "ผิด ไม่ได้รับผลทางธุรกิจ"
+   },
+   {
+    "key": "C",
+    "en": "Any employee who uses the system",
+    "th": "พนักงานคนใดก็ได้ที่ใช้ระบบ",
+    "why_th": "ผิด ไม่มีอำนาจ"
+   },
+   {
+    "key": "D",
+    "en": "The risk owner with proper authority",
+    "th": "เจ้าของความเสี่ยงที่มีอำนาจ",
+    "why_th": "ถูก รับผิดชอบผลทางธุรกิจได้"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "ทีมความปลอดภัย **แนะนำ** ส่วนฝ่ายธุรกิจที่เป็นเจ้าของความเสี่ยง **ตัดสินใจ** และต้องมีบันทึก",
+  "lesson": "risk-management",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d1-041",
+  "topics": [
+   "cc-d1-security-principles",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "A badge reader, a guard and a written visitor procedure protect one entrance. Which control type does the written procedure represent?",
+  "stem_th": "ทางเข้าหนึ่งมีเครื่องอ่านบัตร ยาม และขั้นตอนรับผู้มาเยือนเป็นลายลักษณ์อักษร ตัวขั้นตอนนี้เป็น control ประเภทใด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Physical",
+    "th": "Physical",
+    "why_th": "ผิด ยามและเครื่องอ่านบัตรต่างหากที่เป็น physical"
+   },
+   {
+    "key": "B",
+    "en": "Administrative",
+    "th": "Administrative",
+    "why_th": "ถูก เป็นกระบวนการที่เขียนไว้ให้คนทำตาม"
+   },
+   {
+    "key": "C",
+    "en": "Technical",
+    "th": "Technical",
+    "why_th": "ผิด ไม่ได้ทำงานด้วยเทคโนโลยี"
+   },
+   {
+    "key": "D",
+    "en": "Corrective",
+    "th": "Corrective",
+    "why_th": "ผิด เป็นหน้าที่ของ control ไม่ใช่ประเภท"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "อ่านให้ดีว่าโจทย์ถามถึง **ชิ้นไหน** ทางเข้าเดียวมี control หลายประเภทได้",
+  "lesson": "security-controls",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d1-042",
+  "topics": [
+   "cc-d1-security-principles",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "A small company cannot afford two people to separate payment duties. The owner reviews every payment record weekly instead. What is this review?",
+  "stem_th": "บริษัทเล็กจ้างสองคนมาแบ่งหน้าที่จ่ายเงินไม่ไหว เจ้าของจึงตรวจบันทึกการจ่ายทุกสัปดาห์แทน การตรวจนี้คืออะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "A deterrent control",
+    "th": "Deterrent control",
+    "why_th": "ไม่ใช่คำตอบที่ดีที่สุด อาจทำให้ไม่กล้า แต่จุดสำคัญคือใช้แทน"
+   },
+   {
+    "key": "B",
+    "en": "A physical control",
+    "th": "Physical control",
+    "why_th": "ผิด เป็นกระบวนการ"
+   },
+   {
+    "key": "C",
+    "en": "A compensating control",
+    "th": "Compensating control",
+    "why_th": "ถูก ใช้แทน separation of duties ที่ทำไม่ได้"
+   },
+   {
+    "key": "D",
+    "en": "A risk transfer",
+    "th": "การโอนความเสี่ยง",
+    "why_th": "ผิด ไม่มีผู้อื่นรับภาระ"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "คำใบ้คือ **cannot afford ... instead** ใช้ทางเลือกแทนมาตรการหลัก",
+  "lesson": "security-controls",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d1-043",
+  "topics": [
+   "cc-d1-security-principles",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "Which control is PRIMARILY preventive?",
+  "stem_th": "Control ใดเป็นแบบ preventive เป็นหลัก",
+  "choices": [
+   {
+    "key": "A",
+    "en": "A firewall rule that blocks inbound RDP",
+    "th": "กฎ firewall ที่ปิดกั้น RDP ขาเข้า",
+    "why_th": "ถูก ขวางก่อนเกิดเหตุ"
+   },
+   {
+    "key": "B",
+    "en": "A weekly review of login logs",
+    "th": "การตรวจ log ล็อกอินทุกสัปดาห์",
+    "why_th": "ผิด เป็น detective"
+   },
+   {
+    "key": "C",
+    "en": "A backup used after data loss",
+    "th": "Backup ที่ใช้หลังข้อมูลหาย",
+    "why_th": "ผิด เป็น corrective หรือ recovery"
+   },
+   {
+    "key": "D",
+    "en": "An alert about unusual traffic",
+    "th": "การแจ้งเตือน traffic ผิดปกติ",
+    "why_th": "ผิด เป็น detective"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "ถามว่า **ขวางก่อน พบ หรือแก้หลังเกิด**",
+  "lesson": "security-controls",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d1-044",
+  "topics": [
+   "cc-d1-security-principles"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "An auditor asks why a server uses TLS 1.0 when the approved document requires TLS 1.2 or later. Which type of document was MOST likely violated?",
+  "stem_th": "ผู้ตรวจสอบถามว่าทำไม server ใช้ TLS 1.0 ทั้งที่เอกสารที่อนุมัติกำหนด TLS 1.2 ขึ้นไป เอกสารที่ถูกฝ่าฝืนน่าจะเป็นชนิดใด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "A guideline",
+    "th": "แนวทาง (Guideline)",
+    "why_th": "ผิด เป็นคำแนะนำ ไม่ใช่ข้อบังคับ"
+   },
+   {
+    "key": "B",
+    "en": "A procedure",
+    "th": "ขั้นตอนปฏิบัติ (Procedure)",
+    "why_th": "ผิด บอกวิธีทำทีละขั้น"
+   },
+   {
+    "key": "C",
+    "en": "A contract",
+    "th": "สัญญา (Contract)",
+    "why_th": "ผิด เป็นข้อตกลงกับบุคคลภายนอก"
+   },
+   {
+    "key": "D",
+    "en": "A standard",
+    "th": "มาตรฐาน (Standard)",
+    "why_th": "ถูก กำหนดค่าเฉพาะที่ต้องทำตาม"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "**ค่าทางเทคนิคเฉพาะ + บังคับ** = standard",
+  "lesson": "governance-policies-laws",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d1-045",
+  "topics": [
+   "cc-d1-security-principles"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "A company wants independent certification that it runs an information security management system. Which standard is MOST appropriate?",
+  "stem_th": "บริษัทต้องการใบรับรองจากหน่วยงานอิสระว่ามีระบบบริหารความปลอดภัยสารสนเทศ มาตรฐานใดเหมาะที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "CIS Controls",
+    "th": "CIS Controls",
+    "why_th": "ผิด เป็นรายการสิ่งที่ควรทำ ไม่ใช่ใบรับรอง ISMS"
+   },
+   {
+    "key": "B",
+    "en": "ISO/IEC 27001",
+    "th": "ISO/IEC 27001",
+    "why_th": "ถูก เป็นมาตรฐาน ISMS ที่ขอใบรับรองได้"
+   },
+   {
+    "key": "C",
+    "en": "NIST CSF",
+    "th": "NIST CSF",
+    "why_th": "ผิด เป็น framework ไม่มีการออกใบรับรองอย่างเป็นทางการจาก NIST"
+   },
+   {
+    "key": "D",
+    "en": "HIPAA",
+    "th": "HIPAA",
+    "why_th": "ผิด เป็นกฎหมายข้อมูลสุขภาพสหรัฐฯ"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "คำใบ้คือ **certification** กับ **management system**",
+  "lesson": "governance-policies-laws",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d1-046",
+  "topics": [
+   "cc-d1-security-principles"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "Who should approve an organization's top-level security policy?",
+  "stem_th": "ใครควรอนุมัตินโยบายความปลอดภัยระดับสูงสุดขององค์กร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "The newest system administrator",
+    "th": "ผู้ดูแลระบบคนใหม่ล่าสุด",
+    "why_th": "ผิด ไม่มีอำนาจทั่วองค์กร"
+   },
+   {
+    "key": "B",
+    "en": "The antivirus vendor",
+    "th": "ผู้ขาย antivirus",
+    "why_th": "ผิด เป็นบุคคลภายนอก"
+   },
+   {
+    "key": "C",
+    "en": "Senior management",
+    "th": "ผู้บริหารระดับสูง",
+    "why_th": "ถูก ให้อำนาจและแสดงการสนับสนุน"
+   },
+   {
+    "key": "D",
+    "en": "Each user individually",
+    "th": "ผู้ใช้แต่ละคน",
+    "why_th": "ผิด ผู้ใช้รับทราบและทำตาม ไม่ได้อนุมัติ"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "นโยบายที่ไม่มีผู้บริหารหนุนหลังบังคับใช้ยาก",
+  "lesson": "governance-policies-laws",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d1-047",
+  "topics": [
+   "cc-d1-security-principles"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "A consultant is asked to assess an industrial control system but has no experience with such systems. What is the MOST ethical response?",
+  "stem_th": "ที่ปรึกษาถูกขอให้ประเมินระบบควบคุมอุตสาหกรรม แต่ไม่มีประสบการณ์ด้านนี้ ควรตอบอย่างไรให้ถูกจรรยาบรรณที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Disclose the limitation and suggest a qualified expert",
+    "th": "บอกข้อจำกัดและแนะนำผู้เชี่ยวชาญ",
+    "why_th": "ถูก ซื่อสัตย์และให้บริการที่มีความสามารถ"
+   },
+   {
+    "key": "B",
+    "en": "Accept the job and learn while testing the live plant",
+    "th": "รับงานและเรียนรู้ระหว่างทดสอบโรงงานจริง",
+    "why_th": "ผิด เสี่ยงต่อความปลอดภัยของคน"
+   },
+   {
+    "key": "C",
+    "en": "Accept the job and hide the lack of experience",
+    "th": "รับงานและปิดบังว่าไม่มีประสบการณ์",
+    "why_th": "ผิด ไม่ซื่อสัตย์"
+   },
+   {
+    "key": "D",
+    "en": "Copy an old report from another client",
+    "th": "คัดลอกรายงานเก่าของลูกค้ารายอื่น",
+    "why_th": "ผิด ทุจริตและละเมิดความลับ"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "Canon 3 พูดถึงบริการที่ **competent** การรู้ขอบเขตของตัวเองเป็นส่วนหนึ่งของความสามารถ",
+  "lesson": "isc2-code-of-ethics",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d1-048",
+  "topics": [
+   "cc-d1-security-principles"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "A member finds a serious flaw in a product used by hospitals. What is the BEST first step?",
+  "stem_th": "สมาชิกพบช่องโหว่ร้ายแรงในผลิตภัณฑ์ที่โรงพยาบาลใช้ ขั้นแรกที่ดีที่สุดคืออะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Publish working attack code the same day",
+    "th": "เผยแพร่โค้ดโจมตีในวันเดียวกัน",
+    "why_th": "ผิด ทำให้คนไข้เสี่ยงก่อนมีแพตช์"
+   },
+   {
+    "key": "B",
+    "en": "Test the flaw on a hospital's live system",
+    "th": "ทดลองกับระบบจริงของโรงพยาบาล",
+    "why_th": "ผิด ไม่ได้รับอนุญาตและอันตราย"
+   },
+   {
+    "key": "C",
+    "en": "Sell the details to the highest bidder",
+    "th": "ขายรายละเอียดให้ผู้ให้ราคาสูงสุด",
+    "why_th": "ผิด ขัดกับการปกป้องสังคม"
+   },
+   {
+    "key": "D",
+    "en": "Report it privately to the vendor so it can be fixed",
+    "th": "แจ้งผู้ผลิตเป็นการส่วนตัวเพื่อให้แก้ไข",
+    "why_th": "ถูก เป็น responsible disclosure"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "**Coordinated disclosure** ให้เวลาผู้ผลิตแก้ก่อนเผยแพร่ ถ้าผู้ผลิตไม่ตอบ ให้ประสานหน่วยงานกลาง เช่น CERT",
+  "lesson": "isc2-code-of-ethics",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d1-049",
+  "topics": [
+   "cc-d1-security-principles"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "In the ISC2 Code of Ethics, who are the 'principals' that members serve?",
+  "stem_th": "ใน Code of Ethics ของ ISC2 คำว่า “principals” ที่สมาชิกให้บริการหมายถึงใคร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "School directors",
+    "th": "ผู้อำนวยการโรงเรียน",
+    "why_th": "ผิด เป็นอีกความหมายหนึ่งของคำนี้"
+   },
+   {
+    "key": "B",
+    "en": "Employers and clients",
+    "th": "นายจ้างและลูกค้า",
+    "why_th": "ถูก คือผู้ที่เราทำงานให้"
+   },
+   {
+    "key": "C",
+    "en": "Other ISC2 members",
+    "th": "สมาชิก ISC2 คนอื่น",
+    "why_th": "ผิด อยู่ในเรื่องวิชาชีพ"
+   },
+   {
+    "key": "D",
+    "en": "Government regulators",
+    "th": "หน่วยงานกำกับของรัฐ",
+    "why_th": "ผิด ไม่ใช่ความหมายหลัก"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "Canon 3: provide diligent and competent service to **principals** คำนี้มักทำให้คนไม่ถนัดอังกฤษสับสน",
+  "lesson": "isc2-code-of-ethics",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
  }
 ]

@@ -4,7 +4,7 @@ title_en: Wireless, IoT and Industrial Control Systems
 summary_th: เลือกมาตรฐาน Wi-Fi ที่ปลอดภัย รู้จัก evil twin และความเสี่ยงของ Bluetooth, IoT และระบบควบคุมอุตสาหกรรม พร้อมวิธีรับมืออุปกรณ์ที่อัปเดตไม่ได้
 minutes: 13
 level: beginner
-quiz: [cc-d4-017, cc-d4-018, cc-d4-023, cc-d4-026, cc-d4-027]
+quiz: [cc-d4-017, cc-d4-018, cc-d4-023, cc-d4-026, cc-d4-027, cc-d4-040]
 sources:
   - { name: "NIST SP 800-153: Guidelines for Securing WLANs", url: "https://csrc.nist.gov/pubs/sp/800/153/final" }
   - { name: "NIST SP 800-82 Rev. 3: Guide to OT Security", url: "https://csrc.nist.gov/pubs/sp/800/82/r3/final" }

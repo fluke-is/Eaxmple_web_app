@@ -1,0 +1,1350 @@
+[
+ {
+  "id": "lw-001",
+  "topics": [
+   "linux-windows-basics"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "What is a process?",
+  "stem_th": "Process คืออะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "A file stored on a disk",
+    "th": "ไฟล์ที่เก็บบนดิสก์",
+    "why_th": "ผิด ยังเป็นเพียง program"
+   },
+   {
+    "key": "B",
+    "en": "A user account with high privileges",
+    "th": "บัญชีที่มีสิทธิ์สูง",
+    "why_th": "ผิด เป็นเรื่องผู้ใช้"
+   },
+   {
+    "key": "C",
+    "en": "A cable between two devices",
+    "th": "สายระหว่างสองอุปกรณ์",
+    "why_th": "ผิด เป็นเรื่องเครือข่าย"
+   },
+   {
+    "key": "D",
+    "en": "A program that is currently running",
+    "th": "โปรแกรมที่กำลังรันอยู่",
+    "why_th": "ถูก มีหมายเลข PID"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "Program บนดิสก์ เมื่อรันแล้วเป็น **process**",
+  "lesson": "operating-system-basics",
+  "source": {
+   "name": "เขียนขึ้นใหม่สำหรับหมวด Linux และ Windows",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "lw-002",
+  "topics": [
+   "linux-windows-basics"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "Why do attackers often install malware as a service?",
+  "stem_th": "ทำไมผู้โจมตีมักติดตั้งมัลแวร์เป็น service",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Services can never be stopped",
+    "th": "Service หยุดไม่ได้",
+    "why_th": "ผิด ผู้ดูแลหยุดได้"
+   },
+   {
+    "key": "B",
+    "en": "It can start again automatically after a reboot",
+    "th": "เริ่มเองได้หลังรีสตาร์ต",
+    "why_th": "ถูก เรียกว่า persistence"
+   },
+   {
+    "key": "C",
+    "en": "Services do not use memory",
+    "th": "Service ไม่ใช้หน่วยความจำ",
+    "why_th": "ผิด ใช้เหมือน process อื่น"
+   },
+   {
+    "key": "D",
+    "en": "Antivirus tools ignore all services",
+    "th": "Antivirus ไม่ตรวจ service",
+    "why_th": "ผิด ตรวจได้"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "**Persistence** คือการทำให้อยู่ต่อได้แม้รีสตาร์ต จุดที่ควรตรวจคือ service, scheduled task, cron และ Run key",
+  "lesson": "operating-system-basics",
+  "source": {
+   "name": "เขียนขึ้นใหม่สำหรับหมวด Linux และ Windows",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "lw-003",
+  "topics": [
+   "linux-windows-basics"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "Which network setting is safest for a lab virtual machine used to run suspicious files?",
+  "stem_th": "การตั้งค่าเครือข่ายใดปลอดภัยที่สุดสำหรับ VM ที่ใช้ทดลองไฟล์น่าสงสัย",
+  "choices": [
+   {
+    "key": "A",
+    "en": "A bridge to the home network",
+    "th": "เชื่อมตรงกับเครือข่ายบ้าน",
+    "why_th": "ผิด มัลแวร์อาจไปถึงเครื่องอื่นในบ้าน"
+   },
+   {
+    "key": "B",
+    "en": "A bridge to the office network",
+    "th": "เชื่อมตรงกับเครือข่ายออฟฟิศ",
+    "why_th": "ผิด เสี่ยงต่อทั้งองค์กร"
+   },
+   {
+    "key": "C",
+    "en": "An isolated internal network",
+    "th": "เครือข่ายภายในที่แยกออก",
+    "why_th": "ถูก มัลแวร์ออกไปหาเครื่องอื่นไม่ได้"
+   },
+   {
+    "key": "D",
+    "en": "A public IP address",
+    "th": "ใช้ public IP",
+    "why_th": "ผิด เปิดสู่อินเทอร์เน็ต"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "แยกเครือข่าย ปิดโฟลเดอร์ที่แชร์กับเครื่องจริง และสร้าง **snapshot** ก่อนทดลอง",
+  "lesson": "operating-system-basics",
+  "source": {
+   "name": "เขียนขึ้นใหม่สำหรับหมวด Linux และ Windows",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "lw-004",
+  "topics": [
+   "linux-windows-basics"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "Which Linux command shows the current directory?",
+  "stem_th": "คำสั่ง Linux ใดบอกโฟลเดอร์ปัจจุบัน",
+  "choices": [
+   {
+    "key": "A",
+    "en": "pwd",
+    "th": "pwd",
+    "why_th": "ถูก ย่อจาก print working directory"
+   },
+   {
+    "key": "B",
+    "en": "ls",
+    "th": "ls",
+    "why_th": "ผิด แสดงรายการไฟล์"
+   },
+   {
+    "key": "C",
+    "en": "cd",
+    "th": "cd",
+    "why_th": "ผิด ใช้ย้ายโฟลเดอร์"
+   },
+   {
+    "key": "D",
+    "en": "whoami",
+    "th": "whoami",
+    "why_th": "ผิด บอกชื่อผู้ใช้"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "`pwd` อยู่ที่ไหน, `ls` มีอะไร, `cd` ไปที่ไหน",
+  "lesson": "linux-command-line",
+  "source": {
+   "name": "เขียนขึ้นใหม่สำหรับหมวด Linux และ Windows",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "lw-005",
+  "topics": [
+   "linux-windows-basics"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "The file notes.txt already has content. What does 'echo hi > notes.txt' do?",
+  "stem_th": "ไฟล์ notes.txt มีเนื้อหาอยู่แล้ว คำสั่ง 'echo hi > notes.txt' ทำอะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Adds 'hi' to the end of the file",
+    "th": "เพิ่ม hi ต่อท้าย",
+    "why_th": "ผิด ต้องใช้ >>"
+   },
+   {
+    "key": "B",
+    "en": "Searches the file for 'hi'",
+    "th": "ค้นหา hi ในไฟล์",
+    "why_th": "ผิด ต้องใช้ grep"
+   },
+   {
+    "key": "C",
+    "en": "Prints the file on the screen",
+    "th": "แสดงไฟล์บนจอ",
+    "why_th": "ผิด ต้องใช้ cat"
+   },
+   {
+    "key": "D",
+    "en": "Replaces the content with 'hi'",
+    "th": "แทนที่เนื้อหาทั้งหมดด้วย hi",
+    "why_th": "ถูก > เขียนทับ"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "`>` ทับ ส่วน `>>` ต่อท้าย พลาดตัวเดียวข้อมูลเดิมหาย",
+  "lesson": "linux-command-line",
+  "source": {
+   "name": "เขียนขึ้นใหม่สำหรับหมวด Linux และ Windows",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "lw-006",
+  "topics": [
+   "linux-windows-basics"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "Which directory usually holds system-wide configuration files on Linux?",
+  "stem_th": "โฟลเดอร์ใดใน Linux มักเก็บไฟล์ตั้งค่าของทั้งระบบ",
+  "choices": [
+   {
+    "key": "A",
+    "en": "/tmp",
+    "th": "/tmp",
+    "why_th": "ผิด เก็บไฟล์ชั่วคราว"
+   },
+   {
+    "key": "B",
+    "en": "/etc",
+    "th": "/etc",
+    "why_th": "ถูก เช่น /etc/ssh/sshd_config"
+   },
+   {
+    "key": "C",
+    "en": "/home",
+    "th": "/home",
+    "why_th": "ผิด เก็บไฟล์ของผู้ใช้"
+   },
+   {
+    "key": "D",
+    "en": "/var/log",
+    "th": "/var/log",
+    "why_th": "ผิด เก็บ log"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "ตั้งค่า = `/etc`, log = `/var/log`, ผู้ใช้ = `/home`, ชั่วคราว = `/tmp`",
+  "lesson": "linux-command-line",
+  "source": {
+   "name": "เขียนขึ้นใหม่สำหรับหมวด Linux และ Windows",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "lw-007",
+  "topics": [
+   "linux-windows-basics"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "What does the permission value 640 mean?",
+  "stem_th": "สิทธิ์ 640 หมายถึงอะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Owner reads, group writes, others execute",
+    "th": "เจ้าของอ่าน กลุ่มเขียน คนอื่นรัน",
+    "why_th": "ผิด จะเป็น 421"
+   },
+   {
+    "key": "B",
+    "en": "Everyone reads and writes",
+    "th": "ทุกคนอ่านเขียน",
+    "why_th": "ผิด จะเป็น 666"
+   },
+   {
+    "key": "C",
+    "en": "Owner reads and writes, group reads, others have none",
+    "th": "เจ้าของอ่านเขียน กลุ่มอ่าน คนอื่นไม่มีสิทธิ์",
+    "why_th": "ถูก 6=rw 4=r 0=ไม่มี"
+   },
+   {
+    "key": "D",
+    "en": "Owner has full access, others read and execute",
+    "th": "เจ้าของทำได้ทุกอย่าง คนอื่นอ่านและรัน",
+    "why_th": "ผิด จะเป็น 755"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "บวก r=4, w=2, x=1 ทีละกลุ่ม เรียงเป็น **เจ้าของ กลุ่ม คนอื่น**",
+  "lesson": "linux-users-permissions",
+  "source": {
+   "name": "เขียนขึ้นใหม่สำหรับหมวด Linux และ Windows",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "lw-008",
+  "topics": [
+   "linux-windows-basics"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "A web application fails with 'Permission denied' when reading its configuration file. What is the BEST fix?",
+  "stem_th": "เว็บแอปขึ้น “Permission denied” ตอนอ่านไฟล์ตั้งค่า วิธีแก้ใดดีที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Give the application's group read access to the file",
+    "th": "ให้กลุ่มของแอปอ่านไฟล์ได้",
+    "why_th": "ถูก ให้เท่าที่จำเป็น"
+   },
+   {
+    "key": "B",
+    "en": "Set the file permission to 777",
+    "th": "ตั้งสิทธิ์ไฟล์เป็น 777",
+    "why_th": "ผิด ทุกคนอ่านและแก้ได้"
+   },
+   {
+    "key": "C",
+    "en": "Run the application as root",
+    "th": "รันแอปด้วย root",
+    "why_th": "ผิด ถ้าแอปถูกเจาะ ผู้โจมตีได้สิทธิ์ root"
+   },
+   {
+    "key": "D",
+    "en": "Move the file to the /tmp directory",
+    "th": "ย้ายไฟล์ไป /tmp",
+    "why_th": "ผิด เป็นที่ที่ผู้ใช้ทุกคนเข้าถึงได้"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "777 และ root ทำให้ใช้งานได้ก็จริง แต่ทิ้งช่องโหว่ไว้ ใช้ **least privilege**",
+  "lesson": "linux-users-permissions",
+  "source": {
+   "name": "เขียนขึ้นใหม่สำหรับหมวด Linux และ Windows",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "lw-009",
+  "topics": [
+   "linux-windows-basics"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "Why should security teams review files with the SUID bit set?",
+  "stem_th": "ทำไมทีมความปลอดภัยควรตรวจไฟล์ที่ตั้ง SUID",
+  "choices": [
+   {
+    "key": "A",
+    "en": "They are always malware",
+    "th": "เป็นมัลแวร์เสมอ",
+    "why_th": "ผิด เช่น passwd เป็นไฟล์ปกติ"
+   },
+   {
+    "key": "B",
+    "en": "They cannot be opened by any user",
+    "th": "ไม่มีใครเปิดได้",
+    "why_th": "ผิด ผู้ใช้รันได้"
+   },
+   {
+    "key": "C",
+    "en": "They use too much disk space",
+    "th": "ใช้พื้นที่ดิสก์มาก",
+    "why_th": "ผิด ไม่เกี่ยวกัน"
+   },
+   {
+    "key": "D",
+    "en": "They run with the file owner's privileges",
+    "th": "รันด้วยสิทธิ์ของเจ้าของไฟล์",
+    "why_th": "ถูก ถ้าเจ้าของเป็น root และมีช่องโหว่ อาจถูกใช้ยกระดับสิทธิ์"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "เทียบรายการกับ baseline ไฟล์ SUID **ใหม่** หรืออยู่ในที่แปลก เช่น `/tmp` ต้องตรวจทันที",
+  "lesson": "linux-users-permissions",
+  "source": {
+   "name": "เขียนขึ้นใหม่สำหรับหมวด Linux และ Windows",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "lw-010",
+  "topics": [
+   "linux-windows-basics"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "Which file stores password hashes on a typical Linux system?",
+  "stem_th": "ไฟล์ใดเก็บ hash ของรหัสผ่านใน Linux ทั่วไป",
+  "choices": [
+   {
+    "key": "A",
+    "en": "/etc/passwd",
+    "th": "/etc/passwd",
+    "why_th": "ผิด เก็บรายชื่อบัญชีและทุกคนอ่านได้"
+   },
+   {
+    "key": "B",
+    "en": "/etc/shadow",
+    "th": "/etc/shadow",
+    "why_th": "ถูก อ่านได้เฉพาะ root หรือกลุ่มเฉพาะ"
+   },
+   {
+    "key": "C",
+    "en": "/etc/hosts",
+    "th": "/etc/hosts",
+    "why_th": "ผิด จับคู่ชื่อกับ IP"
+   },
+   {
+    "key": "D",
+    "en": "/etc/group",
+    "th": "/etc/group",
+    "why_th": "ผิด เก็บรายชื่อกลุ่ม"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "ชื่อ `passwd` เป็นตัวหลอก hash ย้ายไปอยู่ใน **shadow** เพื่อจำกัดคนอ่าน",
+  "lesson": "linux-users-permissions",
+  "source": {
+   "name": "เขียนขึ้นใหม่สำหรับหมวด Linux และ Windows",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "lw-011",
+  "topics": [
+   "linux-windows-basics"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "Which command lists listening TCP and UDP ports together with their processes on Linux?",
+  "stem_th": "คำสั่งใดแสดง port TCP และ UDP ที่รอรับพร้อม process ใน Linux",
+  "choices": [
+   {
+    "key": "A",
+    "en": "ls -la",
+    "th": "ls -la",
+    "why_th": "ผิด แสดงไฟล์"
+   },
+   {
+    "key": "B",
+    "en": "chmod 600",
+    "th": "chmod 600",
+    "why_th": "ผิด เปลี่ยนสิทธิ์"
+   },
+   {
+    "key": "C",
+    "en": "sudo ss -tulpn",
+    "th": "sudo ss -tulpn",
+    "why_th": "ถูก t=TCP u=UDP l=รอรับ p=process n=ตัวเลข"
+   },
+   {
+    "key": "D",
+    "en": "cat /etc/passwd",
+    "th": "cat /etc/passwd",
+    "why_th": "ผิด แสดงรายชื่อบัญชี"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "ใช้เทียบว่าเครื่องเปิดเฉพาะ port ที่ควรเปิดหรือไม่",
+  "lesson": "linux-processes-services",
+  "source": {
+   "name": "เขียนขึ้นใหม่สำหรับหมวด Linux และ Windows",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "lw-012",
+  "topics": [
+   "linux-windows-basics"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "A database listens on 0.0.0.0:5432, but only a local application uses it. What is the BEST change?",
+  "stem_th": "ฐานข้อมูลรอรับที่ 0.0.0.0:5432 แต่มีเพียงแอปในเครื่องเดียวกันใช้ ควรเปลี่ยนอย่างไรดีที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Make it listen on 127.0.0.1 only",
+    "th": "ให้รอรับที่ 127.0.0.1 เท่านั้น",
+    "why_th": "ถูก รับเฉพาะจากในเครื่อง"
+   },
+   {
+    "key": "B",
+    "en": "Change the port to 5433",
+    "th": "เปลี่ยนเป็น port 5433",
+    "why_th": "ผิด ยังเปิดสู่ภายนอก แค่ย้ายเลข"
+   },
+   {
+    "key": "C",
+    "en": "Give the server a second IP address",
+    "th": "เพิ่ม IP ที่สอง",
+    "why_th": "ผิด เพิ่มทางเข้า"
+   },
+   {
+    "key": "D",
+    "en": "Run the database as root",
+    "th": "รันฐานข้อมูลด้วย root",
+    "why_th": "ผิด เพิ่มความเสียหายเมื่อถูกเจาะ"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "`0.0.0.0` = รับจากทุก interface, `127.0.0.1` = เฉพาะเครื่องตัวเอง",
+  "lesson": "linux-processes-services",
+  "source": {
+   "name": "เขียนขึ้นใหม่สำหรับหมวด Linux และ Windows",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "lw-013",
+  "topics": [
+   "linux-windows-basics"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "An unknown program runs from /tmp and restarts every five minutes after it is stopped. Where should an analyst look FIRST for the cause?",
+  "stem_th": "โปรแกรมไม่รู้จักรันจาก /tmp และกลับมาทุกห้านาทีหลังถูกหยุด ควรหาสาเหตุที่ใดก่อน",
+  "choices": [
+   {
+    "key": "A",
+    "en": "The screen resolution settings",
+    "th": "การตั้งค่าความละเอียดจอ",
+    "why_th": "ผิด ไม่เกี่ยวข้อง"
+   },
+   {
+    "key": "B",
+    "en": "The user's web bookmarks",
+    "th": "Bookmark ของเบราว์เซอร์",
+    "why_th": "ผิด ไม่ทำให้โปรแกรมรัน"
+   },
+   {
+    "key": "C",
+    "en": "The printer queue",
+    "th": "คิวเครื่องพิมพ์",
+    "why_th": "ผิด ไม่เกี่ยวข้อง"
+   },
+   {
+    "key": "D",
+    "en": "Cron jobs and systemd timers",
+    "th": "Cron และ systemd timer",
+    "why_th": "ถูก เป็นตัวตั้งเวลารันซ้ำ"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "จังหวะ **คงที่ทุกห้านาที** บอกว่ามีตัวตั้งเวลา ดู `crontab -l`, `/etc/cron.d` และ `systemctl list-timers`",
+  "lesson": "linux-processes-services",
+  "source": {
+   "name": "เขียนขึ้นใหม่สำหรับหมวด Linux และ Windows",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "lw-014",
+  "topics": [
+   "linux-windows-basics",
+   "soc-analyst"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "Why is 'sort' normally used before 'uniq -c'?",
+  "stem_th": "ทำไมปกติต้องใช้ 'sort' ก่อน 'uniq -c'",
+  "choices": [
+   {
+    "key": "A",
+    "en": "sort removes the lines that contain errors",
+    "th": "sort ลบบรรทัดที่มีข้อผิดพลาด",
+    "why_th": "ผิด sort เพียงเรียง"
+   },
+   {
+    "key": "B",
+    "en": "uniq only counts duplicate lines that are next to each other",
+    "th": "uniq นับเฉพาะบรรทัดซ้ำที่อยู่ติดกัน",
+    "why_th": "ถูก sort ทำให้ค่าที่เหมือนกันมาอยู่ติดกัน"
+   },
+   {
+    "key": "C",
+    "en": "uniq cannot read text files",
+    "th": "uniq อ่านไฟล์ข้อความไม่ได้",
+    "why_th": "ผิด อ่านได้"
+   },
+   {
+    "key": "D",
+    "en": "sort encrypts the log file",
+    "th": "sort เข้ารหัสไฟล์",
+    "why_th": "ผิด ไม่เกี่ยวกัน"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "สูตรนับที่ใช้บ่อย: `sort | uniq -c | sort -rn`",
+  "lesson": "linux-log-analysis",
+  "source": {
+   "name": "เขียนขึ้นใหม่สำหรับหมวด Linux และ Windows",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "lw-015",
+  "topics": [
+   "linux-windows-basics",
+   "soc-analyst"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "A log shows 60 failed SSH logins from one address, then one accepted login from the same address. What is the BEST interpretation?",
+  "stem_th": "Log แสดง SSH ล้มเหลว 60 ครั้งจาก IP เดียว แล้วสำเร็จหนึ่งครั้งจาก IP เดิม ตีความอย่างไรดีที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "The attack failed, so no action is needed",
+    "th": "การโจมตีล้มเหลว ไม่ต้องทำอะไร",
+    "why_th": "ผิด มีการเข้าสำเร็จ"
+   },
+   {
+    "key": "B",
+    "en": "The server's clock is wrong",
+    "th": "นาฬิกา server ผิด",
+    "why_th": "ผิด ไม่มีหลักฐาน"
+   },
+   {
+    "key": "C",
+    "en": "A password may have been guessed and the account needs investigation",
+    "th": "รหัสอาจถูกเดาได้ และต้องตรวจบัญชีนั้น",
+    "why_th": "ถูก รูปแบบนี้คือ brute force ที่อาจสำเร็จ"
+   },
+   {
+    "key": "D",
+    "en": "SSH is not running on the server",
+    "th": "SSH ไม่ได้ทำงาน",
+    "why_th": "ผิด มี log แปลว่าทำงานอยู่"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "ถามต่อว่า **หลังเข้าได้ทำอะไร** ดูคำสั่ง sudo บัญชีใหม่ และการเชื่อมต่อไปเครื่องอื่น",
+  "lesson": "linux-log-analysis",
+  "source": {
+   "name": "เขียนขึ้นใหม่สำหรับหมวด Linux และ Windows",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "lw-016",
+  "topics": [
+   "linux-windows-basics",
+   "soc-analyst"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "Which command shows only the lines in auth.log that contain 'Accepted'?",
+  "stem_th": "คำสั่งใดแสดงเฉพาะบรรทัดที่มีคำว่า Accepted ใน auth.log",
+  "choices": [
+   {
+    "key": "A",
+    "en": "grep \"Accepted\" auth.log",
+    "th": "grep \"Accepted\" auth.log",
+    "why_th": "ถูก grep เลือกบรรทัดที่ตรง"
+   },
+   {
+    "key": "B",
+    "en": "grep -v \"Accepted\" auth.log",
+    "th": "grep -v \"Accepted\" auth.log",
+    "why_th": "ผิด -v แสดงบรรทัดที่ไม่มีคำนั้น"
+   },
+   {
+    "key": "C",
+    "en": "rm auth.log",
+    "th": "rm auth.log",
+    "why_th": "ผิด ลบไฟล์หลักฐาน"
+   },
+   {
+    "key": "D",
+    "en": "mv auth.log Accepted",
+    "th": "mv auth.log Accepted",
+    "why_th": "ผิด เปลี่ยนชื่อไฟล์"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "`grep -v` กลับด้าน, `grep -c` นับจำนวน, `grep -i` ไม่สนตัวพิมพ์",
+  "lesson": "linux-log-analysis",
+  "source": {
+   "name": "เขียนขึ้นใหม่สำหรับหมวด Linux และ Windows",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "lw-017",
+  "topics": [
+   "linux-windows-basics"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "A process named svchost.exe is running from C:\\Users\\ann\\AppData\\Local\\Temp. What is the BEST conclusion?",
+  "stem_th": "Process ชื่อ svchost.exe รันจาก C:\\Users\\ann\\AppData\\Local\\Temp ข้อสรุปใดดีที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "It is safe because the name is familiar",
+    "th": "ปลอดภัย เพราะชื่อคุ้นเคย",
+    "why_th": "ผิด ชื่อไฟล์ปลอมได้"
+   },
+   {
+    "key": "B",
+    "en": "It is a printer driver",
+    "th": "เป็นไดรเวอร์เครื่องพิมพ์",
+    "why_th": "ผิด ไม่มีหลักฐาน"
+   },
+   {
+    "key": "C",
+    "en": "It proves that the disk is full",
+    "th": "พิสูจน์ว่าดิสก์เต็ม",
+    "why_th": "ผิด ไม่เกี่ยวข้อง"
+   },
+   {
+    "key": "D",
+    "en": "It is suspicious because the real file is in System32",
+    "th": "น่าสงสัย เพราะของจริงอยู่ใน System32",
+    "why_th": "ถูก ชื่อเหมือนแต่ที่อยู่ผิด"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "ตรวจต่อด้วย hash, ลายเซ็นของไฟล์, process แม่ และการเชื่อมต่อเครือข่าย",
+  "lesson": "windows-essentials",
+  "source": {
+   "name": "เขียนขึ้นใหม่สำหรับหมวด Linux และ Windows",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "lw-018",
+  "topics": [
+   "linux-windows-basics"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "Which registry location is commonly abused so that a program starts when a user logs on?",
+  "stem_th": "ตำแหน่งใดใน registry มักถูกใช้ให้โปรแกรมเริ่มเมื่อผู้ใช้ล็อกอิน",
+  "choices": [
+   {
+    "key": "A",
+    "en": "The Recycle Bin",
+    "th": "ถังขยะ",
+    "why_th": "ผิด ไม่ใช่ registry"
+   },
+   {
+    "key": "B",
+    "en": "The CurrentVersion\\Run key",
+    "th": "CurrentVersion\\Run",
+    "why_th": "ถูก โปรแกรมในนี้เริ่มตอนล็อกอิน"
+   },
+   {
+    "key": "C",
+    "en": "The desktop wallpaper setting",
+    "th": "การตั้งค่าภาพพื้นหลัง",
+    "why_th": "ผิด ไม่ใช้เริ่มโปรแกรม"
+   },
+   {
+    "key": "D",
+    "en": "The time zone setting",
+    "th": "การตั้งค่าเขตเวลา",
+    "why_th": "ผิด ไม่ใช้เริ่มโปรแกรม"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "มีทั้งใน **HKCU** (ผู้ใช้) และ **HKLM** (ทั้งเครื่อง) ตรวจพร้อมกันด้วย Autoruns",
+  "lesson": "windows-essentials",
+  "source": {
+   "name": "เขียนขึ้นใหม่สำหรับหมวด Linux และ Windows",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "lw-019",
+  "topics": [
+   "linux-windows-basics",
+   "soc-analyst"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "Which event is MOST suspicious?",
+  "stem_th": "เหตุการณ์ใดน่าสงสัยที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "An administrator runs Get-Service during work hours",
+    "th": "ผู้ดูแลรัน Get-Service ในเวลางาน",
+    "why_th": "ผิด เป็นงานปกติ"
+   },
+   {
+    "key": "B",
+    "en": "A user opens a web browser",
+    "th": "ผู้ใช้เปิดเบราว์เซอร์",
+    "why_th": "ผิด เป็นพฤติกรรมปกติ"
+   },
+   {
+    "key": "C",
+    "en": "Microsoft Word starts PowerShell with an encoded command",
+    "th": "Word เปิด PowerShell พร้อมคำสั่งที่เข้ารหัสรูปแบบไว้",
+    "why_th": "ถูก Word ไม่ควรเปิด PowerShell มักเป็นเอกสารอันตราย"
+   },
+   {
+    "key": "D",
+    "en": "Windows Update installs a monthly patch",
+    "th": "Windows Update ติดตั้งแพตช์ประจำเดือน",
+    "why_th": "ผิด เป็นงานปกติ"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "ดู **ความสัมพันธ์แม่ลูกของ process** ว่าใครเปิดใคร สมเหตุสมผลไหม",
+  "lesson": "windows-essentials",
+  "source": {
+   "name": "เขียนขึ้นใหม่สำหรับหมวด Linux และ Windows",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "lw-020",
+  "topics": [
+   "linux-windows-basics"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "Which PowerShell command calculates the hash of a downloaded file?",
+  "stem_th": "คำสั่ง PowerShell ใดคำนวณค่า hash ของไฟล์ที่ดาวน์โหลด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Get-FileHash",
+    "th": "Get-FileHash",
+    "why_th": "ถูก ค่าเริ่มต้นคือ SHA-256"
+   },
+   {
+    "key": "B",
+    "en": "Get-Process",
+    "th": "Get-Process",
+    "why_th": "ผิด แสดง process"
+   },
+   {
+    "key": "C",
+    "en": "Get-HotFix",
+    "th": "Get-HotFix",
+    "why_th": "ผิด แสดงแพตช์ที่ติดตั้ง"
+   },
+   {
+    "key": "D",
+    "en": "Get-Service",
+    "th": "Get-Service",
+    "why_th": "ผิด แสดง service"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "นำค่าที่ได้ไปเทียบกับค่าที่ผู้ผลิตประกาศบนเว็บทางการ",
+  "lesson": "windows-essentials",
+  "source": {
+   "name": "เขียนขึ้นใหม่สำหรับหมวด Linux และ Windows",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "lw-021",
+  "topics": [
+   "linux-windows-basics"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "What is the main role of a domain controller?",
+  "stem_th": "หน้าที่หลักของ domain controller คืออะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "To print documents for the office",
+    "th": "พิมพ์เอกสารให้สำนักงาน",
+    "why_th": "ผิด เป็นงานของ print server"
+   },
+   {
+    "key": "B",
+    "en": "To host the public website",
+    "th": "โฮสต์เว็บสาธารณะ",
+    "why_th": "ผิด ไม่ควรวางบน DC"
+   },
+   {
+    "key": "C",
+    "en": "To provide Wi-Fi coverage",
+    "th": "กระจายสัญญาณ Wi-Fi",
+    "why_th": "ผิด เป็นงานของ access point"
+   },
+   {
+    "key": "D",
+    "en": "To authenticate users and manage the domain directory",
+    "th": "ยืนยันตัวตนและดูแล directory ของ domain",
+    "why_th": "ถูก เป็นศูนย์กลางของ Active Directory"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "ผู้ที่คุม **DC** คุมบัญชีได้ทั้งองค์กร จึงต้องป้องกันเข้มที่สุด",
+  "lesson": "windows-accounts-active-directory",
+  "source": {
+   "name": "เขียนขึ้นใหม่สำหรับหมวด Linux และ Windows",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "lw-022",
+  "topics": [
+   "linux-windows-basics"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "A share grants Full Control, but the NTFS permission is Read. What access does a user get over the network?",
+  "stem_th": "โฟลเดอร์แชร์ให้ Full Control แต่สิทธิ์ NTFS เป็น Read ผู้ใช้ที่เข้าผ่านเครือข่ายได้สิทธิ์ใด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Full Control",
+    "th": "Full Control",
+    "why_th": "ผิด NTFS ยังจำกัดอยู่"
+   },
+   {
+    "key": "B",
+    "en": "Read",
+    "th": "Read",
+    "why_th": "ถูก ใช้ตัวที่เข้มกว่า"
+   },
+   {
+    "key": "C",
+    "en": "Modify",
+    "th": "Modify",
+    "why_th": "ผิด ไม่มีตัวใดให้ค่านี้"
+   },
+   {
+    "key": "D",
+    "en": "No access",
+    "th": "ไม่มีสิทธิ์",
+    "why_th": "ผิด ทั้งสองตัวให้อ่านได้"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "ผ่านเครือข่าย = **ตัวที่เข้มกว่า** ระหว่าง share กับ NTFS ถ้านั่งหน้าเครื่องจะใช้เพียง NTFS",
+  "lesson": "windows-accounts-active-directory",
+  "source": {
+   "name": "เขียนขึ้นใหม่สำหรับหมวด Linux และ Windows",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "lw-023",
+  "topics": [
+   "linux-windows-basics"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "Why should Domain Admins avoid logging on to ordinary workstations?",
+  "stem_th": "ทำไม Domain Admins ไม่ควรล็อกอินเครื่องพนักงานทั่วไป",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Workstations cannot connect to a domain",
+    "th": "เครื่องพนักงานต่อ domain ไม่ได้",
+    "why_th": "ผิด ต่อได้ตามปกติ"
+   },
+   {
+    "key": "B",
+    "en": "It makes the domain controller faster",
+    "th": "ทำให้ DC เร็วขึ้น",
+    "why_th": "ผิด ไม่ใช่เหตุผล"
+   },
+   {
+    "key": "C",
+    "en": "Their credentials could be stolen from a compromised PC",
+    "th": "ข้อมูลยืนยันตัวตนอาจถูกขโมยจากเครื่องที่ถูกเจาะ",
+    "why_th": "ถูก ผู้โจมตีจะได้สิทธิ์ทั้ง domain"
+   },
+   {
+    "key": "D",
+    "en": "Windows does not permit it",
+    "th": "Windows ไม่อนุญาต",
+    "why_th": "ผิด ค่าเริ่มต้นทำได้ จึงต้องกำหนดนโยบาย"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "แยก **ระดับของบัญชีผู้ดูแล** บัญชีของ DC ใช้กับ DC บัญชีดูแลเครื่องพนักงานใช้คนละบัญชี",
+  "lesson": "windows-accounts-active-directory",
+  "source": {
+   "name": "เขียนขึ้นใหม่สำหรับหมวด Linux และ Windows",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "lw-024",
+  "topics": [
+   "linux-windows-basics",
+   "soc-analyst"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "Which Windows Security event ID records a failed logon?",
+  "stem_th": "Event ID ใดใน Windows Security log บันทึกการล็อกอินล้มเหลว",
+  "choices": [
+   {
+    "key": "A",
+    "en": "4625",
+    "th": "4625",
+    "why_th": "ถูก"
+   },
+   {
+    "key": "B",
+    "en": "4624",
+    "th": "4624",
+    "why_th": "ผิด เป็นล็อกอินสำเร็จ"
+   },
+   {
+    "key": "C",
+    "en": "4720",
+    "th": "4720",
+    "why_th": "ผิด เป็นการสร้างบัญชี"
+   },
+   {
+    "key": "D",
+    "en": "1102",
+    "th": "1102",
+    "why_th": "ผิด เป็นการล้าง Security log"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "**4624** สำเร็จ, **4625** ล้มเหลว จำคู่กัน",
+  "lesson": "windows-event-logs",
+  "source": {
+   "name": "เขียนขึ้นใหม่สำหรับหมวด Linux และ Windows",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "lw-025",
+  "topics": [
+   "linux-windows-basics",
+   "soc-analyst"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "An analyst sees event 4720, then event 4732 for the Administrators group, at 03:00 with no change ticket. What happened?",
+  "stem_th": "นักวิเคราะห์เห็น event 4720 ตามด้วย 4732 กับกลุ่ม Administrators เวลา 03:00 โดยไม่มีใบงาน เกิดอะไรขึ้น",
+  "choices": [
+   {
+    "key": "A",
+    "en": "A user mistyped a password twice",
+    "th": "ผู้ใช้พิมพ์รหัสผิดสองครั้ง",
+    "why_th": "ผิด จะเป็น 4625"
+   },
+   {
+    "key": "B",
+    "en": "The security log was cleared",
+    "th": "Security log ถูกล้าง",
+    "why_th": "ผิด จะเป็น 1102"
+   },
+   {
+    "key": "C",
+    "en": "A Windows update was installed",
+    "th": "มีการติดตั้งอัปเดต",
+    "why_th": "ผิด ไม่ใช่ event เหล่านี้"
+   },
+   {
+    "key": "D",
+    "en": "A new account was created and made an administrator",
+    "th": "มีการสร้างบัญชีใหม่และให้เป็นผู้ดูแล",
+    "why_th": "ถูก ไม่มีใบงานและเป็นเวลาผิดปกติ จึงต้องตรวจทันที"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "4720 สร้างบัญชี + 4732 เพิ่มเข้ากลุ่ม = รูปแบบ **persistence** ที่พบบ่อย เทียบกับใบงานเสมอ",
+  "lesson": "windows-event-logs",
+  "source": {
+   "name": "เขียนขึ้นใหม่สำหรับหมวด Linux และ Windows",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "lw-026",
+  "topics": [
+   "linux-windows-basics",
+   "soc-analyst"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "A service account shows event 4624 with logon type 10. Why is this unusual?",
+  "stem_th": "Service account มี event 4624 แบบ logon type 10 ทำไมจึงผิดปกติ",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Type 10 means that the logon failed",
+    "th": "Type 10 แปลว่าล็อกอินล้มเหลว",
+    "why_th": "ผิด 4624 คือสำเร็จ"
+   },
+   {
+    "key": "B",
+    "en": "Type 10 is Remote Desktop, which services do not use",
+    "th": "Type 10 คือ Remote Desktop ซึ่ง service ไม่ใช้",
+    "why_th": "ถูก ปกติ service ใช้ type 5"
+   },
+   {
+    "key": "C",
+    "en": "Service accounts never appear in logs",
+    "th": "Service account ไม่มีใน log",
+    "why_th": "ผิด มีตามปกติ"
+   },
+   {
+    "key": "D",
+    "en": "Type 10 is used only by printers",
+    "th": "Type 10 ใช้กับเครื่องพิมพ์เท่านั้น",
+    "why_th": "ผิด ไม่ใช่"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "**บัญชีนี้ควรทำแบบนี้ไหม** เป็นคำถามที่ดีที่สุดข้อหนึ่งของ SOC",
+  "lesson": "windows-event-logs",
+  "source": {
+   "name": "เขียนขึ้นใหม่สำหรับหมวด Linux และ Windows",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "lw-027",
+  "topics": [
+   "linux-windows-basics"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "What does reducing the attack surface mean?",
+  "stem_th": "การลด attack surface หมายถึงอะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Making the computer physically smaller",
+    "th": "ทำให้เครื่องเล็กลง",
+    "why_th": "ผิด ไม่ใช่ขนาดเครื่อง"
+   },
+   {
+    "key": "B",
+    "en": "Adding more open ports for backup",
+    "th": "เปิด port เพิ่มไว้สำรอง",
+    "why_th": "ผิด เพิ่มพื้นที่โจมตี"
+   },
+   {
+    "key": "C",
+    "en": "Removing or limiting points an attacker could use",
+    "th": "ถอนหรือจำกัดจุดที่ผู้โจมตีใช้ได้",
+    "why_th": "ถูก เช่น ปิด service ที่ไม่ใช้"
+   },
+   {
+    "key": "D",
+    "en": "Hiding the computer's brand name",
+    "th": "ซ่อนยี่ห้อเครื่อง",
+    "why_th": "ผิด ไม่ได้ลดจุดเข้า"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "**ไม่ใช้ให้ปิด ต้องใช้ให้จำกัด**",
+  "lesson": "os-hardening",
+  "source": {
+   "name": "เขียนขึ้นใหม่สำหรับหมวด Linux และ Windows",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "lw-028",
+  "topics": [
+   "linux-windows-basics"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "You manage a Linux server over SSH and want to enable a firewall that denies incoming traffic by default. What should you do FIRST?",
+  "stem_th": "คุณดูแล Linux server ผ่าน SSH และอยากเปิด firewall ที่ปิดขาเข้าเป็นค่าเริ่มต้น ควรทำอะไรก่อน",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Add a rule that allows SSH",
+    "th": "เพิ่มกฎอนุญาต SSH",
+    "why_th": "ถูก ไม่อย่างนั้นจะตัดตัวเองออก"
+   },
+   {
+    "key": "B",
+    "en": "Enable the firewall and then add rules",
+    "th": "เปิด firewall แล้วค่อยเพิ่มกฎ",
+    "why_th": "ผิด การเชื่อมต่ออาจหลุดก่อนเพิ่มกฎ"
+   },
+   {
+    "key": "C",
+    "en": "Delete the SSH server",
+    "th": "ลบ SSH server",
+    "why_th": "ผิด จะเข้าเครื่องไม่ได้"
+   },
+   {
+    "key": "D",
+    "en": "Set all files to permission 777",
+    "th": "ตั้งทุกไฟล์เป็น 777",
+    "why_th": "ผิด อันตรายและไม่เกี่ยวข้อง"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "อนุญาต SSH จาก IP ที่ใช้ดูแล แล้วจึงเปิด firewall และมีทางเข้าสำรอง เช่น console",
+  "lesson": "os-hardening",
+  "source": {
+   "name": "เขียนขึ้นใหม่สำหรับหมวด Linux และ Windows",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "lw-029",
+  "topics": [
+   "linux-windows-basics"
+  ],
+  "type": "multiple",
+  "difficulty": 3,
+  "stem_en": "Which TWO changes BEST protect SSH from password guessing? (Choose two.)",
+  "stem_th": "การเปลี่ยนแปลงใดป้องกันการเดารหัส SSH ได้ดีที่สุด (เลือกสองข้อ)",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Use key-based login and disable password login",
+    "th": "ใช้ SSH key และปิดการใช้รหัสผ่าน",
+    "why_th": "ถูก ไม่มีรหัสให้เดา"
+   },
+   {
+    "key": "B",
+    "en": "Allow direct root login",
+    "th": "อนุญาตให้ root ล็อกอินตรง",
+    "why_th": "ผิด ผู้โจมตีรู้ชื่อบัญชีนี้อยู่แล้ว"
+   },
+   {
+    "key": "C",
+    "en": "Replace SSH with Telnet",
+    "th": "เปลี่ยนจาก SSH เป็น Telnet",
+    "why_th": "ผิด Telnet ไม่เข้ารหัส"
+   },
+   {
+    "key": "D",
+    "en": "Allow SSH only from approved addresses",
+    "th": "อนุญาต SSH เฉพาะ IP ที่กำหนด",
+    "why_th": "ถูก ลดคนที่เข้ามาลองได้"
+   },
+   {
+    "key": "E",
+    "en": "Give all users the same password",
+    "th": "ให้ทุกคนใช้รหัสเดียวกัน",
+    "why_th": "ผิด เดาได้ครั้งเดียวเข้าได้ทุกบัญชี"
+   }
+  ],
+  "answer": [
+   "A",
+   "D"
+  ],
+  "explanation_th": "ทดสอบว่า key ใช้ได้ **ก่อน** ปิดรหัสผ่านเสมอ",
+  "lesson": "os-hardening",
+  "source": {
+   "name": "เขียนขึ้นใหม่สำหรับหมวด Linux และ Windows",
+   "url": null,
+   "license": "original"
+  }
+ }
+]

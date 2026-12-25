@@ -4,7 +4,7 @@ title_en: Cryptography Basics
 summary_th: แยก symmetric, asymmetric และ hashing เข้าใจลายเซ็นดิจิทัล TLS, salt และ quantum-resistant cryptography ที่อยู่ใน outline CC ฉบับใหม่
 minutes: 16
 level: beginner
-quiz: [cc-d5-008, cc-d5-009, cc-d5-010, cc-d5-024, cc-d5-025, cc-d5-026]
+quiz: [cc-d5-008, cc-d5-009, cc-d5-010, cc-d5-024, cc-d5-025, cc-d5-026, cc-d5-039, cc-d5-040, cc-d5-041]
 sources:
   - { name: "NIST FIPS 197: AES", url: "https://csrc.nist.gov/pubs/fips/197/final" }
   - { name: "NIST FIPS 203: ML-KEM", url: "https://csrc.nist.gov/pubs/fips/203/final" }

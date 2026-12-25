@@ -1408,5 +1408,475 @@
    "url": null,
    "license": "original"
   }
+ },
+ {
+  "id": "cc-d4-031",
+  "topics": [
+   "cc-d4-network-cloud",
+   "network-basics"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "A firewall has these rules in order: 1) deny all traffic, 2) allow TCP 443 to the web server. Users cannot reach the website. Why?",
+  "stem_th": "Firewall มีกฎตามลำดับ: 1) ปิดทั้งหมด 2) อนุญาต TCP 443 ไป web server ผู้ใช้เข้าเว็บไม่ได้เพราะอะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Port 443 is not used for web traffic",
+    "th": "Port 443 ไม่ใช้กับเว็บ",
+    "why_th": "ผิด เป็น port ของ HTTPS"
+   },
+   {
+    "key": "B",
+    "en": "Firewalls cannot filter TCP",
+    "th": "Firewall กรอง TCP ไม่ได้",
+    "why_th": "ผิด กรองได้"
+   },
+   {
+    "key": "C",
+    "en": "The deny rule matches before the allow rule",
+    "th": "กฎปิดถูกใช้ก่อนกฎอนุญาต",
+    "why_th": "ถูก firewall ส่วนใหญ่ใช้กฎแรกที่ตรง"
+   },
+   {
+    "key": "D",
+    "en": "The allow rule needs a VPN to work",
+    "th": "กฎอนุญาตต้องใช้ VPN",
+    "why_th": "ผิด ไม่จำเป็น"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "วาง **กฎเฉพาะไว้บน และ deny all ไว้ล่างสุด**",
+  "lesson": "firewall-ids-vpn",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d4-032",
+  "topics": [
+   "cc-d4-network-cloud",
+   "network-basics"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "An IPS starts blocking legitimate customer orders after a new signature is installed. What is the BEST response?",
+  "stem_th": "IPS เริ่มปิดกั้นคำสั่งซื้อของลูกค้าจริงหลังติดตั้ง signature ใหม่ ควรตอบสนองอย่างไรดีที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Tune or set that signature to alert only, then investigate",
+    "th": "ปรับ signature นั้นหรือตั้งให้แจ้งเตือนอย่างเดียว แล้วสืบสวน",
+    "why_th": "ถูก แก้เฉพาะจุดและยังป้องกันส่วนอื่น"
+   },
+   {
+    "key": "B",
+    "en": "Remove the IPS from the network for good",
+    "th": "ถอด IPS ออกถาวร",
+    "why_th": "ผิด เสียการป้องกันทั้งหมด"
+   },
+   {
+    "key": "C",
+    "en": "Ask customers to order by telephone",
+    "th": "ขอให้ลูกค้าสั่งทางโทรศัพท์",
+    "why_th": "ผิด ไม่ได้แก้ปัญหา"
+   },
+   {
+    "key": "D",
+    "en": "Ignore it, because blocking is always safer",
+    "th": "ไม่ต้องสนใจ เพราะปิดกั้นปลอดภัยกว่าเสมอ",
+    "why_th": "ผิด กระทบ availability"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "นี่คือ **false positive** ของระบบที่อยู่ inline จึงควรทดสอบ signature ใหม่ในโหมดแจ้งเตือนก่อน",
+  "lesson": "firewall-ids-vpn",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d4-033",
+  "topics": [
+   "cc-d4-network-cloud",
+   "network-basics"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "A remote worker's laptop is infected with malware and connects to the office through a full-tunnel VPN. What is the MAIN concern?",
+  "stem_th": "โน้ตบุ๊กของพนักงานทางไกลติดมัลแวร์และต่อเข้าออฟฟิศผ่าน full-tunnel VPN ความกังวลหลักคืออะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "The VPN will remove the malware's encryption",
+    "th": "VPN จะถอดการเข้ารหัสของมัลแวร์",
+    "why_th": "ผิด VPN ไม่ทำเช่นนั้น"
+   },
+   {
+    "key": "B",
+    "en": "The laptop will lose its MAC address",
+    "th": "โน้ตบุ๊กจะไม่มี MAC address",
+    "why_th": "ผิด ไม่เกี่ยวข้อง"
+   },
+   {
+    "key": "C",
+    "en": "The office will need more public IP addresses",
+    "th": "ออฟฟิศต้องมี public IP เพิ่ม",
+    "why_th": "ผิด ไม่ใช่ประเด็นความปลอดภัย"
+   },
+   {
+    "key": "D",
+    "en": "The VPN gives the malware a path into the network",
+    "th": "VPN เปิดทางให้มัลแวร์เข้าเครือข่าย",
+    "why_th": "ถูก VPN เข้ารหัสเส้นทาง แต่ไม่ได้ตรวจเครื่อง"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "ตรวจสภาพเครื่องก่อนให้เข้า (**posture check / NAC**) และจำกัดว่า VPN ไปถึงระบบใดได้",
+  "lesson": "firewall-ids-vpn",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d4-034",
+  "topics": [
+   "cc-d4-network-cloud",
+   "network-basics"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "Where should a public web server and its customer database be placed?",
+  "stem_th": "ควรวาง web server สาธารณะและฐานข้อมูลลูกค้าของมันไว้ที่ใด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Both in the DMZ with the same open rules",
+    "th": "ทั้งคู่ใน DMZ ด้วยกฎเปิดเหมือนกัน",
+    "why_th": "ผิด ฐานข้อมูลเปิดเผยเกินจำเป็น"
+   },
+   {
+    "key": "B",
+    "en": "Web server in the DMZ, database on an internal segment",
+    "th": "Web server ใน DMZ ฐานข้อมูลในส่วนภายใน",
+    "why_th": "ถูก คนนอกเข้าถึงเพียงเว็บ และจำกัดการเชื่อมต่อถึงฐานข้อมูล"
+   },
+   {
+    "key": "C",
+    "en": "Database in the DMZ, web server on an internal segment",
+    "th": "ฐานข้อมูลใน DMZ web server ภายใน",
+    "why_th": "ผิด สลับกัน"
+   },
+   {
+    "key": "D",
+    "en": "Both on the employee Wi-Fi network",
+    "th": "ทั้งคู่บน Wi-Fi พนักงาน",
+    "why_th": "ผิด ไม่มีการแยกเลย"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "อนุญาตเฉพาะ web server คุยกับฐานข้อมูล **เฉพาะ port ที่ต้องใช้**",
+  "lesson": "segmentation-zero-trust",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d4-035",
+  "topics": [
+   "cc-d4-network-cloud",
+   "network-basics"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "A company creates VLANs for finance and guests but places no filtering rules between them. What is the result?",
+  "stem_th": "บริษัทสร้าง VLAN ให้ฝ่ายการเงินและแขก แต่ไม่มีกฎกรองระหว่างกัน ผลคืออะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "The guest VLAN is now fully encrypted",
+    "th": "VLAN แขกถูกเข้ารหัสทั้งหมด",
+    "why_th": "ผิด VLAN ไม่ได้เข้ารหัส"
+   },
+   {
+    "key": "B",
+    "en": "Finance users can no longer reach the internet",
+    "th": "ฝ่ายการเงินใช้อินเทอร์เน็ตไม่ได้",
+    "why_th": "ผิด ไม่เกี่ยวกัน"
+   },
+   {
+    "key": "C",
+    "en": "Traffic may still be routed between the two VLANs",
+    "th": "Traffic ยังอาจถูก route ข้าม VLAN ได้",
+    "why_th": "ถูก VLAN แยกชั้น 2 แต่ router หรือ L3 switch ยังส่งข้ามได้"
+   },
+   {
+    "key": "D",
+    "en": "Malware cannot run on either VLAN",
+    "th": "มัลแวร์ทำงานไม่ได้ทั้งสอง VLAN",
+    "why_th": "ผิด VLAN ไม่ได้กันมัลแวร์ทำงาน"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "Segmentation ที่ได้ผล = **แบ่งส่วน + มีกฎควบคุมระหว่างส่วน**",
+  "lesson": "segmentation-zero-trust",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d4-036",
+  "topics": [
+   "cc-d4-network-cloud",
+   "network-basics"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "Which statement about Zero Trust is MOST accurate?",
+  "stem_th": "ข้อความใดเกี่ยวกับ Zero Trust ถูกต้องที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "It is a strategy applied through several technologies",
+    "th": "เป็นแนวทางที่ใช้หลายเทคโนโลยีร่วมกัน",
+    "why_th": "ถูก ไม่ใช่สินค้าชิ้นเดียว"
+   },
+   {
+    "key": "B",
+    "en": "It is a single product that replaces firewalls",
+    "th": "เป็นสินค้าชิ้นเดียวที่แทน firewall",
+    "why_th": "ผิด firewall ยังมีบทบาท"
+   },
+   {
+    "key": "C",
+    "en": "It means that employees cannot be trusted as people",
+    "th": "แปลว่าไว้ใจพนักงานไม่ได้ในฐานะคน",
+    "why_th": "ผิด หมายถึงไม่ให้ความไว้ใจโดยอัตโนมัติจากตำแหน่ง"
+   },
+   {
+    "key": "D",
+    "en": "It applies only to users outside the office",
+    "th": "ใช้เฉพาะคนนอกออฟฟิศ",
+    "why_th": "ผิด ใช้กับทุกคำขอ"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "องค์ประกอบสำคัญคือ **identity, สภาพอุปกรณ์, least privilege และการตรวจต่อเนื่อง**",
+  "lesson": "segmentation-zero-trust",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d4-037",
+  "topics": [
+   "cc-d4-network-cloud",
+   "cloud-security-basics"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "A developer finds a cloud access key in a public code repository. What should be done FIRST?",
+  "stem_th": "นักพัฒนาพบกุญแจเข้าถึง cloud ใน code repository สาธารณะ ควรทำอะไรก่อน",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Delete the line from the latest version only",
+    "th": "ลบบรรทัดนั้นในเวอร์ชันล่าสุดเท่านั้น",
+    "why_th": "ผิด ยังอยู่ในประวัติและอาจถูกคัดลอกแล้ว"
+   },
+   {
+    "key": "B",
+    "en": "Make the key longer in the documentation",
+    "th": "แก้เอกสารให้กุญแจยาวขึ้น",
+    "why_th": "ผิด ไม่มีผลกับกุญแจจริง"
+   },
+   {
+    "key": "C",
+    "en": "Wait to see whether anyone uses it",
+    "th": "รอดูว่ามีใครใช้ไหม",
+    "why_th": "ผิด มีโปรแกรมสแกนหากุญแจอยู่ตลอด"
+   },
+   {
+    "key": "D",
+    "en": "Revoke the key and issue a new one",
+    "th": "ยกเลิกกุญแจและออกใหม่",
+    "why_th": "ถูก หยุดการใช้กุญแจที่รั่วทันที"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "จากนั้นตรวจ log ว่าถูกใช้ไหม ลบออกจากประวัติ และใช้ที่เก็บ secret แทน",
+  "lesson": "cloud-shared-responsibility",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d4-038",
+  "topics": [
+   "cc-d4-network-cloud",
+   "cloud-security-basics"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "Several universities with the same research and compliance needs share one cloud environment. Which deployment model is this?",
+  "stem_th": "มหาวิทยาลัยหลายแห่งที่มีความต้องการด้านวิจัยและข้อกำหนดเหมือนกันใช้ cloud ร่วมกัน นี่คือ deployment model ใด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Public cloud",
+    "th": "Public cloud",
+    "why_th": "ผิด เปิดให้ลูกค้าทั่วไป"
+   },
+   {
+    "key": "B",
+    "en": "Community cloud",
+    "th": "Community cloud",
+    "why_th": "ถูก ใช้ร่วมในกลุ่มที่มีความต้องการเดียวกัน"
+   },
+   {
+    "key": "C",
+    "en": "Private cloud",
+    "th": "Private cloud",
+    "why_th": "ผิด ใช้องค์กรเดียว"
+   },
+   {
+    "key": "D",
+    "en": "Hybrid cloud",
+    "th": "Hybrid cloud",
+    "why_th": "ผิด ต้องผสมสองแบบขึ้นไป"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "คำใบ้คือ **several organizations + same needs**",
+  "lesson": "cloud-computing-basics",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d4-039",
+  "topics": [
+   "cc-d4-network-cloud",
+   "cloud-security-basics"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "Which contract item BEST tells a customer how much downtime a cloud provider allows?",
+  "stem_th": "ข้อใดในสัญญาบอกลูกค้าได้ดีที่สุดว่าผู้ให้บริการ cloud ยอมให้ระบบหยุดได้เท่าใด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "The code of ethics",
+    "th": "จรรยาบรรณ",
+    "why_th": "ผิด เป็นหลักประพฤติ"
+   },
+   {
+    "key": "B",
+    "en": "The non-disclosure agreement (NDA)",
+    "th": "ข้อตกลงไม่เปิดเผยข้อมูล (NDA)",
+    "why_th": "ผิด เกี่ยวกับความลับ"
+   },
+   {
+    "key": "C",
+    "en": "The service level agreement (SLA)",
+    "th": "ข้อตกลงระดับบริการ (SLA)",
+    "why_th": "ถูก ระบุ uptime และการชดเชย"
+   },
+   {
+    "key": "D",
+    "en": "The acceptable use policy",
+    "th": "นโยบายการใช้งานที่ยอมรับได้",
+    "why_th": "ผิด บอกว่าผู้ใช้ทำอะไรได้"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "การชดเชยตาม SLA มักน้อยกว่าความเสียหายจริง จึงยังต้องมี **แผน BC** ของตัวเอง",
+  "lesson": "cloud-shared-responsibility",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d4-040",
+  "topics": [
+   "cc-d4-network-cloud",
+   "network-basics"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "A power plant's IT team wants to run an aggressive vulnerability scan on live control systems. What is the BEST advice?",
+  "stem_th": "ทีม IT ของโรงไฟฟ้าต้องการสแกนช่องโหว่อย่างหนักบนระบบควบคุมที่ใช้งานอยู่ คำแนะนำใดดีที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Test on a copy or use passive methods with operators involved",
+    "th": "ทดสอบบนระบบจำลองหรือใช้วิธี passive โดยมีผู้ควบคุมระบบร่วมด้วย",
+    "why_th": "ถูก อุปกรณ์เก่าอาจหยุดทำงานเมื่อถูกสแกน"
+   },
+   {
+    "key": "B",
+    "en": "Scan at once, because scans never cause harm",
+    "th": "สแกนทันที เพราะไม่เคยก่อปัญหา",
+    "why_th": "ผิด ICS บางตัวค้างได้"
+   },
+   {
+    "key": "C",
+    "en": "Never assess control systems at all",
+    "th": "ไม่ต้องประเมินระบบควบคุมเลย",
+    "why_th": "ผิด ปล่อยความเสี่ยงไว้โดยไม่รู้"
+   },
+   {
+    "key": "D",
+    "en": "Connect the systems to the internet for scanning",
+    "th": "ต่อระบบเข้าอินเทอร์เน็ตเพื่อสแกน",
+    "why_th": "ผิด เพิ่มความเสี่ยงอย่างมาก"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "ใน OT **ความปลอดภัยของคนและความต่อเนื่อง** มาก่อน วิธีของ IT จึงใช้ตรง ๆ ไม่ได้เสมอไป",
+  "lesson": "wireless-iot-ics",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
  }
 ]

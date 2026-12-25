@@ -4,7 +4,7 @@ title_en: Cloud Computing Basics
 summary_th: รู้จักคุณลักษณะ 5 ข้อของ cloud ตาม NIST แยก IaaS, PaaS, SaaS และเลือก public, private, community หรือ hybrid ให้เหมาะกับงาน
 minutes: 12
 level: beginner
-quiz: [cc-d4-019, cc-d4-021, cc-d4-024, cc-d4-025, cc-d4-028]
+quiz: [cc-d4-019, cc-d4-021, cc-d4-024, cc-d4-025, cc-d4-028, cc-d4-038]
 sources:
   - { name: "NIST SP 800-145: The NIST Definition of Cloud Computing", url: "https://csrc.nist.gov/pubs/sp/800/145/final" }
 ---

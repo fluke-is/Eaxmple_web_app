@@ -4,7 +4,7 @@ title_en: TCP, UDP and Common Ports
 summary_th: ความต่างของ TCP และ UDP ขั้นตอน three-way handshake พร้อมตาราง port สำคัญ และคู่โปรโตคอลที่ปลอดภัยกับไม่ปลอดภัยที่ออกสอบบ่อย
 minutes: 14
 level: beginner
-quiz: [net-006, net-007, net-008, cc-d4-009]
+quiz: [net-006, net-007, net-008, cc-d4-009, net-013]
 sources:
   - { name: "RFC 9293: Transmission Control Protocol", url: "https://www.rfc-editor.org/rfc/rfc9293" }
   - { name: "RFC 768: User Datagram Protocol", url: "https://www.rfc-editor.org/rfc/rfc768" }

@@ -4,7 +4,7 @@ title_en: Identity Lifecycle Management
 summary_th: จัดการบัญชีตั้งแต่เข้าทำงาน ย้ายแผนก จนลาออก ด้วยโมเดล Joiner-Mover-Leaver ป้องกัน privilege creep และดูแล service account กับบัญชีสิทธิ์สูง
 minutes: 12
 level: beginner
-quiz: [cc-d3-001, cc-d3-002, cc-d3-004, cc-d3-009, cc-d3-010, cc-d3-011, cc-d3-021, cc-d3-022, cc-d3-023, cc-d3-024]
+quiz: [cc-d3-001, cc-d3-002, cc-d3-004, cc-d3-009, cc-d3-010, cc-d3-011, cc-d3-021, cc-d3-022, cc-d3-023, cc-d3-024, cc-d3-029, cc-d3-030, cc-d3-031, cc-d3-032]
 sources:
   - { name: "ISC2 CC Exam Outline, objective 3.1", url: "https://www.isc2.org/certifications/cc/cc-certification-exam-outline" }
 ---

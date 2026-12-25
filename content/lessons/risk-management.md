@@ -4,7 +4,7 @@ title_en: Risk Management
 summary_th: เข้าใจ asset, threat, vulnerability และ risk ประเมินด้วยโอกาสกับผลกระทบ เลือกวิธีจัดการ 4 แบบ และแยก inherent, residual กับ risk appetite
 minutes: 15
 level: beginner
-quiz: [cc-d1-003, cc-d1-007, cc-d1-008, cc-d1-013, cc-d1-017, cc-d1-018, cc-d1-025, cc-d1-026]
+quiz: [cc-d1-003, cc-d1-007, cc-d1-008, cc-d1-013, cc-d1-017, cc-d1-018, cc-d1-025, cc-d1-026, cc-d1-037, cc-d1-038, cc-d1-039, cc-d1-040]
 sources:
   - { name: "NIST SP 800-30 Rev. 1: Guide for Conducting Risk Assessments", url: "https://csrc.nist.gov/pubs/sp/800/30/r1/final" }
 ---

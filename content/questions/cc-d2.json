@@ -1209,5 +1209,653 @@
    "url": null,
    "license": "original"
   }
+ },
+ {
+  "id": "cc-d2-027",
+  "topics": [
+   "cc-d2-security-governance"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "A company operates in five countries and tracks each country's security rules in separate spreadsheets, causing duplicate work. What would help MOST?",
+  "stem_th": "บริษัทดำเนินงานในห้าประเทศและติดตามกฎของแต่ละประเทศในไฟล์แยกกัน ทำให้งานซ้ำ สิ่งใดช่วยได้มากที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Following only the rules of the largest country",
+    "th": "ทำตามกฎของประเทศใหญ่ที่สุดเท่านั้น",
+    "why_th": "ผิด ละเมิดกฎของประเทศอื่น"
+   },
+   {
+    "key": "B",
+    "en": "Creating a separate security team for each rule",
+    "th": "ตั้งทีมแยกสำหรับกฎแต่ละข้อ",
+    "why_th": "ผิด เพิ่มงานซ้ำ"
+   },
+   {
+    "key": "C",
+    "en": "Mapping all requirements to one common set of controls",
+    "th": "จับคู่ข้อกำหนดทั้งหมดเข้ากับชุด control กลาง",
+    "why_th": "ถูก ทำครั้งเดียวและใช้พิสูจน์ได้หลายกฎ"
+   },
+   {
+    "key": "D",
+    "en": "Waiting until each regulator sends a warning",
+    "th": "รอให้หน่วยงานกำกับเตือน",
+    "why_th": "ผิด ไม่ใช่การบริหารความเสี่ยง"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "นี่คือคุณค่าหลักของ **GRC** ที่รวมงานไว้ด้วยกัน",
+  "lesson": "grc-and-metrics",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d2-028",
+  "topics": [
+   "cc-d2-security-governance"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "The average time to detect incidents rose from 2 days to 9 days this year. What does this trend MOST likely suggest?",
+  "stem_th": "เวลาเฉลี่ยในการตรวจพบเหตุเพิ่มจาก 2 วันเป็น 9 วันในปีนี้ แนวโน้มนี้น่าจะบอกอะไรมากที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Monitoring or triage has become less effective",
+    "th": "การเฝ้าระวังหรือคัดกรองมีประสิทธิภาพลดลง",
+    "why_th": "ถูก MTTD ที่สูงขึ้นแปลว่าพบช้าลง"
+   },
+   {
+    "key": "B",
+    "en": "Systems are being restored more quickly",
+    "th": "กู้ระบบได้เร็วขึ้น",
+    "why_th": "ผิด MTTD ไม่ได้วัดการกู้คืน"
+   },
+   {
+    "key": "C",
+    "en": "The number of attackers has fallen",
+    "th": "ผู้โจมตีน้อยลง",
+    "why_th": "ผิด ตัวชี้วัดนี้ไม่ได้บอก"
+   },
+   {
+    "key": "D",
+    "en": "Backups are completing on time",
+    "th": "Backup เสร็จตรงเวลา",
+    "why_th": "ผิด ไม่เกี่ยวข้อง"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "**MTTD** ยิ่งต่ำยิ่งดี ควรหาสาเหตุ เช่น แหล่ง log หาย หรือ alert มากเกินไป",
+  "lesson": "grc-and-metrics",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d2-029",
+  "topics": [
+   "cc-d2-security-governance"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "Which measure is a key performance indicator (KPI) for patch management?",
+  "stem_th": "ข้อใดเป็น KPI ของงาน patch management",
+  "choices": [
+   {
+    "key": "A",
+    "en": "The name of the patching tool",
+    "th": "ชื่อเครื่องมือที่ใช้แพตช์",
+    "why_th": "ผิด ไม่ใช่การวัดผล"
+   },
+   {
+    "key": "B",
+    "en": "The vendor's office address",
+    "th": "ที่อยู่ของผู้ผลิต",
+    "why_th": "ผิด ไม่เกี่ยวข้อง"
+   },
+   {
+    "key": "C",
+    "en": "The company's annual revenue",
+    "th": "รายได้ต่อปีของบริษัท",
+    "why_th": "ผิด เป็นตัวชี้วัดทางธุรกิจ ไม่ใช่งานแพตช์"
+   },
+   {
+    "key": "D",
+    "en": "Percentage of critical patches installed within 14 days",
+    "th": "สัดส่วนแพตช์สำคัญที่ติดตั้งภายใน 14 วัน",
+    "why_th": "ถูก วัดผลงานเทียบเป้าหมาย"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "KPI ที่ดีมี **เป้าหมายและกรอบเวลา**",
+  "lesson": "grc-and-metrics",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d2-030",
+  "topics": [
+   "cc-d2-security-governance"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "A hospital restores its systems 3 hours after a failure, but 6 hours of data are missing. The RTO is 4 hours and the RPO is 1 hour. Which statement is correct?",
+  "stem_th": "โรงพยาบาลกู้ระบบได้ใน 3 ชั่วโมง แต่ข้อมูลหายไป 6 ชั่วโมง กำหนด RTO 4 ชั่วโมง และ RPO 1 ชั่วโมง ข้อความใดถูก",
+  "choices": [
+   {
+    "key": "A",
+    "en": "The RPO was met, but the RTO was missed",
+    "th": "ผ่าน RPO แต่ไม่ผ่าน RTO",
+    "why_th": "ผิด สลับกัน"
+   },
+   {
+    "key": "B",
+    "en": "The RTO was met, but the RPO was missed",
+    "th": "ผ่าน RTO แต่ไม่ผ่าน RPO",
+    "why_th": "ถูก กู้ทัน 4 ชั่วโมง แต่ข้อมูลหายเกิน 1 ชั่วโมง"
+   },
+   {
+    "key": "C",
+    "en": "Both objectives were met",
+    "th": "ผ่านทั้งสอง",
+    "why_th": "ผิด ข้อมูลหายเกินกำหนด"
+   },
+   {
+    "key": "D",
+    "en": "Both objectives were missed",
+    "th": "ไม่ผ่านทั้งสอง",
+    "why_th": "ผิด กู้ระบบทันเวลา"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "เวลากู้ 3 ไม่เกิน 4 จึงผ่าน **RTO** ข้อมูลหาย 6 มากกว่า 1 จึงไม่ผ่าน **RPO** แก้ด้วยการ backup ถี่ขึ้น",
+  "lesson": "business-continuity-disaster-recovery",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d2-031",
+  "topics": [
+   "cc-d2-security-governance"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "Full backups run on Sunday and incremental backups run on all other nights. The server fails on Wednesday morning. Which backups are needed for a complete restore?",
+  "stem_th": "ทำ full backup วันอาทิตย์ และ incremental ทุกคืนที่เหลือ server เสียเช้าวันพุธ ต้องใช้ชุดใดเพื่อกู้ให้ครบ",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Sunday full and Tuesday incremental only",
+    "th": "Full วันอาทิตย์ และ incremental วันอังคารเท่านั้น",
+    "why_th": "ผิด ขาดการเปลี่ยนแปลงของวันจันทร์"
+   },
+   {
+    "key": "B",
+    "en": "Tuesday incremental only",
+    "th": "Incremental วันอังคารเท่านั้น",
+    "why_th": "ผิด ไม่มีข้อมูลตั้งต้น"
+   },
+   {
+    "key": "C",
+    "en": "Sunday full, Monday incremental and Tuesday incremental",
+    "th": "Full วันอาทิตย์ incremental วันจันทร์และวันอังคาร",
+    "why_th": "ถูก ต้องใช้ทุกชุดตามลำดับ"
+   },
+   {
+    "key": "D",
+    "en": "Sunday full only",
+    "th": "Full วันอาทิตย์เท่านั้น",
+    "why_th": "ผิด เสียข้อมูลของจันทร์และอังคาร"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "ถ้าเป็น **differential** จะใช้เพียง full กับชุดล่าสุดคือวันอังคาร",
+  "lesson": "business-continuity-disaster-recovery",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d2-032",
+  "topics": [
+   "cc-d2-security-governance"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "Ransomware encrypted a company's servers and also its online backup drive. Which measure would have helped MOST?",
+  "stem_th": "Ransomware เข้ารหัส server ของบริษัทและไดรฟ์ backup ที่ต่ออยู่ด้วย มาตรการใดจะช่วยได้มากที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "An offline or immutable backup copy",
+    "th": "Backup ที่ offline หรือแก้ไขไม่ได้",
+    "why_th": "ถูก มัลแวร์เข้าไปแก้ไม่ได้"
+   },
+   {
+    "key": "B",
+    "en": "A second online drive on the same server",
+    "th": "ไดรฟ์ online ตัวที่สองบน server เดิม",
+    "why_th": "ผิด ถูกเข้ารหัสไปพร้อมกัน"
+   },
+   {
+    "key": "C",
+    "en": "RAID on the backup drive",
+    "th": "RAID บนไดรฟ์ backup",
+    "why_th": "ผิด กันดิสก์เสีย ไม่ได้กัน ransomware"
+   },
+   {
+    "key": "D",
+    "en": "A faster network connection",
+    "th": "เครือข่ายที่เร็วขึ้น",
+    "why_th": "ผิด ไม่เกี่ยวข้อง"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "กฎ 3-2-1 ควรมีอย่างน้อยหนึ่งชุดที่ **offline หรือ immutable**",
+  "lesson": "business-continuity-disaster-recovery",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d2-033",
+  "topics": [
+   "cc-d2-security-governance"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "Two internet links enter a building through the same cable duct. What is the MAIN weakness?",
+  "stem_th": "ลิงก์อินเทอร์เน็ตสองเส้นเข้าอาคารผ่านท่อเดียวกัน จุดอ่อนหลักคืออะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "The links will always be too slow",
+    "th": "ลิงก์จะช้าเสมอ",
+    "why_th": "ผิด ไม่เกี่ยวกับความเร็ว"
+   },
+   {
+    "key": "B",
+    "en": "Two links cannot use encryption",
+    "th": "ลิงก์สองเส้นใช้การเข้ารหัสไม่ได้",
+    "why_th": "ผิด เข้ารหัสได้ตามปกติ"
+   },
+   {
+    "key": "C",
+    "en": "The company has too much redundancy",
+    "th": "บริษัทมีระบบสำรองมากเกินไป",
+    "why_th": "ผิด จริง ๆ แล้วยังสำรองไม่พอ"
+   },
+   {
+    "key": "D",
+    "en": "The duct is a single point of failure",
+    "th": "ท่อเป็น single point of failure",
+    "why_th": "ถูก ท่อขาดก็ล่มทั้งสองเส้น"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "Redundancy ต้องดูทั้งเส้นทาง: **ผู้ให้บริการ ท่อ อุปกรณ์ และไฟ**",
+  "lesson": "business-continuity-disaster-recovery",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d2-034",
+  "topics": [
+   "cc-d2-security-governance"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "What should be completed BEFORE recovery objectives such as RTO are set?",
+  "stem_th": "ควรทำอะไรให้เสร็จก่อนกำหนดเป้าหมายการกู้คืน เช่น RTO",
+  "choices": [
+   {
+    "key": "A",
+    "en": "A full interruption test",
+    "th": "การทดสอบแบบหยุดระบบจริง",
+    "why_th": "ผิด ทำหลังมีแผนแล้ว"
+   },
+   {
+    "key": "B",
+    "en": "A business impact analysis",
+    "th": "การวิเคราะห์ผลกระทบทางธุรกิจ (BIA)",
+    "why_th": "ถูก บอกว่างานใดสำคัญและหยุดได้นานเท่าใด"
+   },
+   {
+    "key": "C",
+    "en": "A purchase of a hot site",
+    "th": "การซื้อ hot site",
+    "why_th": "ผิด ต้องรู้ RTO ก่อนจึงเลือกได้"
+   },
+   {
+    "key": "D",
+    "en": "A press release",
+    "th": "การแถลงข่าว",
+    "why_th": "ผิด ไม่เกี่ยวข้อง"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "ลำดับ: **BIA**, กำหนด RTO/RPO, เลือกกลยุทธ์, เขียนแผน, ทดสอบ",
+  "lesson": "business-continuity-disaster-recovery",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d2-035",
+  "topics": [
+   "cc-d2-security-governance",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "An employee receives a video call that looks and sounds like the CFO and requests a secret urgent transfer. What is the BEST action?",
+  "stem_th": "พนักงานได้รับวิดีโอคอลที่หน้าตาและเสียงเหมือน CFO ขอให้โอนเงินด่วนและเก็บเป็นความลับ ควรทำอย่างไรดีที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Make the transfer, because the face was visible",
+    "th": "โอนเลย เพราะเห็นหน้าแล้ว",
+    "why_th": "ผิด อาจเป็น deepfake"
+   },
+   {
+    "key": "B",
+    "en": "Ask the caller to turn the camera off and on",
+    "th": "ขอให้ปิดเปิดกล้อง",
+    "why_th": "ผิด ไม่ใช่การยืนยันที่เชื่อถือได้"
+   },
+   {
+    "key": "C",
+    "en": "Verify the request through a separate known channel",
+    "th": "ยืนยันผ่านช่องทางอื่นที่รู้จัก",
+    "why_th": "ถูก ภาพและเสียงปลอมด้วย AI ได้"
+   },
+   {
+    "key": "D",
+    "en": "Send half of the money to test the account",
+    "th": "โอนครึ่งหนึ่งเพื่อทดสอบบัญชี",
+    "why_th": "ผิด เสียเงินไปแล้ว"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "ความลับและความเร่งด่วนเป็นสัญญาณเตือน ยึด **กระบวนการอนุมัติ** ไม่ใช่หน้าหรือเสียง",
+  "lesson": "social-engineering-awareness",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d2-036",
+  "topics": [
+   "cc-d2-security-governance",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "An attacker leaves infected USB drives labeled 'Salaries' in a company parking lot. Which technique is this?",
+  "stem_th": "ผู้โจมตีวาง USB ติดมัลแวร์เขียนว่า “เงินเดือน” ไว้ในลานจอดรถบริษัท นี่คือเทคนิคใด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Baiting",
+    "th": "Baiting",
+    "why_th": "ถูก ใช้ความอยากรู้เป็นเหยื่อล่อ"
+   },
+   {
+    "key": "B",
+    "en": "Vishing",
+    "th": "Vishing",
+    "why_th": "ผิด ใช้โทรศัพท์"
+   },
+   {
+    "key": "C",
+    "en": "Shoulder surfing",
+    "th": "Shoulder surfing",
+    "why_th": "ผิด คือแอบมองหน้าจอหรือการพิมพ์"
+   },
+   {
+    "key": "D",
+    "en": "Dumpster diving",
+    "th": "Dumpster diving",
+    "why_th": "ผิด คือค้นถังขยะหาข้อมูล"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "ถ้าเจอ USB ไม่รู้ที่มา **อย่าเสียบ** ให้ส่งทีมความปลอดภัย",
+  "lesson": "social-engineering-awareness",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d2-037",
+  "topics": [
+   "cc-d2-security-governance",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "Which training approach is MOST likely to reduce risk in the finance team?",
+  "stem_th": "วิธีอบรมใดน่าจะลดความเสี่ยงของทีมการเงินได้มากที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "One long general session every five years",
+    "th": "ครั้งเดียวยาว ๆ ทุกห้าปี",
+    "why_th": "ผิด ลืมและไม่ตรงงาน"
+   },
+   {
+    "key": "B",
+    "en": "A technical course on router configuration",
+    "th": "คอร์สเทคนิคเรื่องการตั้งค่า router",
+    "why_th": "ผิด ไม่ตรงกับงานของทีม"
+   },
+   {
+    "key": "C",
+    "en": "An email telling everyone to be careful",
+    "th": "อีเมลบอกให้ทุกคนระวัง",
+    "why_th": "ผิด กว้างเกินไป ไม่ได้ฝึกอะไร"
+   },
+   {
+    "key": "D",
+    "en": "Short, regular sessions on payment fraud",
+    "th": "ช่วงสั้น ๆ สม่ำเสมอเรื่องการหลอกโอนเงิน",
+    "why_th": "ถูก ตรงกับงานและทำซ้ำ"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "อบรมให้ **ตรงบทบาท สั้น และบ่อย** แล้ววัดจากพฤติกรรม",
+  "lesson": "social-engineering-awareness",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d2-038",
+  "topics": [
+   "cc-d2-security-governance",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "What is the MAIN benefit of using a password manager?",
+  "stem_th": "ประโยชน์หลักของการใช้ password manager คืออะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "It removes the need for any master secret",
+    "th": "ไม่ต้องมีรหัสหลักเลย",
+    "why_th": "ผิด ยังต้องมีรหัสหลักหรือวิธีปลดล็อก"
+   },
+   {
+    "key": "B",
+    "en": "It makes unique, strong passwords practical",
+    "th": "ทำให้ใช้รหัสที่แข็งแรงและไม่ซ้ำได้จริง",
+    "why_th": "ถูก คนไม่ต้องจำทุกรหัส"
+   },
+   {
+    "key": "C",
+    "en": "It lets a team share one account safely",
+    "th": "ให้ทีมใช้บัญชีเดียวกันอย่างปลอดภัย",
+    "why_th": "ผิด ไม่ใช่ประโยชน์หลัก และบัญชีร่วมควรเลี่ยง"
+   },
+   {
+    "key": "D",
+    "en": "It guarantees that no site is breached",
+    "th": "รับประกันว่าไม่มีเว็บใดถูกเจาะ",
+    "why_th": "ผิด ควบคุมความปลอดภัยของเว็บอื่นไม่ได้"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "รหัสไม่ซ้ำช่วยกัน **credential stuffing** คือการนำรหัสที่รั่วจากเว็บหนึ่งไปลองอีกเว็บ",
+  "lesson": "social-engineering-awareness",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d2-039",
+  "topics": [
+   "cc-d2-security-governance"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "A business unit wants to use an unapproved cloud tool that would speed up its work. What should the security team do FIRST?",
+  "stem_th": "หน่วยธุรกิจอยากใช้เครื่องมือ cloud ที่ยังไม่อนุมัติซึ่งช่วยให้งานเร็วขึ้น ทีมความปลอดภัยควรทำอะไรก่อน",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Reject it, because all new tools are unsafe",
+    "th": "ปฏิเสธ เพราะเครื่องมือใหม่ไม่ปลอดภัยทั้งหมด",
+    "why_th": "ผิด อาจผลักให้คนแอบใช้"
+   },
+   {
+    "key": "B",
+    "en": "Approve it, because it helps the business",
+    "th": "อนุมัติ เพราะช่วยธุรกิจ",
+    "why_th": "ผิด ยังไม่รู้ความเสี่ยง"
+   },
+   {
+    "key": "C",
+    "en": "Understand the need and assess the risk of the tool",
+    "th": "ทำความเข้าใจความต้องการและประเมินความเสี่ยง",
+    "why_th": "ถูก สมดุลระหว่างธุรกิจกับความปลอดภัย"
+   },
+   {
+    "key": "D",
+    "en": "Ignore it until an incident happens",
+    "th": "ไม่สนใจจนกว่าจะเกิดเหตุ",
+    "why_th": "ผิด ปล่อยให้เป็น shadow IT"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "ความปลอดภัยมีหน้าที่ **สนับสนุนธุรกิจ** ให้ทำงานได้ในระดับความเสี่ยงที่รับได้",
+  "lesson": "grc-and-metrics",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d2-040",
+  "topics": [
+   "cc-d2-security-governance"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "Which site strategy BEST fits a system with an RTO of 15 minutes?",
+  "stem_th": "ระบบที่มี RTO 15 นาทีเหมาะกับศูนย์สำรองแบบใดที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Hot site",
+    "th": "Hot site",
+    "why_th": "ถูก พร้อมรับงานเกือบทันที"
+   },
+   {
+    "key": "B",
+    "en": "Warm site",
+    "th": "Warm site",
+    "why_th": "ผิด มักใช้หลายชั่วโมงขึ้นไป"
+   },
+   {
+    "key": "C",
+    "en": "Cold site",
+    "th": "Cold site",
+    "why_th": "ผิด ใช้หลายวันขึ้นไป"
+   },
+   {
+    "key": "D",
+    "en": "No alternate site",
+    "th": "ไม่มีศูนย์สำรอง",
+    "why_th": "ผิด กู้ไม่ทันแน่นอน"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "RTO ยิ่งสั้น ค่าใช้จ่ายยิ่งสูง จึงใช้ hot site เฉพาะระบบที่ **BIA** บอกว่าสำคัญจริง",
+  "lesson": "business-continuity-disaster-recovery",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
  }
 ]

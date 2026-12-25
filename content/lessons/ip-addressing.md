@@ -4,7 +4,7 @@ title_en: IP Addressing, Subnets and NAT
 summary_th: อ่าน IPv4 และ IPv6 ให้เป็น แยก private กับ public IP เข้าใจ subnet mask และ CIDR คำนวณจำนวนเครื่อง และรู้ว่า NAT ทำงานอย่างไร
 minutes: 18
 level: beginner
-quiz: [net-003, net-004, net-005, cc-d4-005]
+quiz: [net-003, net-004, net-005, cc-d4-005, net-015]
 sources:
   - { name: "RFC 1918: Address Allocation for Private Internets", url: "https://www.rfc-editor.org/rfc/rfc1918" }
   - { name: "RFC 4632: Classless Inter-domain Routing", url: "https://www.rfc-editor.org/rfc/rfc4632" }

@@ -4,7 +4,7 @@ title_en: Security Control Types and Functions
 summary_th: แยก technical, administrative และ physical control พร้อมหน้าที่ preventive, detective, corrective, deterrent และ compensating ด้วยตัวอย่างจริง
 minutes: 11
 level: beginner
-quiz: [cc-d1-005, cc-d1-009, cc-d1-014, cc-d1-019, cc-d1-020, cc-d1-027, cc-d1-028]
+quiz: [cc-d1-005, cc-d1-009, cc-d1-014, cc-d1-019, cc-d1-020, cc-d1-027, cc-d1-028, cc-d1-041, cc-d1-042, cc-d1-043]
 sources:
   - { name: "ISC2 CC Exam Outline, objective 1.4", url: "https://www.isc2.org/certifications/cc/cc-certification-exam-outline" }
 ---

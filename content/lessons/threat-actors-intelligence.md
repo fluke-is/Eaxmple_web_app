@@ -4,7 +4,7 @@ title_en: Threat Actors, Threat Intelligence and Frameworks
 summary_th: รู้จักผู้โจมตีและแรงจูงใจ ใช้ threat intelligence ให้เกิดประโยชน์ แยก IOC กับ TTP และเข้าใจ Cyber Kill Chain กับ MITRE ATT&CK
 minutes: 13
 level: intermediate
-quiz: [cc-d5-015, cc-d5-030, cc-d5-031, cc-d5-032]
+quiz: [cc-d5-015, cc-d5-030, cc-d5-031, cc-d5-032, cc-d5-045, cc-d5-046]
 sources:
   - { name: "MITRE ATT&CK", url: "https://attack.mitre.org/" }
   - { name: "ISC2 CC Exam Outline, objective 5.2", url: "https://www.isc2.org/certifications/cc/cc-certification-exam-outline" }

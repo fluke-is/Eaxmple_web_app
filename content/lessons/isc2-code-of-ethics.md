@@ -4,7 +4,7 @@ title_en: ISC2 Code of Ethics, Due Care and Due Diligence
 summary_th: เข้าใจ canon ทั้ง 4 ข้อของ ISC2 ฝึกตัดสินสถานการณ์จริง และแยก due care กับ due diligence ซึ่งอยู่ใน outline CC ฉบับกันยายน 2026
 minutes: 10
 level: beginner
-quiz: [cc-d1-011, cc-d1-012, cc-d1-031, cc-d1-032, cc-d1-033]
+quiz: [cc-d1-011, cc-d1-012, cc-d1-031, cc-d1-032, cc-d1-033, cc-d1-047, cc-d1-048, cc-d1-049]
 sources:
   - { name: "ISC2 Code of Ethics", url: "https://www.isc2.org/ethics" }
 ---

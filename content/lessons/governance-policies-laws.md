@@ -4,7 +4,7 @@ title_en: Laws, Frameworks, Policies, Standards and Procedures
 summary_th: แยก policy, standard, procedure และ guideline รู้จัก GDPR, PDPA, PCI DSS, ISO 27001, NIST CSF 2.0 และ CIS Controls ว่าใช้เมื่อใด
 minutes: 14
 level: beginner
-quiz: [cc-d1-004, cc-d1-010, cc-d1-021, cc-d1-022, cc-d1-029, cc-d1-030]
+quiz: [cc-d1-004, cc-d1-010, cc-d1-021, cc-d1-022, cc-d1-029, cc-d1-030, cc-d1-044, cc-d1-045, cc-d1-046]
 sources:
   - { name: "NIST Cybersecurity Framework 2.0", url: "https://www.nist.gov/cyberframework" }
   - { name: "CIS Critical Security Controls", url: "https://www.cisecurity.org/controls" }

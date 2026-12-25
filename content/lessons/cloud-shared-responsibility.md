@@ -4,7 +4,7 @@ title_en: Shared Responsibility and Cloud Protection
 summary_th: รู้ว่าผู้ให้บริการกับลูกค้ารับผิดชอบส่วนใดใน IaaS, PaaS, SaaS ป้องกันการตั้งค่าผิดที่ทำให้ข้อมูลรั่ว และเข้าใจ SLA กับ CASB
 minutes: 11
 level: beginner
-quiz: [cc-d4-020, cc-d4-022, cc-d4-029, cc-d4-030]
+quiz: [cc-d4-020, cc-d4-022, cc-d4-029, cc-d4-030, cc-d4-037, cc-d4-039]
 sources:
   - { name: "ISC2 CC Exam Outline, objective 4.3", url: "https://www.isc2.org/certifications/cc/cc-certification-exam-outline" }
 ---

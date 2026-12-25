@@ -4,7 +4,7 @@ title_en: GRC and Measuring Security Effectiveness
 summary_th: เข้าใจ governance, risk และ compliance ว่าทำงานร่วมกันอย่างไร พร้อมแยก metric, KPI และ KRI และเลือก dashboard, scorecard หรือ report ให้ตรงผู้อ่าน
 minutes: 13
 level: intermediate
-quiz: [cc-d2-001, cc-d2-002, cc-d2-009, cc-d2-016, cc-d2-017, cc-d2-018, cc-d2-019, cc-d2-020]
+quiz: [cc-d2-001, cc-d2-002, cc-d2-009, cc-d2-016, cc-d2-017, cc-d2-018, cc-d2-019, cc-d2-020, cc-d2-027, cc-d2-028, cc-d2-029, cc-d2-039]
 sources:
   - { name: "ISC2 CC Exam Outline, objectives 2.1 and 2.4", url: "https://www.isc2.org/certifications/cc/cc-certification-exam-outline" }
   - { name: "NIST SP 800-55 Vol. 1: Measurement Guide for Information Security", url: "https://csrc.nist.gov/pubs/sp/800/55/v1/final" }

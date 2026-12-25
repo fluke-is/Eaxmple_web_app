@@ -1311,5 +1311,659 @@
    "url": null,
    "license": "original"
   }
+ },
+ {
+  "id": "cc-d3-029",
+  "topics": [
+   "cc-d3-iam"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "A new analyst is given access by copying the account of a colleague who has worked there for ten years. What is the MAIN risk?",
+  "stem_th": "นักวิเคราะห์ใหม่ได้สิทธิ์โดยคัดลอกจากบัญชีของเพื่อนที่ทำงานมาสิบปี ความเสี่ยงหลักคืออะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "The colleague's account will stop working",
+    "th": "บัญชีของเพื่อนจะใช้ไม่ได้",
+    "why_th": "ผิด การคัดลอกไม่กระทบบัญชีเดิม"
+   },
+   {
+    "key": "B",
+    "en": "The new user cannot be authenticated",
+    "th": "ผู้ใช้ใหม่ยืนยันตัวตนไม่ได้",
+    "why_th": "ผิด มีบัญชีของตัวเอง"
+   },
+   {
+    "key": "C",
+    "en": "The accounts will share one password",
+    "th": "สองบัญชีจะใช้รหัสเดียวกัน",
+    "why_th": "ผิด โดยปกติคัดลอกเพียงสิทธิ์"
+   },
+   {
+    "key": "D",
+    "en": "The new user inherits rights the job does not need",
+    "th": "ได้สิทธิ์ที่งานไม่ต้องใช้ติดมาด้วย",
+    "why_th": "ถูก สิทธิ์ที่สะสมมาถูกคัดลอกต่อ"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "ให้สิทธิ์จาก **role ที่กำหนดไว้** ไม่ใช่จากคนที่นั่งข้างกัน",
+  "lesson": "identity-lifecycle",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d3-030",
+  "topics": [
+   "cc-d3-iam"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "During an access review, a manager approves all 300 entries in two minutes. What is the BEST conclusion?",
+  "stem_th": "ในการทบทวนสิทธิ์ ผู้จัดการอนุมัติครบ 300 รายการภายในสองนาที ข้อสรุปใดดีที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "The access rights must all be correct",
+    "th": "สิทธิ์ทั้งหมดต้องถูกต้อง",
+    "why_th": "ผิด ไม่มีหลักฐานว่าได้ตรวจ"
+   },
+   {
+    "key": "B",
+    "en": "The review was not effective and needs improvement",
+    "th": "การทบทวนไม่ได้ผลและต้องปรับปรุง",
+    "why_th": "ถูก เป็นการกดผ่านโดยไม่ได้ดู"
+   },
+   {
+    "key": "C",
+    "en": "Access reviews are no longer required",
+    "th": "ไม่ต้องทบทวนสิทธิ์อีก",
+    "why_th": "ผิด ยิ่งต้องแก้กระบวนการ"
+   },
+   {
+    "key": "D",
+    "en": "The manager should receive more rights",
+    "th": "ควรเพิ่มสิทธิ์ให้ผู้จัดการ",
+    "why_th": "ผิด ไม่เกี่ยวข้อง"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "เรียกว่า **rubber stamping** แก้โดยแบ่งเป็นชุดเล็ก เน้นสิทธิ์เสี่ยงสูงก่อน และแสดงว่าไม่ได้ใช้สิทธิ์นานเท่าไร",
+  "lesson": "identity-lifecycle",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d3-031",
+  "topics": [
+   "cc-d3-iam"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "Why should administrators have a separate standard account for email and web browsing?",
+  "stem_th": "ทำไมผู้ดูแลระบบควรมีบัญชีธรรมดาแยกไว้ใช้อีเมลและท่องเว็บ",
+  "choices": [
+   {
+    "key": "A",
+    "en": "To make web pages load faster",
+    "th": "ให้เว็บโหลดเร็วขึ้น",
+    "why_th": "ผิด ไม่เกี่ยวข้อง"
+   },
+   {
+    "key": "B",
+    "en": "To avoid paying for licenses",
+    "th": "เลี่ยงค่าใบอนุญาต",
+    "why_th": "ผิด อาจเสียเพิ่มด้วยซ้ำ"
+   },
+   {
+    "key": "C",
+    "en": "To limit exposure of privileged credentials",
+    "th": "ลดโอกาสที่บัญชีสิทธิ์สูงจะถูกโจมตี",
+    "why_th": "ถูก ถ้าคลิกมัลแวร์ มัลแวร์จะได้เพียงสิทธิ์ธรรมดา"
+   },
+   {
+    "key": "D",
+    "en": "To let others use the admin account",
+    "th": "ให้คนอื่นใช้บัญชี admin ได้",
+    "why_th": "ผิด ไม่ควรใช้บัญชีร่วม"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "ใช้สิทธิ์สูง **เฉพาะตอนที่ต้องใช้**",
+  "lesson": "identity-lifecycle",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d3-032",
+  "topics": [
+   "cc-d3-iam"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "A contractor's project ends on March 31. Which control BEST prevents access after that date?",
+  "stem_th": "โครงการของผู้รับจ้างสิ้นสุดวันที่ 31 มีนาคม control ใดป้องกันการเข้าถึงหลังวันนั้นได้ดีที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "An account expiration date set at creation",
+    "th": "ตั้งวันหมดอายุของบัญชีตั้งแต่สร้าง",
+    "why_th": "ถูก ปิดเองแม้ไม่มีใครจำได้"
+   },
+   {
+    "key": "B",
+    "en": "A reminder on the manager's calendar",
+    "th": "ตั้งเตือนในปฏิทินผู้จัดการ",
+    "why_th": "ผิด ขึ้นกับคนซึ่งลืมได้"
+   },
+   {
+    "key": "C",
+    "en": "A longer and more complex password",
+    "th": "รหัสผ่านที่ยาวและซับซ้อนขึ้น",
+    "why_th": "ผิด เจ้าตัวรู้รหัสอยู่แล้ว"
+   },
+   {
+    "key": "D",
+    "en": "A promise in the contract not to log in",
+    "th": "ข้อสัญญาว่าจะไม่ล็อกอิน",
+    "why_th": "ผิด ไม่ได้ป้องกันทางเทคนิค"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "รู้วันจบล่วงหน้า ให้ **ตั้งหมดอายุอัตโนมัติ** และต่ออายุเมื่อมีผู้อนุมัติเท่านั้น",
+  "lesson": "identity-lifecycle",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d3-033",
+  "topics": [
+   "cc-d3-iam",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "A stolen password database is used to log in to many other websites automatically. Which attack is this?",
+  "stem_th": "ฐานรหัสผ่านที่ถูกขโมยถูกนำไปลองล็อกอินเว็บอื่นจำนวนมากโดยอัตโนมัติ นี่คือการโจมตีใด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Brute force",
+    "th": "Brute force",
+    "why_th": "ผิด ลองทุกความเป็นไปได้ ไม่ได้ใช้รหัสที่รั่ว"
+   },
+   {
+    "key": "B",
+    "en": "Password spraying",
+    "th": "Password spraying",
+    "why_th": "ผิด ลองรหัสยอดนิยมไม่กี่ตัวกับหลายบัญชี"
+   },
+   {
+    "key": "C",
+    "en": "Shoulder surfing",
+    "th": "Shoulder surfing",
+    "why_th": "ผิด คือแอบมองตอนพิมพ์"
+   },
+   {
+    "key": "D",
+    "en": "Credential stuffing",
+    "th": "Credential stuffing",
+    "why_th": "ถูก ใช้คู่ชื่อกับรหัสที่รั่วจากที่อื่น"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "- Brute force: หลายรหัส ต่อหนึ่งบัญชี\n- Spraying: หนึ่งรหัส ต่อหลายบัญชี\n- **Stuffing**: คู่ที่รั่วมาแล้ว",
+  "lesson": "authentication-mfa-sso",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d3-034",
+  "topics": [
+   "cc-d3-iam",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "An attacker tries the password 'Summer2026!' once against every account in a company. Why might account lockout fail to stop this?",
+  "stem_th": "ผู้โจมตีลองรหัส “Summer2026!” ครั้งเดียวกับทุกบัญชีในบริษัท ทำไมการล็อกบัญชีอาจหยุดไม่ได้",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Lockout works only on wireless networks",
+    "th": "การล็อกใช้ได้เฉพาะเครือข่ายไร้สาย",
+    "why_th": "ผิด ใช้กับบัญชีทั่วไป"
+   },
+   {
+    "key": "B",
+    "en": "Each account sees only one failed attempt",
+    "th": "แต่ละบัญชีผิดเพียงครั้งเดียว",
+    "why_th": "ถูก ไม่ถึงเกณฑ์ที่จะล็อก"
+   },
+   {
+    "key": "C",
+    "en": "The attacker is using a digital signature",
+    "th": "ผู้โจมตีใช้ลายเซ็นดิจิทัล",
+    "why_th": "ผิด ไม่เกี่ยวข้อง"
+   },
+   {
+    "key": "D",
+    "en": "The passwords are stored in plaintext",
+    "th": "รหัสผ่านถูกเก็บแบบไม่เข้ารหัส",
+    "why_th": "ผิด การโจมตีนี้ไม่ได้อ่านฐานข้อมูล"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "นี่คือ **password spraying** ป้องกันด้วย MFA ห้ามใช้รหัสยอดนิยม และดู log รวมทั้งองค์กร",
+  "lesson": "authentication-mfa-sso",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d3-035",
+  "topics": [
+   "cc-d3-iam",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "What is the MAIN risk of single sign-on (SSO) without MFA?",
+  "stem_th": "ความเสี่ยงหลักของ SSO ที่ไม่มี MFA คืออะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Users must remember more passwords",
+    "th": "ผู้ใช้ต้องจำรหัสมากขึ้น",
+    "why_th": "ผิด SSO ทำให้น้อยลง"
+   },
+   {
+    "key": "B",
+    "en": "Systems can no longer record logins",
+    "th": "ระบบบันทึกการล็อกอินไม่ได้",
+    "why_th": "ผิด ยังบันทึกได้"
+   },
+   {
+    "key": "C",
+    "en": "One stolen password can open many systems",
+    "th": "รหัสที่ถูกขโมยหนึ่งชุดเปิดได้หลายระบบ",
+    "why_th": "ถูก จุดเข้าเดียวกระทบทุกระบบที่เชื่อมไว้"
+   },
+   {
+    "key": "D",
+    "en": "Access can never be revoked",
+    "th": "ถอนสิทธิ์ไม่ได้",
+    "why_th": "ผิด ถอนที่จุดเดียวได้ง่ายขึ้น"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "SSO + MFA ให้ทั้ง **ความสะดวกและความปลอดภัย** และปิดบัญชีได้จากจุดเดียว",
+  "lesson": "authentication-mfa-sso",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d3-036",
+  "topics": [
+   "cc-d3-iam",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "A data center raises the sensitivity of its fingerprint reader so that impostors are almost never accepted. What side effect is MOST likely?",
+  "stem_th": "Data center ปรับเครื่องอ่านลายนิ้วมือให้เข้มขึ้นจนแทบไม่รับคนแปลกปลอม ผลข้างเคียงใดน่าจะเกิดมากที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "More authorized users will be rejected",
+    "th": "คนที่มีสิทธิ์จะถูกปฏิเสธมากขึ้น",
+    "why_th": "ถูก false rejection เพิ่มเมื่อ false acceptance ลด"
+   },
+   {
+    "key": "B",
+    "en": "More impostors will be accepted",
+    "th": "คนแปลกปลอมผ่านได้มากขึ้น",
+    "why_th": "ผิด ตรงข้ามกับที่ปรับ"
+   },
+   {
+    "key": "C",
+    "en": "Fingerprints will be stored in plaintext",
+    "th": "ลายนิ้วมือจะถูกเก็บแบบไม่เข้ารหัส",
+    "why_th": "ผิด ไม่เกี่ยวกับความไว"
+   },
+   {
+    "key": "D",
+    "en": "Users will no longer need badges",
+    "th": "ผู้ใช้ไม่ต้องมีบัตรอีก",
+    "why_th": "ผิด เป็นการตัดสินใจอีกเรื่อง"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "**False acceptance** กับ **false rejection** ไปคนละทาง ต้องเลือกให้เหมาะกับความเสี่ยงของสถานที่",
+  "lesson": "authentication-mfa-sso",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d3-037",
+  "topics": [
+   "cc-d3-iam",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "A mobile app asks permission to read a user's online calendar without receiving the user's password. Which technology is designed for this?",
+  "stem_th": "แอปมือถือขออนุญาตอ่านปฏิทินออนไลน์ของผู้ใช้โดยไม่ได้รับรหัสผ่าน เทคโนโลยีใดออกแบบมาเพื่อสิ่งนี้",
+  "choices": [
+   {
+    "key": "A",
+    "en": "RADIUS",
+    "th": "RADIUS",
+    "why_th": "ผิด ใช้กับการเข้าเครือข่าย"
+   },
+   {
+    "key": "B",
+    "en": "Kerberos",
+    "th": "Kerberos",
+    "why_th": "ผิด ใช้ ticket ในเครือข่ายองค์กร"
+   },
+   {
+    "key": "C",
+    "en": "LDAP",
+    "th": "LDAP",
+    "why_th": "ผิด ใช้ค้นหา directory"
+   },
+   {
+    "key": "D",
+    "en": "OAuth 2.0",
+    "th": "OAuth 2.0",
+    "why_th": "ถูก มอบสิทธิ์จำกัดผ่าน token"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "OAuth เป็นเรื่อง **authorization** ส่วน OpenID Connect ต่อยอดให้ใช้ยืนยันตัวตนได้",
+  "lesson": "authentication-mfa-sso",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d3-038",
+  "topics": [
+   "cc-d3-iam",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "A hospital has 4,000 staff in 60 job types, and staff often change jobs. Which model makes access EASIEST to manage?",
+  "stem_th": "โรงพยาบาลมีพนักงาน 4,000 คนใน 60 ตำแหน่ง และย้ายงานบ่อย model ใดทำให้จัดการสิทธิ์ง่ายที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Discretionary access control",
+    "th": "Discretionary access control (DAC)",
+    "why_th": "ผิด เจ้าของไฟล์แต่ละคนต้องให้เอง"
+   },
+   {
+    "key": "B",
+    "en": "Role-based access control",
+    "th": "Role-based access control (RBAC)",
+    "why_th": "ถูก เปลี่ยน role เดียว สิทธิ์เปลี่ยนทั้งชุด"
+   },
+   {
+    "key": "C",
+    "en": "Mandatory access control",
+    "th": "Mandatory access control (MAC)",
+    "why_th": "ผิด เข้มและซับซ้อนเกินความจำเป็น"
+   },
+   {
+    "key": "D",
+    "en": "Individual access lists per person",
+    "th": "รายการสิทธิ์รายบุคคล",
+    "why_th": "ผิด ต้องดูแล 4,000 ชุด"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "คำใบ้คือ **job types** และจำนวนคนมาก",
+  "lesson": "access-control-models",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d3-039",
+  "topics": [
+   "cc-d3-iam",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "In a system using mandatory access control, a file owner wants to give a colleague access to a secret file. What will happen?",
+  "stem_th": "ในระบบที่ใช้ mandatory access control เจ้าของไฟล์อยากให้เพื่อนเข้าถึงไฟล์ระดับ secret จะเกิดอะไรขึ้น",
+  "choices": [
+   {
+    "key": "A",
+    "en": "The owner can grant access at any time",
+    "th": "เจ้าของให้สิทธิ์ได้ทุกเมื่อ",
+    "why_th": "ผิด เป็นลักษณะของ DAC"
+   },
+   {
+    "key": "B",
+    "en": "The colleague gets access after one day",
+    "th": "เพื่อนได้สิทธิ์หลังหนึ่งวัน",
+    "why_th": "ผิด ไม่มีกฎนี้"
+   },
+   {
+    "key": "C",
+    "en": "The owner cannot override the system's labels",
+    "th": "เจ้าของข้ามกฎป้ายของระบบไม่ได้",
+    "why_th": "ถูก ระบบกลางเป็นผู้ตัดสิน"
+   },
+   {
+    "key": "D",
+    "en": "The file loses its label when shared",
+    "th": "ไฟล์จะเสียป้ายเมื่อแชร์",
+    "why_th": "ผิด ป้ายติดไปกับไฟล์"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "DAC = **เจ้าของ** ตัดสิน, MAC = **ระบบ** ตัดสิน",
+  "lesson": "access-control-models",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d3-040",
+  "topics": [
+   "cc-d3-iam",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "Which situation is an example of collusion defeating a control?",
+  "stem_th": "สถานการณ์ใดเป็นตัวอย่างของการสมรู้ร่วมคิด (collusion) ที่ทำให้ control ไม่ได้ผล",
+  "choices": [
+   {
+    "key": "A",
+    "en": "A buyer and an approver work together to pay a fake vendor",
+    "th": "คนสั่งซื้อกับคนอนุมัติร่วมกันจ่ายผู้ขายปลอม",
+    "why_th": "ถูก สองคนร่วมกันข้าม separation of duties"
+   },
+   {
+    "key": "B",
+    "en": "One user guesses another user's password",
+    "th": "ผู้ใช้เดารหัสของอีกคน",
+    "why_th": "ผิด ทำคนเดียว"
+   },
+   {
+    "key": "C",
+    "en": "A server fails because of a power cut",
+    "th": "Server ล่มเพราะไฟดับ",
+    "why_th": "ผิด ไม่ใช่การกระทำของคน"
+   },
+   {
+    "key": "D",
+    "en": "A clerk forgets to lock a workstation",
+    "th": "พนักงานลืมล็อกเครื่อง",
+    "why_th": "ผิด เป็นความประมาท"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "Job rotation, mandatory vacation และการตรวจสอบอิสระช่วย **ตรวจพบ** การสมรู้ร่วมคิด",
+  "lesson": "access-control-models",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d3-041",
+  "topics": [
+   "cc-d3-iam",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "In access control, a user opens a file. Which term describes the file?",
+  "stem_th": "ในเรื่อง access control เมื่อผู้ใช้เปิดไฟล์ ไฟล์นั้นเรียกว่าอะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Subject",
+    "th": "Subject",
+    "why_th": "ผิด คือผู้ขอเข้าถึง ในที่นี้คือผู้ใช้"
+   },
+   {
+    "key": "B",
+    "en": "Rule",
+    "th": "Rule",
+    "why_th": "ผิด คือกฎที่ใช้ตัดสิน"
+   },
+   {
+    "key": "C",
+    "en": "Factor",
+    "th": "Factor",
+    "why_th": "ผิด เป็นคำในเรื่องการยืนยันตัวตน"
+   },
+   {
+    "key": "D",
+    "en": "Object",
+    "th": "Object",
+    "why_th": "ถูก คือสิ่งที่ถูกเข้าถึง"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "**Subject** ทำ, **object** ถูกกระทำ, **rule** ตัดสิน",
+  "lesson": "access-control-models",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d3-042",
+  "topics": [
+   "cc-d3-iam",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "A web application lets a logged-in customer view another customer's invoice by changing the number in the address bar. What failed?",
+  "stem_th": "เว็บแอปยอมให้ลูกค้าที่ล็อกอินแล้วดูใบแจ้งหนี้ของคนอื่นได้ เพียงเปลี่ยนตัวเลขในแถบที่อยู่ อะไรล้มเหลว",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Password complexity",
+    "th": "ความซับซ้อนของรหัสผ่าน",
+    "why_th": "ผิด ผู้โจมตีล็อกอินถูกต้อง"
+   },
+   {
+    "key": "B",
+    "en": "Authorization checks",
+    "th": "การตรวจสิทธิ์ (Authorization)",
+    "why_th": "ถูก ระบบไม่ได้ตรวจว่าใบนี้เป็นของใคร"
+   },
+   {
+    "key": "C",
+    "en": "Data backup",
+    "th": "การสำรองข้อมูล",
+    "why_th": "ผิด ไม่เกี่ยวข้อง"
+   },
+   {
+    "key": "D",
+    "en": "Transport encryption",
+    "th": "การเข้ารหัสระหว่างส่ง",
+    "why_th": "ผิด HTTPS ไม่ได้ตรวจสิทธิ์"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "ช่องโหว่นี้ชื่อ **IDOR / broken access control** ต้องตรวจสิทธิ์ที่ server ทุกคำขอ",
+  "lesson": "access-control-models",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
  }
 ]

@@ -1686,5 +1686,753 @@
    "url": null,
    "license": "original"
   }
+ },
+ {
+  "id": "cc-d5-037",
+  "topics": [
+   "cc-d5-secops-ir"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "A company's retention period for some emails has ended, but the emails are needed for an active lawsuit. What should the company do?",
+  "stem_th": "อีเมลชุดหนึ่งครบกำหนดเก็บแล้ว แต่ต้องใช้ในคดีที่กำลังดำเนินอยู่ บริษัทควรทำอย่างไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Destroy them, because the period has ended",
+    "th": "ทำลาย เพราะครบกำหนดแล้ว",
+    "why_th": "ผิด อาจเป็นการทำลายหลักฐาน"
+   },
+   {
+    "key": "B",
+    "en": "Edit them to remove harmful parts",
+    "th": "แก้ส่วนที่เสียหายออก",
+    "why_th": "ผิด เป็นการปลอมแปลงหลักฐาน"
+   },
+   {
+    "key": "C",
+    "en": "Send them to all employees",
+    "th": "ส่งให้พนักงานทุกคน",
+    "why_th": "ผิด เปิดเผยเกินจำเป็น"
+   },
+   {
+    "key": "D",
+    "en": "Keep them under a legal hold",
+    "th": "เก็บไว้ภายใต้ legal hold",
+    "why_th": "ถูก คดีความมาก่อนตารางทำลายปกติ"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "**Legal hold** หยุดการทำลายชั่วคราวเฉพาะข้อมูลที่เกี่ยวข้อง",
+  "lesson": "data-handling-lifecycle",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d5-038",
+  "topics": [
+   "cc-d5-secops-ir"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "Laptops will be reused by another department inside the same company. The data on them is low sensitivity. Which sanitization method is usually sufficient?",
+  "stem_th": "โน้ตบุ๊กจะให้แผนกอื่นในบริษัทเดียวกันใช้ต่อ ข้อมูลมีความสำคัญต่ำ วิธีล้างข้อมูลใดมักเพียงพอ",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Destroy",
+    "th": "Destroy (ทำลาย)",
+    "why_th": "ผิด นำเครื่องไปใช้ต่อไม่ได้"
+   },
+   {
+    "key": "B",
+    "en": "Clear",
+    "th": "Clear (เขียนทับหรือรีเซ็ต)",
+    "why_th": "ถูก สื่อยังอยู่ในองค์กรและข้อมูลสำคัญต่ำ"
+   },
+   {
+    "key": "C",
+    "en": "Delete the desktop shortcuts",
+    "th": "ลบ shortcut บน desktop",
+    "why_th": "ผิด ข้อมูลยังอยู่ครบ"
+   },
+   {
+    "key": "D",
+    "en": "Change the computer names",
+    "th": "เปลี่ยนชื่อเครื่อง",
+    "why_th": "ผิด ไม่ได้ล้างข้อมูล"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "เลือกจาก **ความสำคัญของข้อมูล** และ **สื่อออกนอกองค์กรหรือไม่**",
+  "lesson": "data-handling-lifecycle",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d5-039",
+  "topics": [
+   "cc-d5-secops-ir",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "A company must encrypt 5 TB of backup data quickly. Which approach is MOST suitable?",
+  "stem_th": "บริษัทต้องเข้ารหัส backup 5 TB ให้เร็ว วิธีใดเหมาะที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "RSA encryption of every file",
+    "th": "เข้ารหัสทุกไฟล์ด้วย RSA",
+    "why_th": "ผิด ช้ามากและไม่ได้ออกแบบมาเพื่อข้อมูลขนาดใหญ่"
+   },
+   {
+    "key": "B",
+    "en": "SHA-256 hashing of every file",
+    "th": "ทำ SHA-256 ทุกไฟล์",
+    "why_th": "ผิด hash ย้อนกลับมาเป็นข้อมูลไม่ได้"
+   },
+   {
+    "key": "C",
+    "en": "AES symmetric encryption",
+    "th": "การเข้ารหัส symmetric ด้วย AES",
+    "why_th": "ถูก เร็วและเหมาะกับข้อมูลจำนวนมาก"
+   },
+   {
+    "key": "D",
+    "en": "Digital signatures on every file",
+    "th": "ลงลายเซ็นดิจิทัลทุกไฟล์",
+    "why_th": "ผิด ไม่ได้ให้ความลับ"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "ในทางปฏิบัติใช้ AES เข้ารหัสข้อมูล แล้วใช้ asymmetric ปกป้อง **กุญแจ AES** (hybrid encryption)",
+  "lesson": "cryptography-basics",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d5-040",
+  "topics": [
+   "cc-d5-secops-ir",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "A phishing site shows a padlock and uses HTTPS. What does the padlock actually prove?",
+  "stem_th": "เว็บ phishing แสดงรูปกุญแจและใช้ HTTPS รูปกุญแจพิสูจน์อะไรจริง ๆ",
+  "choices": [
+   {
+    "key": "A",
+    "en": "The connection to that domain is encrypted",
+    "th": "การเชื่อมต่อกับโดเมนนั้นถูกเข้ารหัส",
+    "why_th": "ถูก ไม่ได้บอกว่าเจ้าของสุจริต"
+   },
+   {
+    "key": "B",
+    "en": "The site is owned by an honest company",
+    "th": "เว็บเป็นของบริษัทที่สุจริต",
+    "why_th": "ผิด ใครก็ขอ certificate ได้"
+   },
+   {
+    "key": "C",
+    "en": "The site has passed a penetration test",
+    "th": "เว็บผ่านการทดสอบเจาะระบบ",
+    "why_th": "ผิด ไม่เกี่ยวกัน"
+   },
+   {
+    "key": "D",
+    "en": "The site contains no malware",
+    "th": "เว็บไม่มีมัลแวร์",
+    "why_th": "ผิด HTTPS ไม่ได้ตรวจเนื้อหา"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "ดู **ชื่อโดเมน** ให้ดีเสมอ รูปกุญแจอย่างเดียวไม่พอ",
+  "lesson": "cryptography-basics",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d5-041",
+  "topics": [
+   "cc-d5-secops-ir",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "Why might an attacker collect encrypted traffic today that cannot be decrypted yet?",
+  "stem_th": "ทำไมผู้โจมตีจึงอาจเก็บ traffic ที่เข้ารหัสไว้วันนี้ ทั้งที่ยังถอดไม่ได้",
+  "choices": [
+   {
+    "key": "A",
+    "en": "To make the network faster",
+    "th": "เพื่อให้เครือข่ายเร็วขึ้น",
+    "why_th": "ผิด ไม่เกี่ยวข้อง"
+   },
+   {
+    "key": "B",
+    "en": "To turn it into a digital certificate",
+    "th": "เพื่อแปลงเป็น digital certificate",
+    "why_th": "ผิด ทำไม่ได้"
+   },
+   {
+    "key": "C",
+    "en": "To free disk space on the server",
+    "th": "เพื่อเพิ่มพื้นที่บน server",
+    "why_th": "ผิด ไม่เกี่ยวข้อง"
+   },
+   {
+    "key": "D",
+    "en": "To decrypt it later with a quantum computer",
+    "th": "เพื่อถอดในอนาคตด้วย quantum computer",
+    "why_th": "ถูก เรียกว่า harvest now, decrypt later"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "ข้อมูลที่ต้องลับนานหลายสิบปีจึงควรเริ่มย้ายไปใช้ **quantum-resistant cryptography** ก่อน",
+  "lesson": "cryptography-basics",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d5-042",
+  "topics": [
+   "cc-d5-secops-ir",
+   "soc-analyst"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "A user logs in from Bangkok at 09:00 and from London at 09:20 with the same account. What should an analyst do FIRST?",
+  "stem_th": "บัญชีเดียวล็อกอินจากกรุงเทพฯ 09:00 และจากลอนดอน 09:20 นักวิเคราะห์ควรทำอะไรก่อน",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Close the alert, because the password was correct",
+    "th": "ปิด alert เพราะรหัสถูก",
+    "why_th": "ผิด ผู้โจมตีก็ใช้รหัสที่ถูกได้"
+   },
+   {
+    "key": "B",
+    "en": "Check for a VPN or other explanation and verify with the user",
+    "th": "ตรวจว่าใช้ VPN หรือมีเหตุผลอื่นไหม และยืนยันกับผู้ใช้",
+    "why_th": "ถูก หาบริบทอย่างรวดเร็วก่อนสรุป"
+   },
+   {
+    "key": "C",
+    "en": "Delete the user's account and mailbox",
+    "th": "ลบบัญชีและอีเมลของผู้ใช้",
+    "why_th": "ผิด รุนแรงเกินและทำลายหลักฐาน"
+   },
+   {
+    "key": "D",
+    "en": "Announce a breach to the public",
+    "th": "ประกาศต่อสาธารณะว่าถูกเจาะ",
+    "why_th": "ผิด ยังไม่ได้ยืนยัน"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "เรียกว่า **impossible travel** ถ้าอธิบายไม่ได้ ให้ระงับ session รีเซ็ตรหัส และยกระดับเป็น incident",
+  "lesson": "logging-siem-triage",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d5-043",
+  "topics": [
+   "cc-d5-secops-ir",
+   "soc-analyst"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "An attacker with administrator rights on a server deletes its local logs. Which control would BEST preserve the evidence?",
+  "stem_th": "ผู้โจมตีที่มีสิทธิ์ admin บน server ลบ log ในเครื่อง control ใดรักษาหลักฐานไว้ได้ดีที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "A larger local disk for logs",
+    "th": "ดิสก์ในเครื่องที่ใหญ่ขึ้น",
+    "why_th": "ผิด ผู้โจมตียังลบได้"
+   },
+   {
+    "key": "B",
+    "en": "Hiding the log folder",
+    "th": "ซ่อนโฟลเดอร์ log",
+    "why_th": "ผิด admin หาเจอ"
+   },
+   {
+    "key": "C",
+    "en": "Real-time forwarding to a separate log server",
+    "th": "ส่ง log แบบทันทีไปยัง log server แยก",
+    "why_th": "ถูก สำเนาอยู่นอกเครื่องที่ถูกยึด"
+   },
+   {
+    "key": "D",
+    "en": "Printing the logs once a year",
+    "th": "พิมพ์ log ปีละครั้ง",
+    "why_th": "ผิด ช้าเกินไป"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "การล้าง log เองก็เป็น **สัญญาณเตือน** ที่ควรตั้ง alert",
+  "lesson": "logging-siem-triage",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d5-044",
+  "topics": [
+   "cc-d5-secops-ir",
+   "soc-analyst"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "A SOC receives 5,000 alerts per day, and most are false positives. What is the BEST improvement?",
+  "stem_th": "SOC ได้รับ 5,000 alert ต่อวัน ส่วนใหญ่เป็น false positive การปรับปรุงใดดีที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Tune the rules and prioritize by risk",
+    "th": "ปรับกฎและจัดลำดับตามความเสี่ยง",
+    "why_th": "ถูก ลดสิ่งรบกวนโดยไม่เสียการมองเห็น"
+   },
+   {
+    "key": "B",
+    "en": "Turn off all alerting at night",
+    "th": "ปิดการแจ้งเตือนตอนกลางคืน",
+    "why_th": "ผิด ผู้โจมตีชอบเวลานั้น"
+   },
+   {
+    "key": "C",
+    "en": "Close every alert without review",
+    "th": "ปิดทุก alert โดยไม่ดู",
+    "why_th": "ผิด พลาดของจริง"
+   },
+   {
+    "key": "D",
+    "en": "Stop collecting logs from servers",
+    "th": "เลิกเก็บ log จาก server",
+    "why_th": "ผิด ทำให้มองไม่เห็นเหตุ"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "**Alert fatigue** ทำให้คนพลาดของสำคัญ การปรับกฎเป็นงานต่อเนื่อง",
+  "lesson": "logging-siem-triage",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d5-045",
+  "topics": [
+   "cc-d5-secops-ir",
+   "soc-analyst"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "Which report is MOST useful as strategic threat intelligence for executives?",
+  "stem_th": "รายงานใดมีประโยชน์ที่สุดในฐานะ strategic threat intelligence สำหรับผู้บริหาร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "A list of 10,000 malicious IP addresses",
+    "th": "รายการ IP อันตราย 10,000 รายการ",
+    "why_th": "ผิด เป็นระดับ technical ใช้กับเครื่องมือ"
+   },
+   {
+    "key": "B",
+    "en": "The hash values of new malware files",
+    "th": "ค่า hash ของมัลแวร์ใหม่",
+    "why_th": "ผิด เป็นระดับ technical"
+   },
+   {
+    "key": "C",
+    "en": "A firewall's configuration backup",
+    "th": "ไฟล์สำรองการตั้งค่า firewall",
+    "why_th": "ผิด ไม่ใช่ threat intelligence"
+   },
+   {
+    "key": "D",
+    "en": "Trends in attacks on the industry and their business impact",
+    "th": "แนวโน้มการโจมตีอุตสาหกรรมและผลต่อธุรกิจ",
+    "why_th": "ถูก ช่วยตัดสินใจเรื่องทิศทางและงบ"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "เลือกระดับให้ตรงผู้ใช้: **strategic** ผู้บริหาร, tactical ทีมป้องกัน, technical เครื่องมือ",
+  "lesson": "threat-actors-intelligence",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d5-046",
+  "topics": [
+   "cc-d5-secops-ir",
+   "soc-analyst"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "In the Cyber Kill Chain, malware on a victim's computer contacts the attacker's server for instructions. Which stage is this?",
+  "stem_th": "ใน Cyber Kill Chain มัลแวร์บนเครื่องเหยื่อติดต่อ server ของผู้โจมตีเพื่อรับคำสั่ง นี่คือขั้นใด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Reconnaissance",
+    "th": "Reconnaissance",
+    "why_th": "ผิด คือการสืบข้อมูลก่อนโจมตี"
+   },
+   {
+    "key": "B",
+    "en": "Command and control",
+    "th": "Command and control (C2)",
+    "why_th": "ถูก เป็นช่องทางสั่งการจากระยะไกล"
+   },
+   {
+    "key": "C",
+    "en": "Delivery",
+    "th": "Delivery",
+    "why_th": "ผิด คือการส่งมัลแวร์ถึงเหยื่อ"
+   },
+   {
+    "key": "D",
+    "en": "Weaponization",
+    "th": "Weaponization",
+    "why_th": "ผิด คือการเตรียมเครื่องมือโจมตี"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "ตรวจได้จาก DNS และ traffic ขาออกที่ติดต่อที่เดิมเป็นจังหวะ (**beaconing**)",
+  "lesson": "threat-actors-intelligence",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d5-047",
+  "topics": [
+   "cc-d5-secops-ir",
+   "soc-analyst"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "A malware infection is spreading between office PCs. Which action should come FIRST?",
+  "stem_th": "มัลแวร์กำลังแพร่ระหว่าง PC ในออฟฟิศ การกระทำใดควรมาก่อน",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Write the lessons learned report",
+    "th": "เขียนรายงานถอดบทเรียน",
+    "why_th": "ผิด ทำหลังเหตุจบ"
+   },
+   {
+    "key": "B",
+    "en": "Restore every PC from backup",
+    "th": "กู้ทุกเครื่องจาก backup",
+    "why_th": "ผิด จะติดซ้ำถ้ายังแพร่อยู่"
+   },
+   {
+    "key": "C",
+    "en": "Isolate the affected network segment",
+    "th": "แยกส่วนเครือข่ายที่ติดออก",
+    "why_th": "ถูก containment หยุดการแพร่"
+   },
+   {
+    "key": "D",
+    "en": "Buy a new antivirus product",
+    "th": "ซื้อ antivirus ใหม่",
+    "why_th": "ผิด ช้าและไม่หยุดเหตุตอนนี้"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "**Contain, eradicate, recover** ตามลำดับ",
+  "lesson": "incident-response",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d5-048",
+  "topics": [
+   "cc-d5-secops-ir",
+   "soc-analyst"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "During a major incident, who should answer questions from journalists?",
+  "stem_th": "ระหว่างเหตุการณ์ใหญ่ ใครควรตอบคำถามนักข่าว",
+  "choices": [
+   {
+    "key": "A",
+    "en": "The spokesperson named in the response plan",
+    "th": "โฆษกที่ระบุในแผน",
+    "why_th": "ถูก ข้อมูลตรงกันและผ่านการตรวจ"
+   },
+   {
+    "key": "B",
+    "en": "Any analyst who is free at the time",
+    "th": "นักวิเคราะห์คนใดก็ได้ที่ว่าง",
+    "why_th": "ผิด อาจเปิดเผยข้อมูลที่ยังไม่ยืนยัน"
+   },
+   {
+    "key": "C",
+    "en": "The employee who caused the incident",
+    "th": "พนักงานที่ทำให้เกิดเหตุ",
+    "why_th": "ผิด ไม่เหมาะสมและเสี่ยง"
+   },
+   {
+    "key": "D",
+    "en": "The attacker's contact person",
+    "th": "ผู้ติดต่อฝั่งผู้โจมตี",
+    "why_th": "ผิด ไม่สมเหตุผล"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "แผนควรกำหนด **ผู้พูด ผู้อนุมัติข้อความ และช่องทาง** ไว้ล่วงหน้า",
+  "lesson": "incident-response",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d5-049",
+  "topics": [
+   "cc-d5-secops-ir"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "An urgent patch must be installed tonight to stop active attacks. How should change management be handled?",
+  "stem_th": "ต้องติดตั้งแพตช์ด่วนคืนนี้เพื่อหยุดการโจมตี ควรจัดการเรื่อง change management อย่างไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Skip approval and tell nobody",
+    "th": "ข้ามการอนุมัติและไม่บอกใคร",
+    "why_th": "ผิด ถ้าระบบล่มจะหาสาเหตุไม่ได้"
+   },
+   {
+    "key": "B",
+    "en": "Wait for next month's regular meeting",
+    "th": "รอประชุมปกติเดือนหน้า",
+    "why_th": "ผิด การโจมตีกำลังเกิด"
+   },
+   {
+    "key": "C",
+    "en": "Cancel all future change requests",
+    "th": "ยกเลิกคำขอเปลี่ยนแปลงทั้งหมด",
+    "why_th": "ผิด ไม่เกี่ยวข้อง"
+   },
+   {
+    "key": "D",
+    "en": "Use the emergency change process and document it",
+    "th": "ใช้กระบวนการ emergency change และบันทึกไว้",
+    "why_th": "ถูก เร็วขึ้นแต่ยังมีการอนุมัติและหลักฐาน"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "เตรียม **emergency change** ไว้ล่วงหน้า มีผู้อนุมัติด่วนและแผนย้อนกลับ",
+  "lesson": "asset-config-change-management",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d5-050",
+  "topics": [
+   "cc-d5-secops-ir"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "A scan finds that 40 servers no longer match the approved secure settings. What is this condition called?",
+  "stem_th": "การสแกนพบว่า server 40 เครื่องไม่ตรงกับค่าความปลอดภัยที่อนุมัติไว้แล้ว สภาพนี้เรียกว่าอะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Data classification",
+    "th": "Data classification",
+    "why_th": "ผิด เป็นการจัดชั้นข้อมูล"
+   },
+   {
+    "key": "B",
+    "en": "Configuration drift",
+    "th": "Configuration drift",
+    "why_th": "ถูก ค่อย ๆ เพี้ยนจาก baseline"
+   },
+   {
+    "key": "C",
+    "en": "Privilege creep",
+    "th": "Privilege creep",
+    "why_th": "ผิด เป็นการสะสมสิทธิ์ของผู้ใช้"
+   },
+   {
+    "key": "D",
+    "en": "Risk appetite",
+    "th": "Risk appetite",
+    "why_th": "ผิด เป็นระดับความเสี่ยงที่ยินดีรับ"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "แก้กลับสู่ baseline แล้วหาว่า **เปลี่ยนโดยไม่ผ่าน change management** ได้อย่างไร",
+  "lesson": "asset-config-change-management",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d5-051",
+  "topics": [
+   "cc-d5-secops-ir",
+   "web-security-pentest"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "A company wants to know whether its SOC would notice a skilled attacker. Which test is MOST suitable?",
+  "stem_th": "บริษัทอยากรู้ว่า SOC จะสังเกตเห็นผู้โจมตีฝีมือดีไหม การทดสอบใดเหมาะที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "A vulnerability scan",
+    "th": "การสแกนช่องโหว่",
+    "why_th": "ผิด หาจุดอ่อน ไม่ได้วัด SOC"
+   },
+   {
+    "key": "B",
+    "en": "A static code review",
+    "th": "การตรวจโค้ดแบบ static",
+    "why_th": "ผิด ดูโค้ดของแอป"
+   },
+   {
+    "key": "C",
+    "en": "A red team exercise",
+    "th": "การทดสอบโดย red team",
+    "why_th": "ถูก วัดการตรวจจับและตอบสนองจริง"
+   },
+   {
+    "key": "D",
+    "en": "A checklist review",
+    "th": "การตรวจตามรายการ",
+    "why_th": "ผิด ไม่มีการโจมตีจริง"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "**Pentest** หาช่องโหว่ ส่วน **red team** ทดสอบคน กระบวนการ และเทคโนโลยีรวมกัน",
+  "lesson": "security-testing",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d5-052",
+  "topics": [
+   "cc-d5-secops-ir",
+   "web-security-pentest"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "A tester was authorized to test only the web server but discovers a path to the payroll system. What should the tester do?",
+  "stem_th": "ผู้ทดสอบได้รับอนุญาตให้ทดสอบเฉพาะ web server แต่พบทางไปถึงระบบเงินเดือน ควรทำอย่างไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Stop at the boundary, document it and ask the client",
+    "th": "หยุดที่ขอบเขต บันทึก และถามลูกค้า",
+    "why_th": "ถูก ห้ามทำเกิน scope"
+   },
+   {
+    "key": "B",
+    "en": "Enter the payroll system to prove the risk",
+    "th": "เข้าไปในระบบเงินเดือนเพื่อพิสูจน์",
+    "why_th": "ผิด เกินขอบเขตที่ได้รับอนุญาต"
+   },
+   {
+    "key": "C",
+    "en": "Say nothing, because it is out of scope",
+    "th": "ไม่พูดถึง เพราะอยู่นอกขอบเขต",
+    "why_th": "ผิด ลูกค้าควรรู้ความเสี่ยงนี้"
+   },
+   {
+    "key": "D",
+    "en": "Copy a few salary records as evidence",
+    "th": "คัดลอกข้อมูลเงินเดือนเป็นหลักฐาน",
+    "why_th": "ผิด ละเมิดทั้งขอบเขตและ privacy"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "**Scope** คือเส้นทางกฎหมาย ถ้าลูกค้าอยากให้ทดสอบต่อ ต้องได้รับอนุญาตเป็นลายลักษณ์อักษรเพิ่ม",
+  "lesson": "security-testing",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
  }
 ]

@@ -520,5 +520,192 @@
    "url": null,
    "license": "original"
   }
+ },
+ {
+  "id": "net-012",
+  "topics": [
+   "network-basics",
+   "cc-d4-network-cloud"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "A technician can ping a server by IP address, but the web page on TCP port 443 does not open. Up to which OSI layer is connectivity confirmed?",
+  "stem_th": "ช่าง ping server ด้วย IP ได้ แต่เปิดเว็บที่ TCP port 443 ไม่ได้ ยืนยันได้ว่าการเชื่อมต่อใช้ได้ถึง OSI ชั้นใด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Layer 4, Transport",
+    "th": "ชั้น 4 Transport",
+    "why_th": "ผิด ยังไม่ได้พิสูจน์ว่า TCP 443 ใช้ได้"
+   },
+   {
+    "key": "B",
+    "en": "Layer 7, Application",
+    "th": "ชั้น 7 Application",
+    "why_th": "ผิด เว็บยังเปิดไม่ได้"
+   },
+   {
+    "key": "C",
+    "en": "Layer 3, Network",
+    "th": "ชั้น 3 Network",
+    "why_th": "ถูก ping ใช้ ICMP ซึ่งอยู่ชั้น 3"
+   },
+   {
+    "key": "D",
+    "en": "Layer 1, Physical",
+    "th": "ชั้น 1 Physical",
+    "why_th": "ผิด ใช้ได้มากกว่านั้น เพราะ ping สำเร็จ"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "ปัญหาอยู่ชั้น 4 ขึ้นไป ให้ตรวจ **firewall ที่ปิด 443** หรือ web service ที่ไม่ได้ทำงาน",
+  "lesson": "osi-and-tcpip-models",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "net-013",
+  "topics": [
+   "network-basics",
+   "cc-d4-network-cloud"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "A scan of an internet-facing server shows open ports 22, 23, 80 and 443. Which port should be closed FIRST?",
+  "stem_th": "สแกน server ที่เปิดสู่อินเทอร์เน็ตพบ port 22, 23, 80 และ 443 เปิดอยู่ ควรปิด port ใดก่อน",
+  "choices": [
+   {
+    "key": "A",
+    "en": "23",
+    "th": "23",
+    "why_th": "ถูก Telnet ส่งรหัสผ่านแบบไม่เข้ารหัส และมี SSH แทนแล้ว"
+   },
+   {
+    "key": "B",
+    "en": "443",
+    "th": "443",
+    "why_th": "ผิด เป็น HTTPS ที่เว็บต้องใช้"
+   },
+   {
+    "key": "C",
+    "en": "22",
+    "th": "22",
+    "why_th": "ผิด เป็น SSH ที่เข้ารหัส ควรจำกัดผู้เข้าถึง แต่ไม่ใช่ตัวแย่สุด"
+   },
+   {
+    "key": "D",
+    "en": "80",
+    "th": "80",
+    "why_th": "ผิด HTTP มักใช้ส่งต่อไป HTTPS เสี่ยงน้อยกว่า Telnet"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "**Telnet** ใช้ควบคุมเครื่องและไม่เข้ารหัส จึงเสี่ยงที่สุดในรายการ",
+  "lesson": "tcp-udp-ports",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "net-014",
+  "topics": [
+   "network-basics",
+   "cc-d4-network-cloud"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "Several PCs suddenly receive IP settings with an unknown default gateway. What is the MOST likely cause?",
+  "stem_th": "PC หลายเครื่องได้รับค่า IP ที่มี default gateway ไม่รู้จักโดยกะทันหัน สาเหตุใดน่าจะเป็นไปได้มากที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "An expired TLS certificate",
+    "th": "TLS certificate หมดอายุ",
+    "why_th": "ผิด ทำให้เว็บเตือน ไม่ได้เปลี่ยน gateway"
+   },
+   {
+    "key": "B",
+    "en": "A full hard disk",
+    "th": "ฮาร์ดดิสก์เต็ม",
+    "why_th": "ผิด ไม่เกี่ยวกับค่าเครือข่าย"
+   },
+   {
+    "key": "C",
+    "en": "A SYN flood",
+    "th": "SYN flood",
+    "why_th": "ผิด ทำให้ server รับการเชื่อมต่อไม่ไหว"
+   },
+   {
+    "key": "D",
+    "en": "A rogue DHCP server",
+    "th": "DHCP server แปลกปลอม",
+    "why_th": "ถูก แจกค่าที่ชี้ไปเครื่องของผู้โจมตี"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "Gateway ปลอมทำให้ผู้โจมตีอยู่ **กลางเส้นทาง** ป้องกันด้วย DHCP snooping",
+  "lesson": "mac-arp-dhcp-dns",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "net-015",
+  "topics": [
+   "network-basics"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "Which address is the broadcast address of 192.168.10.0/25?",
+  "stem_th": "ที่อยู่ใดเป็น broadcast address ของ 192.168.10.0/25",
+  "choices": [
+   {
+    "key": "A",
+    "en": "192.168.10.255",
+    "th": "192.168.10.255",
+    "why_th": "ผิด เป็นของ /24"
+   },
+   {
+    "key": "B",
+    "en": "192.168.10.127",
+    "th": "192.168.10.127",
+    "why_th": "ถูก /25 มี 128 ที่อยู่ ตั้งแต่ .0 ถึง .127"
+   },
+   {
+    "key": "C",
+    "en": "192.168.10.128",
+    "th": "192.168.10.128",
+    "why_th": "ผิด เป็น network address ของ subnet ถัดไป"
+   },
+   {
+    "key": "D",
+    "en": "192.168.10.126",
+    "th": "192.168.10.126",
+    "why_th": "ผิด เป็นเครื่องสุดท้ายที่ใช้ได้"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "32 - 25 = 7 bit ได้ 2^7 = 128 ที่อยู่ ตัวสุดท้ายคือ **.127**",
+  "lesson": "ip-addressing",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
  }
 ]

@@ -4,7 +4,7 @@ title_en: The OSI and TCP/IP Models
 summary_th: เข้าใจ OSI 7 ชั้นและ TCP/IP 4 ชั้นด้วยตัวอย่างจริง รู้ว่าแต่ละชั้นทำอะไร มีอุปกรณ์และการโจมตีแบบใด พร้อมวิธีจำสำหรับสอบ
 minutes: 15
 level: beginner
-quiz: [cc-d4-002, cc-d4-003, cc-d4-001, net-002]
+quiz: [cc-d4-002, cc-d4-003, cc-d4-001, net-002, net-012]
 sources:
   - { name: "RFC 1122: Requirements for Internet Hosts", url: "https://www.rfc-editor.org/rfc/rfc1122" }
 ---

@@ -4,7 +4,7 @@ title_en: Incident Response
 summary_th: เรียนขั้นตอน incident response ตั้งแต่เตรียมพร้อมจนถอดบทเรียน จัดการหลักฐานด้วย chain of custody และเลือกการฝึกซ้อมให้เหมาะ
 minutes: 15
 level: intermediate
-quiz: [cc-d5-004, cc-d5-011, cc-d5-019, cc-d5-033, cc-d5-034]
+quiz: [cc-d5-004, cc-d5-011, cc-d5-019, cc-d5-033, cc-d5-034, cc-d5-047, cc-d5-048]
 sources:
   - { name: "NIST SP 800-61 Rev. 3 (April 2025)", url: "https://csrc.nist.gov/pubs/sp/800/61/r3/final" }
 ---

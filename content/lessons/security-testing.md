@@ -4,7 +4,7 @@ title_en: Security Testing
 summary_th: แยก vulnerability scan กับ penetration test รู้จัก red, blue และ purple team, SAST, DAST, threat modeling และการทดสอบทางกายภาพ
 minutes: 14
 level: intermediate
-quiz: [cc-d5-007, cc-d5-012, cc-d5-016, cc-d5-035, cc-d5-036]
+quiz: [cc-d5-007, cc-d5-012, cc-d5-016, cc-d5-035, cc-d5-036, cc-d5-051, cc-d5-052]
 sources:
   - { name: "NIST SP 800-115: Technical Guide to Security Testing", url: "https://csrc.nist.gov/pubs/sp/800/115/final" }
   - { name: "OWASP Threat Modeling", url: "https://owasp.org/www-community/Threat_Modeling" }

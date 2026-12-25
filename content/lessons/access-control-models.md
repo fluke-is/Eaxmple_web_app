@@ -4,7 +4,7 @@ title_en: Least Privilege, Separation of Duties and Access Control Models
 summary_th: ใช้หลัก least privilege, need to know และ separation of duties ให้เป็น พร้อมแยก DAC, MAC, RBAC, ABAC และ rule-based จากคำใบ้ในโจทย์
 minutes: 13
 level: beginner
-quiz: [cc-d3-003, cc-d3-005, cc-d3-006, cc-d3-007, cc-d3-013, cc-d3-014, cc-d3-015, cc-d3-016, cc-d3-028]
+quiz: [cc-d3-003, cc-d3-005, cc-d3-006, cc-d3-007, cc-d3-013, cc-d3-014, cc-d3-015, cc-d3-016, cc-d3-028, cc-d3-038, cc-d3-039, cc-d3-040, cc-d3-041, cc-d3-042]
 sources:
   - { name: "NIST SP 800-162: Guide to ABAC", url: "https://csrc.nist.gov/pubs/sp/800/162/upd2/final" }
 ---

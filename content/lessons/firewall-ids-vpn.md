@@ -4,7 +4,7 @@ title_en: Firewalls, IDS/IPS and VPNs
 summary_th: เข้าใจ firewall แบบกรองตาม port และตามแอป แยก IDS กับ IPS ให้ขาด รู้จัก VPN แบบ remote access และ site-to-site พร้อมหลัก default deny
 minutes: 15
 level: beginner
-quiz: [cc-d4-010, cc-d4-011, cc-d4-012]
+quiz: [cc-d4-010, cc-d4-011, cc-d4-012, cc-d4-031, cc-d4-032, cc-d4-033]
 sources:
   - { name: "NIST SP 800-41 Rev. 1: Guidelines on Firewalls", url: "https://csrc.nist.gov/pubs/sp/800/41/r1/final" }
   - { name: "NIST SP 800-94: Intrusion Detection and Prevention Systems", url: "https://csrc.nist.gov/pubs/sp/800/94/final" }

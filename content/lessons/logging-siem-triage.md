@@ -4,7 +4,7 @@ title_en: Logging, SIEM and Event Triage
 summary_th: รู้ว่าควรเก็บ log อะไร SIEM ช่วยเชื่อมโยงเหตุการณ์อย่างไร และฝึกคัดกรอง alert แบบ SOC แยก event, alert, incident และ false positive
 minutes: 15
 level: intermediate
-quiz: [cc-d5-003, cc-d5-006, cc-d5-027, cc-d5-028, cc-d5-029]
+quiz: [cc-d5-003, cc-d5-006, cc-d5-027, cc-d5-028, cc-d5-029, cc-d5-042, cc-d5-043, cc-d5-044]
 sources:
   - { name: "NIST SP 800-92: Guide to Computer Security Log Management", url: "https://csrc.nist.gov/pubs/sp/800/92/final" }
 ---

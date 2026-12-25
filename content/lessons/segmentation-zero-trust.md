@@ -4,7 +4,7 @@ title_en: Segmentation, Defense in Depth and Zero Trust
 summary_th: เข้าใจ VLAN, DMZ และ microsegmentation ว่าช่วยจำกัดความเสียหายอย่างไร พร้อมแนวคิด defense in depth และ Zero Trust ที่อยู่ใน outline CC ฉบับใหม่
 minutes: 15
 level: intermediate
-quiz: [cc-d4-004, cc-d4-013, cc-d4-014, cc-d4-015, cc-d4-016]
+quiz: [cc-d4-004, cc-d4-013, cc-d4-014, cc-d4-015, cc-d4-016, cc-d4-034, cc-d4-035, cc-d4-036]
 sources:
   - { name: "NIST SP 800-207: Zero Trust Architecture", url: "https://csrc.nist.gov/pubs/sp/800/207/final" }
   - { name: "ISC2 CC Exam Outline, objective 4.2", url: "https://www.isc2.org/certifications/cc/cc-certification-exam-outline" }

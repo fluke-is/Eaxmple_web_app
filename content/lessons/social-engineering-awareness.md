@@ -4,7 +4,7 @@ title_en: Social Engineering, Phishing and Security Awareness
 summary_th: รู้ทันการหลอกลวงผ่านอีเมล โทรศัพท์ และการเข้าอาคาร เข้าใจเทคนิคจิตวิทยาที่ใช้ แนวปฏิบัติรหัสผ่านตาม NIST ฉบับใหม่ และวิธีสร้างวัฒนธรรมที่ดี
 minutes: 14
 level: beginner
-quiz: [cc-d2-004, cc-d2-010, cc-d2-012, cc-d2-022, cc-d2-023, cc-d2-024, cc-d2-025, cc-d2-026]
+quiz: [cc-d2-004, cc-d2-010, cc-d2-012, cc-d2-022, cc-d2-023, cc-d2-024, cc-d2-025, cc-d2-026, cc-d2-035, cc-d2-036, cc-d2-037, cc-d2-038]
 sources:
   - { name: "NIST SP 800-63B-4: Authenticators", url: "https://pages.nist.gov/800-63-4/sp800-63b/authenticators" }
   - { name: "NIST SP 800-50 Rev. 1: Cybersecurity and Privacy Learning Program", url: "https://csrc.nist.gov/pubs/sp/800/50/r1/final" }

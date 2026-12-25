@@ -4,7 +4,7 @@ title_en: CIA Triad, AAA, Non-repudiation and Privacy
 summary_th: หลักคิดแรกของงานความปลอดภัย แยก confidentiality, integrity, availability ให้ขาด เข้าใจ AAA, non-repudiation และความต่างของ privacy กับ confidentiality
 minutes: 14
 level: beginner
-quiz: [cc-d1-001, cc-d1-002, cc-d1-006, cc-d1-015, cc-d1-016, cc-d1-023, cc-d1-024]
+quiz: [cc-d1-001, cc-d1-002, cc-d1-006, cc-d1-015, cc-d1-016, cc-d1-023, cc-d1-024, cc-d1-034, cc-d1-035, cc-d1-036]
 sources:
   - { name: "ISC2 CC Exam Outline, objective 1.1", url: "https://www.isc2.org/certifications/cc/cc-certification-exam-outline" }
 ---

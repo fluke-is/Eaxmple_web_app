@@ -33,7 +33,17 @@
   "title_th": "Linux และ Windows พื้นฐาน",
   "title_en": "Linux and Windows Basics",
   "summary_th": "ใช้ command line จัดการไฟล์ ผู้ใช้ สิทธิ์ และอ่าน log บน Linux และ Windows ทักษะที่งานความปลอดภัยใช้ทุกวัน",
-  "lessons": []
+  "lessons": [
+   "operating-system-basics",
+   "linux-command-line",
+   "linux-users-permissions",
+   "linux-processes-services",
+   "linux-log-analysis",
+   "windows-essentials",
+   "windows-accounts-active-directory",
+   "windows-event-logs",
+   "os-hardening"
+  ]
  },
  {
   "slug": "security-fundamentals",
@@ -164,7 +174,9 @@
   "lessons": [
    "logging-siem-triage",
    "threat-actors-intelligence",
-   "incident-response"
+   "incident-response",
+   "linux-log-analysis",
+   "windows-event-logs"
   ]
  },
  {

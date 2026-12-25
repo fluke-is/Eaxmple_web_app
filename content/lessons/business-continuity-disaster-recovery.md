@@ -4,7 +4,7 @@ title_en: Business Continuity and Disaster Recovery
 summary_th: แยก BC กับ DR ให้ขาด เข้าใจ BIA, RTO, RPO และ MTD ด้วยเส้นเวลา รู้จัก hot, warm, cold site และชนิดของ backup พร้อมกฎ 3-2-1
 minutes: 16
 level: beginner
-quiz: [cc-d2-003, cc-d2-005, cc-d2-006, cc-d2-007, cc-d2-008, cc-d2-011, cc-d2-013, cc-d2-014, cc-d2-015, cc-d2-021]
+quiz: [cc-d2-003, cc-d2-005, cc-d2-006, cc-d2-007, cc-d2-008, cc-d2-011, cc-d2-013, cc-d2-014, cc-d2-015, cc-d2-021, cc-d2-030, cc-d2-031, cc-d2-032, cc-d2-033, cc-d2-034, cc-d2-040]
 sources:
   - { name: "NIST SP 800-34 Rev. 1: Contingency Planning Guide", url: "https://csrc.nist.gov/pubs/sp/800/34/r1/upd1/final" }
 ---

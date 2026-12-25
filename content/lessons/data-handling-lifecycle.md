@@ -4,7 +4,7 @@ title_en: Data Classification and Handling
 summary_th: จัดชั้นและติดป้ายข้อมูล ปกป้องข้อมูลขณะเก็บ ส่ง และใช้ เลือก masking, DLP และวิธีทำลายข้อมูลแบบ clear, purge, destroy ให้ถูก
 minutes: 13
 level: beginner
-quiz: [cc-d5-001, cc-d5-002, cc-d5-014, cc-d5-017, cc-d5-018, cc-d5-022, cc-d5-023]
+quiz: [cc-d5-001, cc-d5-002, cc-d5-014, cc-d5-017, cc-d5-018, cc-d5-022, cc-d5-023, cc-d5-037, cc-d5-038]
 sources:
   - { name: "NIST SP 800-88 Rev. 2: Guidelines for Media Sanitization", url: "https://csrc.nist.gov/pubs/sp/800/88/r2/final" }
 ---

@@ -4,7 +4,7 @@ title_en: How MAC, ARP, DHCP and DNS Work Together
 summary_th: ตามรอยเครื่องที่เพิ่งต่อเครือข่าย ตั้งแต่ขอ IP จาก DHCP หา MAC ด้วย ARP จนแปลงชื่อเว็บด้วย DNS พร้อมการโจมตีที่พบบ่อยและวิธีป้องกัน
 minutes: 15
 level: beginner
-quiz: [cc-d4-006, cc-d4-007, cc-d4-008, net-001]
+quiz: [cc-d4-006, cc-d4-007, cc-d4-008, net-001, net-014]
 sources:
   - { name: "RFC 826: Address Resolution Protocol", url: "https://www.rfc-editor.org/rfc/rfc826" }
   - { name: "RFC 2131: Dynamic Host Configuration Protocol", url: "https://www.rfc-editor.org/rfc/rfc2131" }
