@@ -4,7 +4,7 @@ title_en: What Is a Network?
 summary_th: ทำความรู้จักเครือข่ายคอมพิวเตอร์ตั้งแต่ศูนย์ LAN กับ WAN อุปกรณ์อย่าง switch, router, access point และเส้นทางที่ข้อมูลเดินทางเมื่อเปิดเว็บ
 minutes: 12
 level: beginner
-quiz: [cc-d4-001, net-001]
+quiz: [cc-d4-001, net-001, net-009, net-010, net-011]
 sources:
   - { name: "RFC 1122: Requirements for Internet Hosts", url: "https://www.rfc-editor.org/rfc/rfc1122" }
 ---

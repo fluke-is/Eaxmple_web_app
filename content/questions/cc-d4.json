@@ -848,7 +848,8 @@
  {
   "id": "cc-d4-019",
   "topics": [
-   "cc-d4-network-cloud"
+   "cc-d4-network-cloud",
+   "cloud-security-basics"
   ],
   "type": "single",
   "difficulty": 1,
@@ -888,12 +889,14 @@
    "name": "SaveMyCert, CC Sample Questions (แปลไทยและย่อคำอธิบาย)",
    "url": "https://github.com/savemycert/isc2-cc-study-guide",
    "license": "CC BY 4.0"
-  }
+  },
+  "lesson": "cloud-computing-basics"
  },
  {
   "id": "cc-d4-020",
   "topics": [
-   "cc-d4-network-cloud"
+   "cc-d4-network-cloud",
+   "cloud-security-basics"
   ],
   "type": "single",
   "difficulty": 2,
@@ -933,12 +936,14 @@
    "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
    "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
    "license": "MIT"
-  }
+  },
+  "lesson": "cloud-shared-responsibility"
  },
  {
   "id": "cc-d4-021",
   "topics": [
-   "cc-d4-network-cloud"
+   "cc-d4-network-cloud",
+   "cloud-security-basics"
   ],
   "type": "single",
   "difficulty": 1,
@@ -978,12 +983,14 @@
    "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
    "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
    "license": "MIT"
-  }
+  },
+  "lesson": "cloud-computing-basics"
  },
  {
   "id": "cc-d4-022",
   "topics": [
-   "cc-d4-network-cloud"
+   "cc-d4-network-cloud",
+   "cloud-security-basics"
   ],
   "type": "single",
   "difficulty": 2,
@@ -1019,6 +1026,383 @@
    "D"
   ],
   "explanation_th": "แม้เป็น SaaS ลูกค้ายังรับผิดชอบ **ข้อมูลและการให้สิทธิ์ผู้ใช้** ข้อมูลรั่วบน cloud หลายครั้งเกิดจากการตั้งสิทธิ์ผิดฝั่งลูกค้า",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  },
+  "lesson": "cloud-shared-responsibility"
+ },
+ {
+  "id": "cc-d4-023",
+  "topics": [
+   "cc-d4-network-cloud",
+   "network-basics"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "An employee at a coffee shop connects to what appears to be the shop's free Wi-Fi, but it is actually a malicious access point set up by an attacker using the same network name to intercept traffic. This attack is known as:",
+  "stem_th": "พนักงานในร้านกาแฟต่อ Wi-Fi ที่ดูเหมือนของร้าน แต่เป็น access point ของผู้โจมตีที่ใช้ชื่อเครือข่ายเดียวกันเพื่อดักข้อมูล การโจมตีนี้เรียกว่าอะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "ARP spoofing",
+    "th": "ARP spoofing",
+    "why_th": "ผิด ปลอมคู่ IP กับ MAC ใน LAN"
+   },
+   {
+    "key": "B",
+    "en": "DNS spoofing",
+    "th": "DNS spoofing",
+    "why_th": "ผิด ปลอมคำตอบของ DNS"
+   },
+   {
+    "key": "C",
+    "en": "An evil twin attack",
+    "th": "Evil twin",
+    "why_th": "ถูก AP ปลอมที่เลียนชื่อของจริง"
+   },
+   {
+    "key": "D",
+    "en": "A DDoS attack",
+    "th": "DDoS",
+    "why_th": "ผิด ทำให้ระบบล่มด้วย traffic จำนวนมาก"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "คำใบ้คือ **same network name** ป้องกันด้วย VPN และระวังคำเตือนเรื่อง certificate",
+  "lesson": "wireless-iot-ics",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  }
+ },
+ {
+  "id": "cc-d4-024",
+  "topics": [
+   "cc-d4-network-cloud",
+   "cloud-security-basics"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "A company runs its everyday web application on a public cloud provider but keeps its most sensitive financial database on a private cloud, with data occasionally moving between the two environments as needed. This deployment model is:",
+  "stem_th": "บริษัทรันเว็บทั่วไปบน public cloud แต่เก็บฐานข้อมูลการเงินที่สำคัญที่สุดไว้บน private cloud และมีข้อมูลเคลื่อนระหว่างสองที่เมื่อจำเป็น นี่คือ deployment model ใด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Hybrid cloud",
+    "th": "Hybrid cloud",
+    "why_th": "ถูก ผสม public กับ private ที่เชื่อมกัน"
+   },
+   {
+    "key": "B",
+    "en": "Public cloud only",
+    "th": "Public cloud อย่างเดียว",
+    "why_th": "ผิด มี private ด้วย"
+   },
+   {
+    "key": "C",
+    "en": "Community cloud",
+    "th": "Community cloud",
+    "why_th": "ผิด ใช้ร่วมในกลุ่มที่มีความต้องการเหมือนกัน"
+   },
+   {
+    "key": "D",
+    "en": "SaaS only",
+    "th": "SaaS อย่างเดียว",
+    "why_th": "ผิด เป็น service model ไม่ใช่ deployment model"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "**Hybrid** = ผสมและเชื่อมกัน ระวังตัวหลอกที่เอา service model มาปนกับ deployment model",
+  "lesson": "cloud-computing-basics",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  }
+ },
+ {
+  "id": "cc-d4-025",
+  "topics": [
+   "cc-d4-network-cloud",
+   "cloud-security-basics"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "A company migrating to the cloud selects a provider offering pre-built development tools and a managed runtime environment, allowing developers to deploy custom applications without managing servers or operating systems. This service model is:",
+  "stem_th": "บริษัทที่ย้ายไป cloud เลือกผู้ให้บริการที่มีเครื่องมือพัฒนาและ runtime ที่จัดการให้ นักพัฒนาจึงนำแอปขึ้นได้โดยไม่ต้องดูแล server หรือ OS นี่คือ service model ใด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "IaaS",
+    "th": "IaaS",
+    "why_th": "ผิด ลูกค้าต้องดูแล OS เอง"
+   },
+   {
+    "key": "B",
+    "en": "SaaS",
+    "th": "SaaS",
+    "why_th": "ผิด ลูกค้าใช้แอปสำเร็จ ไม่ได้พัฒนาเอง"
+   },
+   {
+    "key": "C",
+    "en": "On-premises",
+    "th": "On-premises",
+    "why_th": "ผิด คือติดตั้งในสถานที่ของตัวเอง"
+   },
+   {
+    "key": "D",
+    "en": "PaaS",
+    "th": "PaaS",
+    "why_th": "ถูก ลูกค้าดูแลเพียงแอปและข้อมูล"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "**ส่งโค้ดขึ้นไปรัน ไม่ต้องดูแล OS** = PaaS",
+  "lesson": "cloud-computing-basics",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  }
+ },
+ {
+  "id": "cc-d4-026",
+  "topics": [
+   "cc-d4-network-cloud",
+   "network-basics"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "A company buys 200 smart cameras. What should be done FIRST with each camera before it is connected?",
+  "stem_th": "บริษัทซื้อกล้องอัจฉริยะ 200 ตัว ก่อนต่อเข้าเครือข่ายควรทำอะไรกับแต่ละตัวเป็นอันดับแรก",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Give it a public IP address for easy access",
+    "th": "ให้ public IP จะได้เข้าถึงง่าย",
+    "why_th": "ผิด เปิดให้ทั้งโลกเข้าถึง"
+   },
+   {
+    "key": "B",
+    "en": "Place it on the same network as the finance servers",
+    "th": "วางไว้เครือข่ายเดียวกับ server การเงิน",
+    "why_th": "ผิด ควรแยกเครือข่าย"
+   },
+   {
+    "key": "C",
+    "en": "Change the default password and update the firmware",
+    "th": "เปลี่ยนรหัสเริ่มต้นและอัปเดต firmware",
+    "why_th": "ถูก ปิดช่องที่ถูกใช้โจมตี IoT บ่อยที่สุด"
+   },
+   {
+    "key": "D",
+    "en": "Turn off its logging to save storage",
+    "th": "ปิด log เพื่อประหยัดพื้นที่",
+    "why_th": "ผิด ทำให้ตรวจสอบไม่ได้"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "จากนั้นบันทึกในทะเบียนและวางใน **ส่วนเครือข่ายที่แยกไว้**",
+  "lesson": "wireless-iot-ics",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d4-027",
+  "topics": [
+   "cc-d4-network-cloud",
+   "network-basics"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "Why is WPA3-Enterprise or WPA2-Enterprise preferred over a shared Wi-Fi password in a large company?",
+  "stem_th": "ทำไมบริษัทใหญ่ควรใช้ WPA3-Enterprise หรือ WPA2-Enterprise แทนรหัส Wi-Fi ร่วมกัน",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Each user has individual credentials that can be revoked",
+    "th": "แต่ละคนมีข้อมูลเข้าใช้ของตัวเองที่ถอนได้",
+    "why_th": "ถูก คนลาออกก็ปิดเพียงบัญชีเดียว"
+   },
+   {
+    "key": "B",
+    "en": "It makes the wireless signal reach farther",
+    "th": "ทำให้สัญญาณไปไกลขึ้น",
+    "why_th": "ผิด ขึ้นกับกำลังส่งและเสาอากาศ"
+   },
+   {
+    "key": "C",
+    "en": "It removes the need for encryption",
+    "th": "ไม่ต้องเข้ารหัสอีก",
+    "why_th": "ผิด ยังเข้ารหัสอยู่"
+   },
+   {
+    "key": "D",
+    "en": "It lets anyone connect without an account",
+    "th": "ใครก็ต่อได้โดยไม่ต้องมีบัญชี",
+    "why_th": "ผิด ตรงข้ามกับความจริง"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "Enterprise ใช้ **802.1X** กับ RADIUS จึงรู้ว่าใครต่ออยู่ และถอนสิทธิ์รายคนได้",
+  "lesson": "wireless-iot-ics",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d4-028",
+  "topics": [
+   "cc-d4-network-cloud",
+   "cloud-security-basics"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "An online ticket shop adds servers automatically when sales open and removes them afterward. Which cloud characteristic is this?",
+  "stem_th": "ร้านขายตั๋วออนไลน์เพิ่ม server อัตโนมัติเมื่อเปิดขาย แล้วลดลงหลังจากนั้น นี่คือคุณลักษณะใดของ cloud",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Measured service",
+    "th": "วัดปริมาณการใช้ (Measured service)",
+    "why_th": "ผิด เกี่ยวกับการวัดและคิดเงิน"
+   },
+   {
+    "key": "B",
+    "en": "Resource pooling",
+    "th": "ใช้ทรัพยากรร่วมกัน (Resource pooling)",
+    "why_th": "ผิด เกี่ยวกับลูกค้าหลายรายใช้กองกลางร่วมกัน"
+   },
+   {
+    "key": "C",
+    "en": "Broad network access",
+    "th": "เข้าถึงผ่านเครือข่ายกว้าง (Broad network access)",
+    "why_th": "ผิด เกี่ยวกับการเข้าถึงจากหลายอุปกรณ์"
+   },
+   {
+    "key": "D",
+    "en": "Rapid elasticity",
+    "th": "ยืดหยุ่นได้รวดเร็ว (Rapid elasticity)",
+    "why_th": "ถูก เพิ่มและลดตามความต้องการ"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "คำใบ้คือ **เพิ่มและลด** ถ้าโจทย์เน้นว่าลูกค้าสั่งเองได้โดยไม่ต้องติดต่อใคร จะเป็น on-demand self-service",
+  "lesson": "cloud-computing-basics",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d4-029",
+  "topics": [
+   "cc-d4-network-cloud",
+   "cloud-security-basics"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "A company's virtual machine in an IaaS cloud is compromised through an operating system flaw that was patched by the vendor a year ago. Who was responsible for applying the patch?",
+  "stem_th": "Virtual machine ของบริษัทบน IaaS ถูกเจาะผ่านช่องโหว่ของ OS ที่ผู้ผลิตออกแพตช์ไว้ตั้งแต่ปีก่อน ใครมีหน้าที่ติดตั้งแพตช์",
+  "choices": [
+   {
+    "key": "A",
+    "en": "The cloud provider",
+    "th": "ผู้ให้บริการ cloud",
+    "why_th": "ผิด ดูแลตั้งแต่ hypervisor ลงไป"
+   },
+   {
+    "key": "B",
+    "en": "The company",
+    "th": "บริษัทลูกค้า",
+    "why_th": "ถูก ใน IaaS ลูกค้าดูแล OS เอง"
+   },
+   {
+    "key": "C",
+    "en": "The internet service provider",
+    "th": "ผู้ให้บริการอินเทอร์เน็ต",
+    "why_th": "ผิด ดูแลเพียงการเชื่อมต่อ"
+   },
+   {
+    "key": "D",
+    "en": "The operating system vendor",
+    "th": "ผู้ผลิต OS",
+    "why_th": "ผิด ออกแพตช์แล้ว แต่ไม่ได้ติดตั้งให้"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "IaaS: ลูกค้าดูแล **OS ขึ้นไป** ถ้าเป็น PaaS หรือ SaaS ผู้ให้บริการจะแพตช์ OS",
+  "lesson": "cloud-shared-responsibility",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d4-030",
+  "topics": [
+   "cc-d4-network-cloud",
+   "cloud-security-basics"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "A storage bucket holding customer files was set to public by mistake. What is the BEST way to prevent this from happening again?",
+  "stem_th": "Storage bucket ที่เก็บไฟล์ลูกค้าถูกตั้งเป็นสาธารณะโดยไม่ตั้งใจ วิธีใดป้องกันไม่ให้เกิดซ้ำได้ดีที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Ask the provider to guard the data center better",
+    "th": "ขอให้ผู้ให้บริการเฝ้า data center ให้ดีขึ้น",
+    "why_th": "ผิด ปัญหาอยู่ที่การตั้งค่าของลูกค้า"
+   },
+   {
+    "key": "B",
+    "en": "Rename the bucket to something hard to guess",
+    "th": "เปลี่ยนชื่อ bucket ให้เดายาก",
+    "why_th": "ผิด ซ่อนชื่อไม่ใช่การควบคุมสิทธิ์"
+   },
+   {
+    "key": "C",
+    "en": "Block public access by default and scan settings",
+    "th": "ปิดการเข้าถึงสาธารณะเป็นค่าเริ่มต้นและสแกนการตั้งค่า",
+    "why_th": "ถูก ป้องกันและตรวจจับไปพร้อมกัน"
+   },
+   {
+    "key": "D",
+    "en": "Buy a larger storage plan",
+    "th": "ซื้อพื้นที่เพิ่ม",
+    "why_th": "ผิด ไม่เกี่ยวข้อง"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "การตั้งค่าผิดเป็นสาเหตุสำคัญของข้อมูลรั่วบน cloud ใช้ **ค่าเริ่มต้นที่ปลอดภัย** และตรวจอัตโนมัติ",
+  "lesson": "cloud-shared-responsibility",
   "source": {
    "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
    "url": null,

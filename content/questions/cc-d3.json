@@ -42,7 +42,8 @@
    "name": "SaveMyCert, CC Sample Questions (แปลไทยและย่อคำอธิบาย)",
    "url": "https://github.com/savemycert/isc2-cc-study-guide",
    "license": "CC BY 4.0"
-  }
+  },
+  "lesson": "identity-lifecycle"
  },
  {
   "id": "cc-d3-002",
@@ -87,12 +88,14 @@
    "name": "SaveMyCert, CC Sample Questions (แปลไทยและย่อคำอธิบาย)",
    "url": "https://github.com/savemycert/isc2-cc-study-guide",
    "license": "CC BY 4.0"
-  }
+  },
+  "lesson": "identity-lifecycle"
  },
  {
   "id": "cc-d3-003",
   "topics": [
-   "cc-d3-iam"
+   "cc-d3-iam",
+   "security-fundamentals"
   ],
   "type": "single",
   "difficulty": 1,
@@ -132,7 +135,8 @@
    "name": "SaveMyCert, CC Sample Questions (แปลไทยและย่อคำอธิบาย)",
    "url": "https://github.com/savemycert/isc2-cc-study-guide",
    "license": "CC BY 4.0"
-  }
+  },
+  "lesson": "access-control-models"
  },
  {
   "id": "cc-d3-004",
@@ -177,12 +181,14 @@
    "name": "SaveMyCert, CC Sample Questions (แปลไทยและย่อคำอธิบาย)",
    "url": "https://github.com/savemycert/isc2-cc-study-guide",
    "license": "CC BY 4.0"
-  }
+  },
+  "lesson": "identity-lifecycle"
  },
  {
   "id": "cc-d3-005",
   "topics": [
-   "cc-d3-iam"
+   "cc-d3-iam",
+   "security-fundamentals"
   ],
   "type": "single",
   "difficulty": 1,
@@ -222,12 +228,14 @@
    "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
    "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
    "license": "MIT"
-  }
+  },
+  "lesson": "access-control-models"
  },
  {
   "id": "cc-d3-006",
   "topics": [
-   "cc-d3-iam"
+   "cc-d3-iam",
+   "security-fundamentals"
   ],
   "type": "single",
   "difficulty": 1,
@@ -267,12 +275,14 @@
    "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
    "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
    "license": "MIT"
-  }
+  },
+  "lesson": "access-control-models"
  },
  {
   "id": "cc-d3-007",
   "topics": [
-   "cc-d3-iam"
+   "cc-d3-iam",
+   "security-fundamentals"
   ],
   "type": "single",
   "difficulty": 2,
@@ -312,12 +322,14 @@
    "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
    "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
    "license": "MIT"
-  }
+  },
+  "lesson": "access-control-models"
  },
  {
   "id": "cc-d3-008",
   "topics": [
-   "cc-d3-iam"
+   "cc-d3-iam",
+   "security-fundamentals"
   ],
   "type": "single",
   "difficulty": 1,
@@ -357,7 +369,8 @@
    "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
    "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
    "license": "MIT"
-  }
+  },
+  "lesson": "authentication-mfa-sso"
  },
  {
   "id": "cc-d3-009",
@@ -402,7 +415,8 @@
    "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
    "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
    "license": "MIT"
-  }
+  },
+  "lesson": "identity-lifecycle"
  },
  {
   "id": "cc-d3-010",
@@ -447,7 +461,8 @@
    "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
    "url": null,
    "license": "original"
-  }
+  },
+  "lesson": "identity-lifecycle"
  },
  {
   "id": "cc-d3-011",
@@ -492,12 +507,14 @@
    "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
    "url": null,
    "license": "original"
-  }
+  },
+  "lesson": "identity-lifecycle"
  },
  {
   "id": "cc-d3-012",
   "topics": [
-   "cc-d3-iam"
+   "cc-d3-iam",
+   "security-fundamentals"
   ],
   "type": "multiple",
   "difficulty": 2,
@@ -506,15 +523,15 @@
   "choices": [
    {
     "key": "A",
-    "en": "A password and a hardware security key",
-    "th": "รหัสผ่านและ security key",
-    "why_th": "ถูก สิ่งที่รู้ + สิ่งที่มี"
-   },
-   {
-    "key": "B",
     "en": "A password and a PIN",
     "th": "รหัสผ่านและ PIN",
     "why_th": "ผิด เป็นสิ่งที่รู้ทั้งคู่"
+   },
+   {
+    "key": "B",
+    "en": "A password and a hardware security key",
+    "th": "รหัสผ่านและ security key",
+    "why_th": "ถูก สิ่งที่รู้ + สิ่งที่มี"
    },
    {
     "key": "C",
@@ -524,22 +541,771 @@
    },
    {
     "key": "D",
-    "en": "A smart card and a fingerprint",
-    "th": "สมาร์ตการ์ดและลายนิ้วมือ",
-    "why_th": "ถูก สิ่งที่มี + สิ่งที่เป็น"
-   },
-   {
-    "key": "E",
     "en": "A PIN and the answer to a security question",
     "th": "PIN และคำตอบของคำถามลับ",
     "why_th": "ผิด เป็นสิ่งที่รู้ทั้งคู่"
+   },
+   {
+    "key": "E",
+    "en": "A smart card and a fingerprint",
+    "th": "สมาร์ตการ์ดและลายนิ้วมือ",
+    "why_th": "ถูก สิ่งที่มี + สิ่งที่เป็น"
    }
   ],
   "answer": [
-   "A",
-   "D"
+   "B",
+   "E"
   ],
   "explanation_th": "นับ **ประเภท** ไม่ใช่นับจำนวน: สิ่งที่รู้ (know), สิ่งที่มี (have), สิ่งที่เป็น (are)",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  },
+  "lesson": "authentication-mfa-sso"
+ },
+ {
+  "id": "cc-d3-013",
+  "topics": [
+   "cc-d3-iam",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "A hospital's EHR system automatically grants nurses access to patient vital signs and medication records, while granting billing staff access only to insurance and payment information, based on each employee's assigned job title. This is:",
+  "stem_th": "ระบบเวชระเบียนให้พยาบาลเข้าถึงสัญญาณชีพและบันทึกยาโดยอัตโนมัติ และให้ฝ่ายเรียกเก็บเงินเข้าถึงเฉพาะข้อมูลประกันและการชำระเงิน ตามตำแหน่งงานของแต่ละคน นี่คือแบบใด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Discretionary Access Control",
+    "th": "Discretionary Access Control (DAC)",
+    "why_th": "ผิด เจ้าของข้อมูลไม่ได้เลือกให้เอง"
+   },
+   {
+    "key": "B",
+    "en": "Role-Based Access Control",
+    "th": "Role-Based Access Control (RBAC)",
+    "why_th": "ถูก สิทธิ์ผูกกับตำแหน่งงาน"
+   },
+   {
+    "key": "C",
+    "en": "Mandatory Access Control",
+    "th": "Mandatory Access Control (MAC)",
+    "why_th": "ผิด ไม่มีป้ายและ clearance"
+   },
+   {
+    "key": "D",
+    "en": "Rule-Based Access Control",
+    "th": "Rule-Based Access Control",
+    "why_th": "ผิด กฎเดียวกันใช้กับทุกคน ไม่ได้ดูตำแหน่ง"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "คำใบ้คือ **based on job title** จึงเป็น **RBAC**",
+  "lesson": "access-control-models",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  }
+ },
+ {
+  "id": "cc-d3-014",
+  "topics": [
+   "cc-d3-iam",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "A cloud application grants access to a financial report only if the requester is in the Finance department, is accessing from a corporate device, and it is currently within business hours — combining multiple conditions dynamically. This is:",
+  "stem_th": "แอป cloud ให้เข้าถึงรายงานการเงินเฉพาะเมื่อผู้ขออยู่ฝ่ายการเงิน ใช้อุปกรณ์ของบริษัท และอยู่ในเวลาทำงาน โดยประเมินหลายเงื่อนไขร่วมกัน นี่คือแบบใด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Discretionary Access Control",
+    "th": "Discretionary Access Control (DAC)",
+    "why_th": "ผิด เจ้าของไม่ได้ตัดสินเอง"
+   },
+   {
+    "key": "B",
+    "en": "Mandatory Access Control",
+    "th": "Mandatory Access Control (MAC)",
+    "why_th": "ผิด ไม่มีป้ายและ clearance"
+   },
+   {
+    "key": "C",
+    "en": "Attribute-Based Access Control",
+    "th": "Attribute-Based Access Control (ABAC)",
+    "why_th": "ถูก ใช้คุณลักษณะของคน อุปกรณ์ และเวลา"
+   },
+   {
+    "key": "D",
+    "en": "Role-Based Access Control",
+    "th": "Role-Based Access Control (RBAC)",
+    "why_th": "ผิด ดูมากกว่าบทบาท"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "**หลายเงื่อนไขพร้อมกัน** คือ ABAC ซึ่งสอดคล้องกับแนวคิด Zero Trust",
+  "lesson": "access-control-models",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  }
+ },
+ {
+  "id": "cc-d3-015",
+  "topics": [
+   "cc-d3-iam",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "A financial analyst with top-secret clearance requests access to a classified merger document unrelated to their current project. The request is denied. Which principle justifies this denial?",
+  "stem_th": "นักวิเคราะห์การเงินที่มี clearance ระดับ top secret ขอดูเอกสารควบรวมกิจการที่เป็นความลับ ซึ่งไม่เกี่ยวกับโครงการปัจจุบัน และถูกปฏิเสธ หลักการใดรองรับการปฏิเสธนี้",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Need to know",
+    "th": "Need to know",
+    "why_th": "ถูก ระดับสิทธิ์พอ แต่งานไม่จำเป็นต้องใช้ข้อมูลนี้"
+   },
+   {
+    "key": "B",
+    "en": "Least privilege",
+    "th": "Least privilege",
+    "why_th": "ไม่ใช่คำตอบที่ดีที่สุด หลักนี้พูดถึงระดับสิทธิ์โดยรวม ส่วนโจทย์เน้นความจำเป็นต้องรู้ข้อมูลนั้น"
+   },
+   {
+    "key": "C",
+    "en": "Separation of duties",
+    "th": "Separation of duties",
+    "why_th": "ผิด เป็นการแบ่งงานให้หลายคน"
+   },
+   {
+    "key": "D",
+    "en": "Mandatory access control only",
+    "th": "Mandatory access control เท่านั้น",
+    "why_th": "ผิด ตาม clearance แล้วเข้าได้ เหตุที่ปฏิเสธคือเรื่องอื่น"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "**มี clearance แต่งานไม่ต้องใช้** = need to know",
+  "lesson": "access-control-models",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  }
+ },
+ {
+  "id": "cc-d3-016",
+  "topics": [
+   "cc-d3-iam",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "A data center requires that two authorized engineers must simultaneously insert and turn separate keys to access the core network room. This design demonstrates:",
+  "stem_th": "Data center กำหนดให้วิศวกรที่ได้รับอนุญาตสองคนเสียบและหมุนกุญแจคนละดอกพร้อมกันจึงเข้าห้องเครือข่ายหลักได้ การออกแบบนี้แสดงหลักใด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Least privilege",
+    "th": "Least privilege",
+    "why_th": "ผิด เป็นเรื่องปริมาณสิทธิ์"
+   },
+   {
+    "key": "B",
+    "en": "Job rotation",
+    "th": "Job rotation",
+    "why_th": "ผิด คือการสลับงาน"
+   },
+   {
+    "key": "C",
+    "en": "Mandatory vacation",
+    "th": "Mandatory vacation",
+    "why_th": "ผิด คือการบังคับลาพัก"
+   },
+   {
+    "key": "D",
+    "en": "Dual control",
+    "th": "Dual control",
+    "why_th": "ถูก ต้องมีสองคนทำพร้อมกัน"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "ทำ **พร้อมกันสองคน** = dual control, ทำ **คนละขั้น** = separation of duties",
+  "lesson": "access-control-models",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  }
+ },
+ {
+  "id": "cc-d3-017",
+  "topics": [
+   "cc-d3-iam",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "A university student uses their university credentials to log into a partner online library service operated by a completely separate organization, because the two institutions have established a trust relationship. This is an example of:",
+  "stem_th": "นักศึกษาใช้บัญชีมหาวิทยาลัยเข้าใช้ห้องสมุดออนไลน์ของอีกองค์กรหนึ่งได้ เพราะสองสถาบันตั้งความสัมพันธ์ที่เชื่อถือกันไว้ นี่เป็นตัวอย่างของอะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Single Sign-On within one organization",
+    "th": "Single sign-on ภายในองค์กรเดียว",
+    "why_th": "ผิด โจทย์มีสององค์กร"
+   },
+   {
+    "key": "B",
+    "en": "Identity federation",
+    "th": "Identity federation",
+    "why_th": "ถูก เชื่อถือการยืนยันตัวตนข้ามองค์กร"
+   },
+   {
+    "key": "C",
+    "en": "Discretionary access control",
+    "th": "Discretionary access control",
+    "why_th": "ผิด เป็นเรื่องเจ้าของข้อมูลให้สิทธิ์"
+   },
+   {
+    "key": "D",
+    "en": "Privileged access management",
+    "th": "Privileged access management",
+    "why_th": "ผิด ใช้ดูแลบัญชีสิทธิ์สูง"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "คำใบ้คือ **completely separate organization** กับ **trust relationship**",
+  "lesson": "authentication-mfa-sso",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  }
+ },
+ {
+  "id": "cc-d3-018",
+  "topics": [
+   "cc-d3-iam",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "An employee logs into their company portal once in the morning and is then automatically granted access to email, the HR system, and the expense reporting tool without logging in again. This capability is:",
+  "stem_th": "พนักงานล็อกอินพอร์ทัลบริษัทครั้งเดียวตอนเช้า แล้วเข้าอีเมล ระบบ HR และระบบเบิกค่าใช้จ่ายได้โดยไม่ต้องล็อกอินอีก ความสามารถนี้คืออะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Multi-factor authentication",
+    "th": "Multi-factor authentication",
+    "why_th": "ผิด คือการใช้หลายปัจจัย"
+   },
+   {
+    "key": "B",
+    "en": "Role-Based Access Control",
+    "th": "Role-based access control",
+    "why_th": "ผิด เป็นการให้สิทธิ์ตามบทบาท"
+   },
+   {
+    "key": "C",
+    "en": "Single Sign-On (SSO)",
+    "th": "Single sign-on (SSO)",
+    "why_th": "ถูก ล็อกอินครั้งเดียวใช้ได้หลายระบบ"
+   },
+   {
+    "key": "D",
+    "en": "Federated identity across organizations",
+    "th": "Federated identity ข้ามองค์กร",
+    "why_th": "ผิด ระบบทั้งหมดอยู่ในองค์กรเดียว"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "SSO สะดวกและลดจำนวนรหัสผ่าน แต่บัญชีเดียวเปิดได้หลายประตู จึงควรใช้ MFA ร่วมด้วย",
+  "lesson": "authentication-mfa-sso",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  }
+ },
+ {
+  "id": "cc-d3-019",
+  "topics": [
+   "cc-d3-iam",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "A biometric system mistakenly grants building access to an unauthorized individual whose fingerprint pattern was similar enough to an authorized employee's. This is an example of:",
+  "stem_th": "ระบบ biometric ให้คนที่ไม่ได้รับอนุญาตเข้าอาคาร เพราะลายนิ้วมือคล้ายกับของพนักงานที่มีสิทธิ์ นี่เป็นตัวอย่างของอะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "A false acceptance (false positive)",
+    "th": "การยอมรับผิด (False acceptance)",
+    "why_th": "ถูก รับคนที่ไม่มีสิทธิ์เข้า"
+   },
+   {
+    "key": "B",
+    "en": "A false rejection",
+    "th": "การปฏิเสธผิด (False rejection)",
+    "why_th": "ผิด คือปฏิเสธคนที่มีสิทธิ์"
+   },
+   {
+    "key": "C",
+    "en": "A replay attack",
+    "th": "Replay attack",
+    "why_th": "ผิด คือการนำข้อมูลที่ดักได้มาส่งซ้ำ"
+   },
+   {
+    "key": "D",
+    "en": "Tailgating",
+    "th": "Tailgating",
+    "why_th": "ผิด คือการเดินตามคนอื่นเข้าไป"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "**False acceptance** อันตรายต่อความปลอดภัย ส่วน **false rejection** กระทบความสะดวก",
+  "lesson": "authentication-mfa-sso",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  }
+ },
+ {
+  "id": "cc-d3-020",
+  "topics": [
+   "cc-d3-iam",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "A Windows domain environment issues time-stamped tickets from a centralized Key Distribution Center to authenticate users when they access network resources, without transmitting passwords repeatedly across the network. This authentication protocol is:",
+  "stem_th": "ระบบ Windows domain ออก ticket ที่มีเวลากำกับจาก Key Distribution Center ส่วนกลาง เพื่อยืนยันตัวตนเมื่อเข้าถึงทรัพยากร โดยไม่ต้องส่งรหัสผ่านซ้ำ ๆ ในเครือข่าย โปรโตคอลนี้คืออะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "RADIUS",
+    "th": "RADIUS",
+    "why_th": "ผิด ใช้กับ Wi-Fi, VPN และอุปกรณ์เครือข่าย ไม่ใช้ ticket"
+   },
+   {
+    "key": "B",
+    "en": "TACACS+",
+    "th": "TACACS+",
+    "why_th": "ผิด ใช้ดูแลการเข้าจัดการอุปกรณ์เครือข่าย"
+   },
+   {
+    "key": "C",
+    "en": "LDAP",
+    "th": "LDAP",
+    "why_th": "ผิด ใช้ค้นหาข้อมูลใน directory"
+   },
+   {
+    "key": "D",
+    "en": "Kerberos",
+    "th": "Kerberos",
+    "why_th": "ถูก ใช้ ticket และ KDC"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "**Ticket + KDC = Kerberos** และเวลาของทุกเครื่องต้องใกล้เคียงกัน ไม่อย่างนั้น ticket จะใช้ไม่ได้",
+  "lesson": "authentication-mfa-sso",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  }
+ },
+ {
+  "id": "cc-d3-021",
+  "topics": [
+   "cc-d3-iam"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "A cloud administrator requests temporary elevated permissions to troubleshoot a production issue; the access is automatically granted for two hours and then revoked, requiring a new request for any future need. This model is called:",
+  "stem_th": "ผู้ดูแล cloud ขอสิทธิ์สูงชั่วคราวเพื่อแก้ปัญหาระบบจริง ระบบให้สิทธิ์อัตโนมัติสองชั่วโมงแล้วถอนคืน ครั้งต่อไปต้องขอใหม่ รูปแบบนี้เรียกว่าอะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Standing privileged access",
+    "th": "สิทธิ์สูงแบบถาวร (Standing privileged access)",
+    "why_th": "ผิด เป็นสิ่งที่วิธีนี้พยายามลด"
+   },
+   {
+    "key": "B",
+    "en": "Just-in-Time (JIT) access",
+    "th": "Just-in-Time (JIT) access",
+    "why_th": "ถูก ให้เมื่อจำเป็นและหมดอายุเอง"
+   },
+   {
+    "key": "C",
+    "en": "Role-based access control only",
+    "th": "Role-based access control เท่านั้น",
+    "why_th": "ผิด RBAC ไม่ได้บอกเรื่องเวลาหมดอายุ"
+   },
+   {
+    "key": "D",
+    "en": "Mandatory access control",
+    "th": "Mandatory access control",
+    "why_th": "ผิด ใช้ป้ายและ clearance"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "JIT ลดเวลาที่สิทธิ์สูงเปิดค้างไว้ ผู้โจมตีที่ยึดบัญชีได้จึงมีโอกาสน้อยลง",
+  "lesson": "identity-lifecycle",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  }
+ },
+ {
+  "id": "cc-d3-022",
+  "topics": [
+   "cc-d3-iam"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "A script uses a service account that has domain administrator rights but only needs to read one folder. What is the BEST action?",
+  "stem_th": "สคริปต์ใช้ service account ที่มีสิทธิ์ domain admin ทั้งที่ต้องอ่านเพียงโฟลเดอร์เดียว ควรทำอย่างไรดีที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Share the account with other scripts to save effort",
+    "th": "ให้สคริปต์อื่นใช้ร่วมเพื่อประหยัดแรง",
+    "why_th": "ผิด เพิ่มความเสี่ยงและตามรอยยาก"
+   },
+   {
+    "key": "B",
+    "en": "Keep the rights, because no person uses it",
+    "th": "คงสิทธิ์ไว้ เพราะไม่มีคนใช้",
+    "why_th": "ผิด บัญชีที่ไม่มีคนดูเป็นเป้าหมายที่ดี"
+   },
+   {
+    "key": "C",
+    "en": "Remove its password so that it cannot be stolen",
+    "th": "ลบรหัสผ่าน จะได้ไม่ถูกขโมย",
+    "why_th": "ผิด ใครก็ใช้ได้"
+   },
+   {
+    "key": "D",
+    "en": "Reduce its rights to read-only on that folder",
+    "th": "ลดสิทธิ์เหลืออ่านโฟลเดอร์นั้น",
+    "why_th": "ถูก least privilege ใช้กับบัญชีของโปรแกรมด้วย"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "Service account ควรมี **เจ้าของ สิทธิ์เท่าที่ใช้ และการเปลี่ยนรหัสหรือกุญแจ**",
+  "lesson": "identity-lifecycle",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d3-023",
+  "topics": [
+   "cc-d3-iam"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "An audit finds active accounts that belong to no current employee or system. What are these accounts called?",
+  "stem_th": "การตรวจสอบพบบัญชีที่ยังใช้งานได้แต่ไม่ได้เป็นของพนักงานหรือระบบใดในปัจจุบัน บัญชีเหล่านี้เรียกว่าอะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Privileged accounts",
+    "th": "บัญชีสิทธิ์สูง (Privileged accounts)",
+    "why_th": "ผิด บอกระดับสิทธิ์ ไม่ใช่การไม่มีเจ้าของ"
+   },
+   {
+    "key": "B",
+    "en": "Orphaned accounts",
+    "th": "บัญชีไร้เจ้าของ (Orphaned accounts)",
+    "why_th": "ถูก มักเกิดจาก deprovisioning ไม่ครบ"
+   },
+   {
+    "key": "C",
+    "en": "Federated accounts",
+    "th": "บัญชีแบบ federation (Federated accounts)",
+    "why_th": "ผิด คือบัญชีที่ใช้ข้ามองค์กร"
+   },
+   {
+    "key": "D",
+    "en": "Guest accounts",
+    "th": "บัญชีผู้มาเยือน (Guest accounts)",
+    "why_th": "ผิด คือบัญชีสำหรับคนนอกชั่วคราว"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "ป้องกันโดยเชื่อมข้อมูล HR กับระบบบัญชี และเทียบรายชื่อเป็นประจำ",
+  "lesson": "identity-lifecycle",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d3-024",
+  "topics": [
+   "cc-d3-iam"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "Which process provides the MOST reliable trigger for timely deprovisioning?",
+  "stem_th": "กระบวนการใดเป็นตัวเริ่ม deprovisioning ให้ทันเวลาได้น่าเชื่อถือที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "An annual review by the IT team",
+    "th": "การทบทวนปีละครั้งโดยทีม IT",
+    "why_th": "ผิด บัญชีอาจเปิดค้างนานหลายเดือน"
+   },
+   {
+    "key": "B",
+    "en": "A reminder email from the departing employee",
+    "th": "อีเมลเตือนจากพนักงานที่กำลังออก",
+    "why_th": "ผิด พึ่งคนที่ไม่มีแรงจูงใจจะแจ้ง"
+   },
+   {
+    "key": "C",
+    "en": "Automatic updates from the HR system",
+    "th": "การส่งข้อมูลอัตโนมัติจากระบบ HR",
+    "why_th": "ถูก HR รู้เรื่องคนออกก่อนและแน่นอน"
+   },
+   {
+    "key": "D",
+    "en": "A help desk ticket when a problem appears",
+    "th": "ใบแจ้ง help desk เมื่อเกิดปัญหา",
+    "why_th": "ผิด รู้เมื่อสายไปแล้ว"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "ใช้ระบบ HR เป็น **แหล่งข้อมูลหลัก (source of truth)** เรื่องสถานะพนักงาน",
+  "lesson": "identity-lifecycle",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d3-025",
+  "topics": [
+   "cc-d3-iam",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "A user receives repeated MFA push requests at midnight that they did not start. What does this MOST likely indicate?",
+  "stem_th": "ผู้ใช้ได้รับคำขออนุมัติ MFA ซ้ำ ๆ ตอนเที่ยงคืนโดยไม่ได้เริ่มเอง น่าจะหมายถึงอะไรมากที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "An attacker already has the user's password",
+    "th": "ผู้โจมตีมีรหัสผ่านของผู้ใช้แล้ว",
+    "why_th": "ถูก MFA มักขอหลังใส่รหัสผ่านถูก"
+   },
+   {
+    "key": "B",
+    "en": "The phone needs a software update",
+    "th": "โทรศัพท์ต้องอัปเดตซอฟต์แวร์",
+    "why_th": "ผิด การอัปเดตไม่ทำให้มีคำขอล็อกอิน"
+   },
+   {
+    "key": "C",
+    "en": "The company is testing its backup system",
+    "th": "บริษัทกำลังทดสอบระบบ backup",
+    "why_th": "ผิด ไม่เกี่ยวกับ MFA"
+   },
+   {
+    "key": "D",
+    "en": "The user's account has been deleted",
+    "th": "บัญชีถูกลบแล้ว",
+    "why_th": "ผิด บัญชีที่ถูกลบจะขอ MFA ไม่ได้"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "นี่คือ **MFA fatigue** ให้ปฏิเสธ เปลี่ยนรหัสผ่าน และรายงานทันที",
+  "lesson": "authentication-mfa-sso",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d3-026",
+  "topics": [
+   "cc-d3-iam",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "Which authentication method is MOST resistant to phishing?",
+  "stem_th": "วิธียืนยันตัวตนใดทนต่อ phishing ได้มากที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "A one-time code sent by SMS",
+    "th": "รหัสใช้ครั้งเดียวทาง SMS",
+    "why_th": "ผิด เหยื่ออาจพิมพ์ในเว็บปลอม และเสี่ยงถูกย้ายซิม"
+   },
+   {
+    "key": "B",
+    "en": "A one-time code from an app",
+    "th": "รหัสใช้ครั้งเดียวจากแอป",
+    "why_th": "ผิด ยังถูกหลอกให้พิมพ์ในเว็บปลอมได้"
+   },
+   {
+    "key": "C",
+    "en": "A long password with symbols",
+    "th": "รหัสผ่านยาวที่มีสัญลักษณ์",
+    "why_th": "ผิด พิมพ์ในเว็บปลอมก็ถูกขโมย"
+   },
+   {
+    "key": "D",
+    "en": "A FIDO2 security key",
+    "th": "FIDO2 security key",
+    "why_th": "ถูก ผูกกับชื่อเว็บจริง จึงไม่ทำงานบนเว็บปลอม"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "สิ่งที่คน **พิมพ์หรืออ่านให้ฟังได้** ถูกหลอกเอาไปได้ passkey และ security key ไม่มีรหัสให้บอกใคร",
+  "lesson": "authentication-mfa-sso",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d3-027",
+  "topics": [
+   "cc-d3-iam",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "A user types a username at a login page. Before any password is entered, which step has occurred?",
+  "stem_th": "ผู้ใช้พิมพ์ชื่อผู้ใช้ในหน้าล็อกอิน ก่อนใส่รหัสผ่าน ขั้นตอนใดเกิดขึ้นแล้ว",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Authentication",
+    "th": "การยืนยันตัวตน (Authentication)",
+    "why_th": "ผิด ต้องพิสูจน์ด้วยปัจจัย เช่น รหัสผ่าน"
+   },
+   {
+    "key": "B",
+    "en": "Identification",
+    "th": "การอ้างตัวตน (Identification)",
+    "why_th": "ถูก บอกว่าเป็นใคร แต่ยังไม่ได้พิสูจน์"
+   },
+   {
+    "key": "C",
+    "en": "Authorization",
+    "th": "การให้สิทธิ์ (Authorization)",
+    "why_th": "ผิด เกิดหลังยืนยันตัวตน"
+   },
+   {
+    "key": "D",
+    "en": "Accounting",
+    "th": "การบันทึกการใช้งาน (Accounting)",
+    "why_th": "ผิด เป็นการบันทึกสิ่งที่ทำ"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "ลำดับ: **identification**, authentication, authorization, accounting",
+  "lesson": "authentication-mfa-sso",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d3-028",
+  "topics": [
+   "cc-d3-iam",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "A company wants the person who writes code to be different from the person who deploys it to production. What risk does this MAINLY reduce?",
+  "stem_th": "บริษัทต้องการให้คนเขียนโค้ดกับคนนำขึ้นระบบจริงเป็นคนละคน สิ่งนี้ลดความเสี่ยงใดเป็นหลัก",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Users choosing passwords that are too short",
+    "th": "ผู้ใช้ตั้งรหัสผ่านสั้นเกินไป",
+    "why_th": "ผิด เป็นเรื่องนโยบายรหัสผ่าน"
+   },
+   {
+    "key": "B",
+    "en": "Hardware failing during a power outage",
+    "th": "ฮาร์ดแวร์เสียเมื่อไฟดับ",
+    "why_th": "ผิด เป็นเรื่อง availability"
+   },
+   {
+    "key": "C",
+    "en": "One person making an unauthorized change unnoticed",
+    "th": "คนเดียวแก้ระบบโดยไม่ได้รับอนุญาตและไม่มีใครรู้",
+    "why_th": "ถูก ต้องผ่านคนที่สอง"
+   },
+   {
+    "key": "D",
+    "en": "Attackers intercepting wireless traffic",
+    "th": "ผู้โจมตีดักสัญญาณไร้สาย",
+    "why_th": "ผิด แก้ด้วยการเข้ารหัส"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "**Separation of duties** กันได้ทั้งการทุจริตและความผิดพลาดของคนคนเดียว",
+  "lesson": "access-control-models",
   "source": {
    "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
    "url": null,

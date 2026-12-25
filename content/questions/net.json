@@ -340,15 +340,15 @@
   "choices": [
    {
     "key": "A",
-    "en": "SSH",
-    "th": "SSH",
-    "why_th": "ถูก ใช้ port 22"
-   },
-   {
-    "key": "B",
     "en": "Telnet",
     "th": "Telnet",
     "why_th": "ผิด ส่งข้อความธรรมดา"
+   },
+   {
+    "key": "B",
+    "en": "SSH",
+    "th": "SSH",
+    "why_th": "ถูก ใช้ port 22"
    },
    {
     "key": "C",
@@ -358,23 +358,163 @@
    },
    {
     "key": "D",
-    "en": "HTTPS",
-    "th": "HTTPS",
-    "why_th": "ถูก ใช้ TLS บน port 443"
-   },
-   {
-    "key": "E",
     "en": "HTTP",
     "th": "HTTP",
     "why_th": "ผิด ไม่เข้ารหัส"
+   },
+   {
+    "key": "E",
+    "en": "HTTPS",
+    "th": "HTTPS",
+    "why_th": "ถูก ใช้ TLS บน port 443"
    }
   ],
   "answer": [
-   "A",
-   "D"
+   "B",
+   "E"
   ],
   "explanation_th": "จำคู่ที่ใช้แทนกัน: Telnet เป็น SSH, HTTP เป็น HTTPS, FTP เป็น SFTP หรือ FTPS",
   "lesson": "tcp-udp-ports",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "net-009",
+  "topics": [
+   "network-basics",
+   "cc-d4-network-cloud"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "Which device forwards packets between different IP networks?",
+  "stem_th": "อุปกรณ์ใดส่งต่อ packet ระหว่างเครือข่าย IP ที่ต่างกัน",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Router",
+    "th": "Router",
+    "why_th": "ถูก เลือกเส้นทางด้วย IP address"
+   },
+   {
+    "key": "B",
+    "en": "Hub",
+    "th": "Hub",
+    "why_th": "ผิด ส่งสัญญาณออกทุกช่องในวงเดียวกัน"
+   },
+   {
+    "key": "C",
+    "en": "Patch panel",
+    "th": "Patch panel",
+    "why_th": "ผิด เป็นแผงพักสาย ไม่ได้ส่งต่อ packet"
+   },
+   {
+    "key": "D",
+    "en": "Layer 2 switch",
+    "th": "Layer 2 switch",
+    "why_th": "ผิด ส่งภายในเครือข่ายเดียวกันด้วย MAC"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "ข้ามเครือข่าย = **router** ภายในเครือข่าย = switch",
+  "lesson": "what-is-a-network",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "net-010",
+  "topics": [
+   "network-basics",
+   "cc-d4-network-cloud"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "Why is a switch generally more secure than a hub?",
+  "stem_th": "ทำไม switch จึงปลอดภัยกว่า hub โดยทั่วไป",
+  "choices": [
+   {
+    "key": "A",
+    "en": "It encrypts every frame that it forwards",
+    "th": "เข้ารหัสทุก frame ที่ส่งต่อ",
+    "why_th": "ผิด switch ทั่วไปไม่ได้เข้ารหัส"
+   },
+   {
+    "key": "B",
+    "en": "It blocks all malware automatically",
+    "th": "ปิดกั้นมัลแวร์อัตโนมัติ",
+    "why_th": "ผิด ไม่ใช่หน้าที่ของ switch"
+   },
+   {
+    "key": "C",
+    "en": "It hides the network from the internet",
+    "th": "ซ่อนเครือข่ายจากอินเทอร์เน็ต",
+    "why_th": "ผิด เป็นเรื่องของ NAT และ firewall"
+   },
+   {
+    "key": "D",
+    "en": "It sends frames only to the port that needs them",
+    "th": "ส่ง frame เฉพาะช่องที่ต้องรับ",
+    "why_th": "ถูก เครื่องอื่นจึงดักฟังได้ยากกว่า"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "Hub ส่งให้ทุกช่อง ใครเสียบสายก็ดักได้ ส่วน switch เรียนรู้ MAC แล้วส่งเฉพาะช่อง แต่ยังถูกโจมตีแบบ ARP spoofing ได้",
+  "lesson": "what-is-a-network",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "net-011",
+  "topics": [
+   "network-basics"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "A company connects its Bangkok and Chiang Mai offices. What type of network links the two sites?",
+  "stem_th": "บริษัทเชื่อมสำนักงานกรุงเทพฯ กับเชียงใหม่ เครือข่ายที่เชื่อมสองที่นี้เป็นชนิดใด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "LAN",
+    "th": "LAN",
+    "why_th": "ผิด ครอบคลุมพื้นที่จำกัด เช่น หนึ่งอาคาร"
+   },
+   {
+    "key": "B",
+    "en": "WAN",
+    "th": "WAN",
+    "why_th": "ถูก เชื่อมพื้นที่ห่างไกลกัน"
+   },
+   {
+    "key": "C",
+    "en": "PAN",
+    "th": "PAN",
+    "why_th": "ผิด ระยะรอบตัวคน เช่น Bluetooth"
+   },
+   {
+    "key": "D",
+    "en": "VLAN",
+    "th": "VLAN",
+    "why_th": "ผิด คือการแบ่ง LAN เชิงตรรกะ"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "**W**ide = กว้าง ข้ามเมืองหรือประเทศ, **L**ocal = ในพื้นที่เดียว",
+  "lesson": "what-is-a-network",
   "source": {
    "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
    "url": null,

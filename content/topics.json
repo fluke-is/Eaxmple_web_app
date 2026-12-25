@@ -42,7 +42,15 @@
   "title_th": "หลักความปลอดภัยพื้นฐาน",
   "title_en": "Security Fundamentals",
   "summary_th": "CIA triad ความเสี่ยง ประเภทของ control การควบคุมสิทธิ์ และการเข้ารหัส ความรู้แกนกลางที่ใช้ร่วมกับทุกใบรับรอง",
-  "lessons": []
+  "lessons": [
+   "cia-triad-aaa",
+   "risk-management",
+   "security-controls",
+   "access-control-models",
+   "authentication-mfa-sso",
+   "cryptography-basics",
+   "social-engineering-awareness"
+  ]
  },
  {
   "slug": "cloud-security-basics",
@@ -51,7 +59,10 @@
   "title_th": "ความปลอดภัยบน Cloud",
   "title_en": "Cloud Security Basics",
   "summary_th": "รู้จัก IaaS, PaaS, SaaS รูปแบบการติดตั้ง และการแบ่งความรับผิดชอบระหว่างผู้ให้บริการกับลูกค้า",
-  "lessons": []
+  "lessons": [
+   "cloud-computing-basics",
+   "cloud-shared-responsibility"
+  ]
  },
  {
   "slug": "isc2-cc",
@@ -72,7 +83,13 @@
   "title_th": "โดเมน 1: หลักการความปลอดภัย",
   "title_en": "Domain 1: Security Principles",
   "summary_th": "CIA, AAA, การบริหารความเสี่ยง governance ประเภทของ control และจรรยาบรรณ ISC2 คิดเป็น 24% ของข้อสอบ CC",
-  "lessons": []
+  "lessons": [
+   "cia-triad-aaa",
+   "risk-management",
+   "governance-policies-laws",
+   "security-controls",
+   "isc2-code-of-ethics"
+  ]
  },
  {
   "slug": "cc-d2-security-governance",
@@ -81,7 +98,11 @@
   "title_th": "โดเมน 2: การกำกับดูแลความปลอดภัย",
   "title_en": "Domain 2: Security Governance",
   "summary_th": "GRC, business continuity, disaster recovery การสร้างความตระหนัก และการวัดผลด้วย KRI คิดเป็น 17.3% ของข้อสอบ CC",
-  "lessons": []
+  "lessons": [
+   "grc-and-metrics",
+   "business-continuity-disaster-recovery",
+   "social-engineering-awareness"
+  ]
  },
  {
   "slug": "cc-d3-iam",
@@ -90,7 +111,11 @@
   "title_th": "โดเมน 3: การจัดการตัวตนและสิทธิ์",
   "title_en": "Domain 3: Identity and Access Management (IAM) Concepts",
   "summary_th": "วงจรชีวิตของบัญชีผู้ใช้ least privilege การแบ่งแยกหน้าที่ และ access control model คิดเป็น 20% ของข้อสอบ CC",
-  "lessons": []
+  "lessons": [
+   "identity-lifecycle",
+   "access-control-models",
+   "authentication-mfa-sso"
+  ]
  },
  {
   "slug": "cc-d4-network-cloud",
@@ -107,7 +132,9 @@
    "tcp-udp-ports",
    "firewall-ids-vpn",
    "segmentation-zero-trust",
-   "wireless-iot-ics"
+   "wireless-iot-ics",
+   "cloud-computing-basics",
+   "cloud-shared-responsibility"
   ]
  },
  {
@@ -117,7 +144,15 @@
   "title_th": "โดเมน 5: ปฏิบัติการและตอบสนองเหตุการณ์",
   "title_en": "Domain 5: Security Operations and Incident Response",
   "summary_th": "การปกป้องข้อมูล การเข้ารหัส log, threat intelligence, incident response และการทดสอบความปลอดภัย คิดเป็น 17.3% ของข้อสอบ CC",
-  "lessons": []
+  "lessons": [
+   "data-handling-lifecycle",
+   "cryptography-basics",
+   "logging-siem-triage",
+   "threat-actors-intelligence",
+   "incident-response",
+   "asset-config-change-management",
+   "security-testing"
+  ]
  },
  {
   "slug": "soc-analyst",
@@ -126,7 +161,11 @@
   "title_th": "เส้นทาง SOC Analyst",
   "title_en": "SOC Analyst Path",
   "summary_th": "ฝึกอ่าน log ใช้ SIEM คัดกรอง alert วิเคราะห์ phishing และเขียนรายงานเหตุการณ์ สำหรับสมัครงาน SOC ระดับเริ่มต้น",
-  "lessons": []
+  "lessons": [
+   "logging-siem-triage",
+   "threat-actors-intelligence",
+   "incident-response"
+  ]
  },
  {
   "slug": "web-security-pentest",
@@ -135,7 +174,9 @@
   "title_th": "ความปลอดภัยเว็บและการทดสอบเจาะระบบ",
   "title_en": "Web Security and Penetration Testing",
   "summary_th": "เข้าใจช่องโหว่เว็บที่พบบ่อยและวิธีป้องกัน ฝึกทดสอบเจาะระบบในแล็บที่ได้รับอนุญาตเท่านั้น",
-  "lessons": []
+  "lessons": [
+   "security-testing"
+  ]
  },
  {
   "slug": "career-prep",

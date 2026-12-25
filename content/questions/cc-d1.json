@@ -2,7 +2,8 @@
  {
   "id": "cc-d1-001",
   "topics": [
-   "cc-d1-security-principles"
+   "cc-d1-security-principles",
+   "security-fundamentals"
   ],
   "type": "single",
   "difficulty": 1,
@@ -42,12 +43,14 @@
    "name": "SaveMyCert, CC Sample Questions (แปลไทยและย่อคำอธิบาย)",
    "url": "https://github.com/savemycert/isc2-cc-study-guide",
    "license": "CC BY 4.0"
-  }
+  },
+  "lesson": "cia-triad-aaa"
  },
  {
   "id": "cc-d1-002",
   "topics": [
-   "cc-d1-security-principles"
+   "cc-d1-security-principles",
+   "security-fundamentals"
   ],
   "type": "single",
   "difficulty": 1,
@@ -87,12 +90,14 @@
    "name": "SaveMyCert, CC Sample Questions (แปลไทยและย่อคำอธิบาย)",
    "url": "https://github.com/savemycert/isc2-cc-study-guide",
    "license": "CC BY 4.0"
-  }
+  },
+  "lesson": "cia-triad-aaa"
  },
  {
   "id": "cc-d1-003",
   "topics": [
-   "cc-d1-security-principles"
+   "cc-d1-security-principles",
+   "security-fundamentals"
   ],
   "type": "single",
   "difficulty": 1,
@@ -132,7 +137,8 @@
    "name": "SaveMyCert, CC Sample Questions (แปลไทยและย่อคำอธิบาย)",
    "url": "https://github.com/savemycert/isc2-cc-study-guide",
    "license": "CC BY 4.0"
-  }
+  },
+  "lesson": "risk-management"
  },
  {
   "id": "cc-d1-004",
@@ -177,12 +183,14 @@
    "name": "SaveMyCert, CC Sample Questions (แปลไทยและย่อคำอธิบาย)",
    "url": "https://github.com/savemycert/isc2-cc-study-guide",
    "license": "CC BY 4.0"
-  }
+  },
+  "lesson": "governance-policies-laws"
  },
  {
   "id": "cc-d1-005",
   "topics": [
-   "cc-d1-security-principles"
+   "cc-d1-security-principles",
+   "security-fundamentals"
   ],
   "type": "single",
   "difficulty": 1,
@@ -218,7 +226,7 @@
    "A"
   ],
   "explanation_th": "ถามตัวเองว่า control นี้ทำงานด้วยอะไร เทคโนโลยี = technical, คนและกระบวนการ = administrative, สิ่งจับต้องได้ = physical",
-  "lesson": "firewall-ids-vpn",
+  "lesson": "security-controls",
   "source": {
    "name": "SaveMyCert, CC Sample Questions (แปลไทยและย่อคำอธิบาย)",
    "url": "https://github.com/savemycert/isc2-cc-study-guide",
@@ -228,7 +236,8 @@
  {
   "id": "cc-d1-006",
   "topics": [
-   "cc-d1-security-principles"
+   "cc-d1-security-principles",
+   "security-fundamentals"
   ],
   "type": "single",
   "difficulty": 1,
@@ -268,12 +277,14 @@
    "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
    "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
    "license": "MIT"
-  }
+  },
+  "lesson": "cia-triad-aaa"
  },
  {
   "id": "cc-d1-007",
   "topics": [
-   "cc-d1-security-principles"
+   "cc-d1-security-principles",
+   "security-fundamentals"
   ],
   "type": "single",
   "difficulty": 1,
@@ -313,12 +324,14 @@
    "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
    "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
    "license": "MIT"
-  }
+  },
+  "lesson": "risk-management"
  },
  {
   "id": "cc-d1-008",
   "topics": [
-   "cc-d1-security-principles"
+   "cc-d1-security-principles",
+   "security-fundamentals"
   ],
   "type": "single",
   "difficulty": 2,
@@ -358,12 +371,14 @@
    "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
    "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
    "license": "MIT"
-  }
+  },
+  "lesson": "risk-management"
  },
  {
   "id": "cc-d1-009",
   "topics": [
-   "cc-d1-security-principles"
+   "cc-d1-security-principles",
+   "security-fundamentals"
   ],
   "type": "single",
   "difficulty": 2,
@@ -399,7 +414,7 @@
    "B"
   ],
   "explanation_th": "คำใบ้คือ **cannot patch ... instead** เมื่อทำวิธีที่ควรทำไม่ได้แล้วใช้วิธีอื่นแทน คือ **compensating control**",
-  "lesson": "wireless-iot-ics",
+  "lesson": "security-controls",
   "source": {
    "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
    "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
@@ -449,7 +464,8 @@
    "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
    "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
    "license": "MIT"
-  }
+  },
+  "lesson": "governance-policies-laws"
  },
  {
   "id": "cc-d1-011",
@@ -458,43 +474,44 @@
   ],
   "type": "single",
   "difficulty": 2,
-  "stem_en": "Two obligations in the ISC2 Code of Ethics appear to conflict in a difficult situation. How should a member decide which one takes priority?",
-  "stem_th": "ข้อผูกพันสองข้อใน Code of Ethics ของ ISC2 ดูขัดกันในสถานการณ์ที่ตัดสินใจยาก สมาชิกควรตัดสินอย่างไรว่าข้อใดมาก่อน",
+  "stem_en": "An employer's instruction would put the public at serious risk. According to the ISC2 Code of Ethics, which obligation should guide the member FIRST?",
+  "stem_th": "คำสั่งของนายจ้างจะทำให้สาธารณชนเสี่ยงอันตรายร้ายแรง ตาม Code of Ethics ของ ISC2 สมาชิกควรยึดหน้าที่ใดก่อน",
   "choices": [
    {
     "key": "A",
-    "en": "Follow the instruction of the direct manager",
-    "th": "ทำตามคำสั่งหัวหน้าโดยตรง",
-    "why_th": "ผิด หน้าที่ต่อผู้ว่าจ้างอยู่หลังหน้าที่ต่อสังคมและความซื่อสัตย์"
+    "en": "Provide diligent service to the employer",
+    "th": "ให้บริการนายจ้างอย่างเต็มที่",
+    "why_th": "ผิด หน้าที่ต่อนายจ้างไม่ได้ให้ทำอันตรายต่อสาธารณะ"
    },
    {
     "key": "B",
-    "en": "Choose the option that best protects the profession",
-    "th": "เลือกทางที่ปกป้องวิชาชีพได้ดีที่สุด",
-    "why_th": "ผิด การปกป้องวิชาชีพเป็น canon ข้อสุดท้าย"
+    "en": "Advance and protect the profession",
+    "th": "ส่งเสริมและปกป้องวิชาชีพ",
+    "why_th": "ผิด สำคัญ แต่ไม่ใช่สิ่งแรกเมื่อคนเสี่ยงอันตราย"
    },
    {
     "key": "C",
-    "en": "Follow the order in which the canons are listed",
-    "th": "ยึดตามลำดับที่ canon ถูกเขียนไว้",
-    "why_th": "ถูก ลำดับของ canon คือลำดับความสำคัญ โดยสังคมมาก่อน"
+    "en": "Protect society and the common good",
+    "th": "ปกป้องสังคมและประโยชน์ส่วนรวม",
+    "why_th": "ถูก เป็น canon ข้อแรก และคำนำยกความปลอดภัยของสังคมขึ้นก่อน"
    },
    {
     "key": "D",
-    "en": "Choose the option with the lowest financial cost",
-    "th": "เลือกทางที่เสียเงินน้อยที่สุด",
-    "why_th": "ผิด จรรยาบรรณไม่ได้ใช้ต้นทุนเป็นเกณฑ์"
+    "en": "Reduce the financial cost to the employer",
+    "th": "ลดค่าใช้จ่ายของนายจ้าง",
+    "why_th": "ผิด ไม่ใช่หลักในจรรยาบรรณ"
    }
   ],
   "answer": [
    "C"
   ],
-  "explanation_th": "Canon เรียงตามความสำคัญ\n\n1. ปกป้องสังคมและประโยชน์ส่วนรวม\n2. ซื่อสัตย์ ยุติธรรม และทำตามกฎหมาย\n3. ให้บริการผู้ว่าจ้างอย่างขยันและมีความสามารถ\n4. ส่งเสริมและปกป้องวิชาชีพ",
+  "explanation_th": "Canon ทั้ง 4 ข้อ\n\n1. ปกป้องสังคมและประโยชน์ส่วนรวม\n2. ซื่อสัตย์ ยุติธรรม และทำตามกฎหมาย\n3. ให้บริการผู้ว่าจ้างอย่างขยันและมีความสามารถ\n4. ส่งเสริมและปกป้องวิชาชีพ",
   "source": {
    "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
    "url": null,
    "license": "original"
-  }
+  },
+  "lesson": "isc2-code-of-ethics"
  },
  {
   "id": "cc-d1-012",
@@ -539,12 +556,14 @@
    "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
    "url": null,
    "license": "original"
-  }
+  },
+  "lesson": "isc2-code-of-ethics"
  },
  {
   "id": "cc-d1-013",
   "topics": [
-   "cc-d1-security-principles"
+   "cc-d1-security-principles",
+   "security-fundamentals"
   ],
   "type": "single",
   "difficulty": 2,
@@ -584,12 +603,14 @@
    "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
    "url": null,
    "license": "original"
-  }
+  },
+  "lesson": "risk-management"
  },
  {
   "id": "cc-d1-014",
   "topics": [
-   "cc-d1-security-principles"
+   "cc-d1-security-principles",
+   "security-fundamentals"
   ],
   "type": "multiple",
   "difficulty": 2,
@@ -598,40 +619,934 @@
   "choices": [
    {
     "key": "A",
-    "en": "Full-disk encryption on laptops",
-    "th": "การเข้ารหัสทั้งดิสก์บนโน้ตบุ๊ก",
-    "why_th": "ผิด เป็น technical control"
-   },
-   {
-    "key": "B",
-    "en": "A locked server room door",
-    "th": "ประตูห้อง server ที่ล็อก",
-    "why_th": "ผิด เป็น physical control"
-   },
-   {
-    "key": "C",
     "en": "Security awareness training",
     "th": "การอบรมสร้างความตระหนักด้านความปลอดภัย",
     "why_th": "ถูก เป็นมาตรการด้านคนและกระบวนการ"
    },
    {
-    "key": "D",
-    "en": "An access control list on a router",
-    "th": "Access control list บน router",
+    "key": "B",
+    "en": "Full-disk encryption on laptops",
+    "th": "การเข้ารหัสทั้งดิสก์บนโน้ตบุ๊ก",
     "why_th": "ผิด เป็น technical control"
    },
    {
-    "key": "E",
+    "key": "C",
+    "en": "A locked server room door",
+    "th": "ประตูห้อง server ที่ล็อก",
+    "why_th": "ผิด เป็น physical control"
+   },
+   {
+    "key": "D",
     "en": "A background check policy for new hires",
     "th": "นโยบายตรวจสอบประวัติพนักงานใหม่",
     "why_th": "ถูก นโยบายเป็นมาตรการด้านการบริหาร"
+   },
+   {
+    "key": "E",
+    "en": "An access control list on a router",
+    "th": "Access control list บน router",
+    "why_th": "ผิด เป็น technical control"
    }
   ],
   "answer": [
-   "C",
-   "E"
+   "A",
+   "D"
   ],
   "explanation_th": "Administrative = นโยบาย ขั้นตอน และการอบรม ข้อที่ให้เลือกหลายคำตอบต้องอ่านจำนวนที่โจทย์กำหนดให้ดี",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  },
+  "lesson": "security-controls"
+ },
+ {
+  "id": "cc-d1-015",
+  "topics": [
+   "cc-d1-security-principles",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "After a contract dispute, a vendor claims they never approved a change order. The organization produces a digitally signed email as proof they did. This is an example of which principle in action?",
+  "stem_th": "หลังมีข้อพิพาทเรื่องสัญญา ผู้ขายอ้างว่าไม่เคยอนุมัติคำสั่งเปลี่ยนแปลง องค์กรจึงแสดงอีเมลที่มีลายเซ็นดิจิทัลเป็นหลักฐานว่าอนุมัติแล้ว นี่เป็นตัวอย่างของหลักการใด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Confidentiality",
+    "th": "การรักษาความลับ (Confidentiality)",
+    "why_th": "ผิด ไม่ใช่เรื่องการปิดบังข้อมูล"
+   },
+   {
+    "key": "B",
+    "en": "Availability",
+    "th": "ความพร้อมใช้งาน (Availability)",
+    "why_th": "ผิด ไม่ใช่เรื่องการเข้าถึงระบบ"
+   },
+   {
+    "key": "C",
+    "en": "Non-repudiation",
+    "th": "การปฏิเสธความรับผิดไม่ได้ (Non-repudiation)",
+    "why_th": "ถูก ลายเซ็นดิจิทัลทำให้ผู้ลงนามปฏิเสธไม่ได้"
+   },
+   {
+    "key": "D",
+    "en": "Least privilege",
+    "th": "Least privilege",
+    "why_th": "ผิด เป็นเรื่องการให้สิทธิ์เท่าที่จำเป็น"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "คำใบ้คือ **claims they never approved** กับ **digitally signed** มีเพียงเจ้าของ private key ที่ลงลายเซ็นนั้นได้",
+  "lesson": "cia-triad-aaa",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  }
+ },
+ {
+  "id": "cc-d1-016",
+  "topics": [
+   "cc-d1-security-principles",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "During an incident investigation, the security team requests three months of login records for a specific user to determine what actions they performed and when. This request relies on which component of the AAA framework?",
+  "stem_th": "ระหว่างสอบสวนเหตุการณ์ ทีมความปลอดภัยขอบันทึกการล็อกอินสามเดือนของผู้ใช้คนหนึ่ง เพื่อดูว่าทำอะไรและเมื่อใด คำขอนี้อาศัยส่วนใดของกรอบ AAA",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Accounting",
+    "th": "การบันทึกการใช้งาน (Accounting)",
+    "why_th": "ถูก บันทึกว่าใครทำอะไรเมื่อใด"
+   },
+   {
+    "key": "B",
+    "en": "Authentication",
+    "th": "การยืนยันตัวตน (Authentication)",
+    "why_th": "ผิด คือการพิสูจน์ว่าเป็นใคร"
+   },
+   {
+    "key": "C",
+    "en": "Authorization",
+    "th": "การให้สิทธิ์ (Authorization)",
+    "why_th": "ผิด คือการตัดสินว่าทำอะไรได้"
+   },
+   {
+    "key": "D",
+    "en": "Federation",
+    "th": "Federation",
+    "why_th": "ผิด คือการใช้ตัวตนข้ามองค์กร และไม่อยู่ใน AAA"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "**A**uthentication = เป็นใคร, **A**uthorization = ทำอะไรได้, **A**ccounting = ทำอะไรไปแล้ว",
+  "lesson": "cia-triad-aaa",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  }
+ },
+ {
+  "id": "cc-d1-017",
+  "topics": [
+   "cc-d1-security-principles",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "After reviewing risk assessment results, a manufacturing company decides to stop offering an online customer portal because the risk of exposing production system data is too great, even with security controls. This is:",
+  "stem_th": "หลังดูผลประเมินความเสี่ยง บริษัทผลิตสินค้าตัดสินใจเลิกให้บริการพอร์ทัลลูกค้าออนไลน์ เพราะความเสี่ยงที่ข้อมูลระบบการผลิตจะรั่วสูงเกินไปแม้มี control แล้ว นี่คืออะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Risk mitigation",
+    "th": "การลดความเสี่ยง (Mitigation)",
+    "why_th": "ผิด การลดคือยังทำต่อแต่เพิ่ม control"
+   },
+   {
+    "key": "B",
+    "en": "Risk transfer",
+    "th": "การโอนความเสี่ยง (Transfer)",
+    "why_th": "ผิด ไม่ได้ให้ผู้อื่นรับภาระ"
+   },
+   {
+    "key": "C",
+    "en": "Risk acceptance",
+    "th": "การยอมรับความเสี่ยง (Acceptance)",
+    "why_th": "ผิด การยอมรับคือทำต่อและรับผลเอง"
+   },
+   {
+    "key": "D",
+    "en": "Risk avoidance",
+    "th": "การหลีกเลี่ยงความเสี่ยง (Avoidance)",
+    "why_th": "ถูก เลิกทำกิจกรรมที่ก่อความเสี่ยง"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "คำใบ้คือ **stop offering** เลิกกิจกรรม = **avoidance**",
+  "lesson": "risk-management",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  }
+ },
+ {
+  "id": "cc-d1-018",
+  "topics": [
+   "cc-d1-security-principles",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "A small nonprofit determines that securing an old, rarely used file server would cost more than the value of the data it holds, and decides to leave it as-is while monitoring it lightly. This decision represents:",
+  "stem_th": "องค์กรไม่แสวงกำไรขนาดเล็กเห็นว่าค่าใช้จ่ายในการปกป้อง file server เก่าที่แทบไม่ได้ใช้สูงกว่ามูลค่าข้อมูลในนั้น จึงปล่อยไว้ตามเดิมและเฝ้าดูเล็กน้อย การตัดสินใจนี้คืออะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Risk avoidance",
+    "th": "การหลีกเลี่ยงความเสี่ยง (Avoidance)",
+    "why_th": "ผิด ยังใช้เครื่องนั้นอยู่"
+   },
+   {
+    "key": "B",
+    "en": "Risk acceptance",
+    "th": "การยอมรับความเสี่ยง (Acceptance)",
+    "why_th": "ถูก รู้ความเสี่ยงและตัดสินใจรับไว้"
+   },
+   {
+    "key": "C",
+    "en": "Risk mitigation",
+    "th": "การลดความเสี่ยง (Mitigation)",
+    "why_th": "ผิด ไม่ได้ลงทุนเพิ่ม control"
+   },
+   {
+    "key": "D",
+    "en": "Risk transfer",
+    "th": "การโอนความเสี่ยง (Transfer)",
+    "why_th": "ผิด ไม่มีผู้อื่นรับภาระแทน"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "รับความเสี่ยงได้เมื่อแก้แล้วไม่คุ้ม แต่ต้องประเมินก่อน มีผู้มีอำนาจตัดสินใจ และบันทึกไว้",
+  "lesson": "risk-management",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  }
+ },
+ {
+  "id": "cc-d1-019",
+  "topics": [
+   "cc-d1-security-principles",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "A retail store posts large signs stating \"24-Hour Video Surveillance in Effect\" near its entrances, even though the cameras are not always monitored live. The primary purpose of these signs is:",
+  "stem_th": "ร้านค้าติดป้ายใหญ่หน้าทางเข้าว่า “มีกล้องวงจรปิดตลอด 24 ชั่วโมง” แม้ไม่ได้มีคนดูกล้องสดตลอดเวลา จุดประสงค์หลักของป้ายคืออะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Preventive",
+    "th": "ป้องกัน (Preventive)",
+    "why_th": "ผิด ป้ายไม่ได้ขวางใคร"
+   },
+   {
+    "key": "B",
+    "en": "Detective",
+    "th": "ตรวจจับ (Detective)",
+    "why_th": "ผิด ตัวกล้องอาจตรวจจับ แต่โจทย์ถามถึงป้าย"
+   },
+   {
+    "key": "C",
+    "en": "Deterrent",
+    "th": "ยับยั้ง (Deterrent)",
+    "why_th": "ถูก ทำให้คนไม่กล้าลงมือ"
+   },
+   {
+    "key": "D",
+    "en": "Corrective",
+    "th": "แก้ไข (Corrective)",
+    "why_th": "ผิด ใช้หลังเกิดเหตุ"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "**Deterrent** ทำงานกับใจคน ส่วน **preventive** ขวางการกระทำจริง",
+  "lesson": "security-controls",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  }
+ },
+ {
+  "id": "cc-d1-020",
+  "topics": [
+   "cc-d1-security-principles",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "Following a ransomware attack, the IT team restores all affected servers from clean backups taken the night before. This action is an example of a:",
+  "stem_th": "หลังถูก ransomware ทีม IT กู้ server ที่ได้รับผลกระทบทั้งหมดจาก backup ที่สะอาดของคืนก่อน การกระทำนี้เป็นตัวอย่างของอะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Corrective control",
+    "th": "Corrective control",
+    "why_th": "ถูก ทำให้ระบบกลับสู่สภาพดีหลังเกิดเหตุ"
+   },
+   {
+    "key": "B",
+    "en": "Preventive control",
+    "th": "Preventive control",
+    "why_th": "ผิด เหตุเกิดไปแล้ว"
+   },
+   {
+    "key": "C",
+    "en": "Detective control",
+    "th": "Detective control",
+    "why_th": "ผิด ไม่ได้ใช้ค้นหาเหตุ"
+   },
+   {
+    "key": "D",
+    "en": "Deterrent control",
+    "th": "Deterrent control",
+    "why_th": "ผิด ไม่ได้ทำให้ผู้โจมตีไม่กล้า"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "หลังเกิดเหตุและทำให้กลับมาดี = **corrective** บางตำราแยกเป็น recovery control",
+  "lesson": "security-controls",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  }
+ },
+ {
+  "id": "cc-d1-021",
+  "topics": [
+   "cc-d1-security-principles"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "A U.S. software company that processes payment data for customers in Germany and France must comply with strict rules on how it collects, stores, and transfers EU citizens' personal data. Which regulation applies?",
+  "stem_th": "บริษัทซอฟต์แวร์สหรัฐฯ ที่ประมวลผลข้อมูลการชำระเงินของลูกค้าในเยอรมนีและฝรั่งเศส ต้องทำตามกฎเข้มงวดเรื่องการเก็บ จัดเก็บ และส่งต่อข้อมูลส่วนบุคคลของพลเมือง EU กฎหมายใดใช้บังคับ",
+  "choices": [
+   {
+    "key": "A",
+    "en": "HIPAA",
+    "th": "HIPAA",
+    "why_th": "ผิด เกี่ยวกับข้อมูลสุขภาพในสหรัฐฯ"
+   },
+   {
+    "key": "B",
+    "en": "SOX",
+    "th": "SOX",
+    "why_th": "ผิด เกี่ยวกับรายงานทางการเงินของบริษัทมหาชนสหรัฐฯ"
+   },
+   {
+    "key": "C",
+    "en": "FISMA",
+    "th": "FISMA",
+    "why_th": "ผิด เกี่ยวกับระบบของหน่วยงานรัฐบาลกลางสหรัฐฯ"
+   },
+   {
+    "key": "D",
+    "en": "GDPR",
+    "th": "GDPR",
+    "why_th": "ถูก คุ้มครองข้อมูลส่วนบุคคลของคนใน EU แม้บริษัทอยู่นอก EU"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "ดูที่ **ข้อมูลเป็นของใคร** ไม่ใช่บริษัทตั้งอยู่ที่ไหน",
+  "lesson": "governance-policies-laws",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  }
+ },
+ {
+  "id": "cc-d1-022",
+  "topics": [
+   "cc-d1-security-principles"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "An online retailer that accepts Visa and Mastercard payments is undergoing an annual assessment to verify it properly encrypts and segments its cardholder data environment. Which standard governs this assessment?",
+  "stem_th": "ร้านค้าออนไลน์ที่รับ Visa และ Mastercard กำลังเข้ารับการประเมินประจำปี เพื่อยืนยันว่าเข้ารหัสและแยกส่วนข้อมูลผู้ถือบัตรอย่างถูกต้อง มาตรฐานใดกำกับการประเมินนี้",
+  "choices": [
+   {
+    "key": "A",
+    "en": "ISO 27001",
+    "th": "ISO 27001",
+    "why_th": "ผิด เป็นระบบบริหารความปลอดภัยทั่วไป"
+   },
+   {
+    "key": "B",
+    "en": "PCI DSS",
+    "th": "PCI DSS",
+    "why_th": "ถูก ใช้กับองค์กรที่เก็บ ประมวลผล หรือส่งข้อมูลบัตร"
+   },
+   {
+    "key": "C",
+    "en": "NIST CSF",
+    "th": "NIST CSF",
+    "why_th": "ผิด เป็น framework ที่เลือกใช้ได้"
+   },
+   {
+    "key": "D",
+    "en": "SOC 2",
+    "th": "SOC 2",
+    "why_th": "ผิด เป็นรายงานเกี่ยวกับ control ของผู้ให้บริการ"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "เห็น **cardholder data** ให้นึกถึง **PCI DSS** ซึ่งเป็นมาตรฐานของอุตสาหกรรม บังคับผ่านสัญญา",
+  "lesson": "governance-policies-laws",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  }
+ },
+ {
+  "id": "cc-d1-023",
+  "topics": [
+   "cc-d1-security-principles",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "An online store encrypts all customer data and has never had a breach. It then sells purchase histories to advertisers without telling customers. What has been violated?",
+  "stem_th": "ร้านออนไลน์เข้ารหัสข้อมูลลูกค้าทั้งหมดและไม่เคยถูกเจาะ แต่ขายประวัติการซื้อให้ผู้โฆษณาโดยไม่บอกลูกค้า สิ่งใดถูกละเมิด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Integrity",
+    "th": "ความถูกต้องสมบูรณ์ (Integrity)",
+    "why_th": "ผิด ข้อมูลไม่ได้ถูกแก้ไข"
+   },
+   {
+    "key": "B",
+    "en": "Availability",
+    "th": "ความพร้อมใช้งาน (Availability)",
+    "why_th": "ผิด ระบบยังใช้ได้"
+   },
+   {
+    "key": "C",
+    "en": "Privacy",
+    "th": "ความเป็นส่วนตัว (Privacy)",
+    "why_th": "ถูก ลูกค้าไม่ได้รับรู้หรือยินยอมให้ใช้ข้อมูลแบบนี้"
+   },
+   {
+    "key": "D",
+    "en": "Non-repudiation",
+    "th": "การปฏิเสธความรับผิดไม่ได้ (Non-repudiation)",
+    "why_th": "ผิด ไม่มีใครปฏิเสธการกระทำ"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "ข้อมูลปลอดภัยไม่ได้แปลว่าเคารพ **privacy** ซึ่งเกี่ยวกับสิทธิ์ของเจ้าของข้อมูลว่าจะถูกนำไปใช้อย่างไร",
+  "lesson": "cia-triad-aaa",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d1-024",
+  "topics": [
+   "cc-d1-security-principles",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "Three administrators share one 'admin' account. An unauthorized change is found, but nobody can prove who made it. Which security property is MOST weakened by this practice?",
+  "stem_th": "ผู้ดูแลสามคนใช้บัญชี admin เดียวกัน พบการเปลี่ยนแปลงที่ไม่ได้รับอนุญาต แต่พิสูจน์ไม่ได้ว่าใครทำ คุณสมบัติใดอ่อนลงมากที่สุดจากการใช้งานแบบนี้",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Accountability",
+    "th": "การระบุตัวผู้รับผิดชอบ (Accountability)",
+    "why_th": "ถูก บัญชีร่วมทำให้โยงการกระทำกับบุคคลไม่ได้"
+   },
+   {
+    "key": "B",
+    "en": "Availability",
+    "th": "ความพร้อมใช้งาน (Availability)",
+    "why_th": "ผิด ระบบยังใช้งานได้"
+   },
+   {
+    "key": "C",
+    "en": "Confidentiality",
+    "th": "การรักษาความลับ (Confidentiality)",
+    "why_th": "ผิด โจทย์ไม่ได้บอกว่าข้อมูลถูกเปิดเผย"
+   },
+   {
+    "key": "D",
+    "en": "Redundancy",
+    "th": "ความซ้ำซ้อนสำรอง (Redundancy)",
+    "why_th": "ผิด เป็นเรื่องระบบสำรอง"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "ใช้ **บัญชีเฉพาะคน** เสมอ accounting ใน AAA จะมีความหมายเมื่อหนึ่งบัญชีเท่ากับหนึ่งคน และเป็นฐานของ non-repudiation ด้วย",
+  "lesson": "cia-triad-aaa",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d1-025",
+  "topics": [
+   "cc-d1-security-principles",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "A control costs $50,000 per year. It would reduce the expected annual loss from $30,000 to $10,000. From a purely financial view, what is the BEST conclusion?",
+  "stem_th": "Control ราคาปีละ $50,000 ลดความเสียหายที่คาดต่อปีจาก $30,000 เหลือ $10,000 มองด้านการเงินล้วน ๆ ข้อสรุปใดดีที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "The control saves the company $40,000 per year",
+    "th": "Control ช่วยประหยัดปีละ $40,000",
+    "why_th": "ผิด ลดได้เพียง $20,000"
+   },
+   {
+    "key": "B",
+    "en": "The control removes the risk completely",
+    "th": "Control กำจัดความเสี่ยงได้หมด",
+    "why_th": "ผิด ยังเหลือ $10,000 เป็น residual risk"
+   },
+   {
+    "key": "C",
+    "en": "The control transfers the risk to the vendor",
+    "th": "Control โอนความเสี่ยงให้ผู้ขาย",
+    "why_th": "ผิด เป็นการลด ไม่ใช่การโอน"
+   },
+   {
+    "key": "D",
+    "en": "The control costs more than the loss it prevents",
+    "th": "Control แพงกว่าความเสียหายที่ป้องกันได้",
+    "why_th": "ถูก ลดได้ $20,000 แต่จ่าย $50,000"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "ประโยชน์ = 30,000 - 10,000 = **20,000** น้อยกว่าราคา 50,000 จึงไม่คุ้มเชิงการเงิน แต่ในชีวิตจริงอาจจำเป็นเพราะกฎหมายหรือความปลอดภัยของคน",
+  "lesson": "risk-management",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d1-026",
+  "topics": [
+   "cc-d1-security-principles",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "Which statement BEST describes the relationship between a threat and a vulnerability?",
+  "stem_th": "ข้อความใดอธิบายความสัมพันธ์ของ threat กับ vulnerability ได้ดีที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "A vulnerability can exploit a threat to cause harm",
+    "th": "Vulnerability ใช้ threat เพื่อก่อความเสียหาย",
+    "why_th": "ผิด สลับกัน"
+   },
+   {
+    "key": "B",
+    "en": "A threat can exploit a vulnerability to cause harm",
+    "th": "Threat ใช้ vulnerability เพื่อก่อความเสียหาย",
+    "why_th": "ถูก ภัยอาศัยจุดอ่อน"
+   },
+   {
+    "key": "C",
+    "en": "A threat is the amount of loss after an attack",
+    "th": "Threat คือมูลค่าความเสียหายหลังถูกโจมตี",
+    "why_th": "ผิด นั่นคือ impact"
+   },
+   {
+    "key": "D",
+    "en": "A vulnerability is a control that has been tested",
+    "th": "Vulnerability คือ control ที่ทดสอบแล้ว",
+    "why_th": "ผิด เป็นจุดอ่อน ไม่ใช่ control"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "ขโมย (threat) เข้าทางหน้าต่างที่ไม่ล็อก (vulnerability) โอกาสและผลเสียรวมกันคือ **risk**",
+  "lesson": "risk-management",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d1-027",
+  "topics": [
+   "cc-d1-security-principles",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "A company reviews all user access rights every quarter to find errors. How is this control BEST classified?",
+  "stem_th": "บริษัททบทวนสิทธิ์ผู้ใช้ทั้งหมดทุกไตรมาสเพื่อหาข้อผิดพลาด control นี้จัดประเภทได้ดีที่สุดว่าอย่างไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Technical and preventive",
+    "th": "Technical และ preventive",
+    "why_th": "ผิด ทำโดยกระบวนการ และหาสิ่งที่เกิดไปแล้ว"
+   },
+   {
+    "key": "B",
+    "en": "Physical and detective",
+    "th": "Physical และ detective",
+    "why_th": "ผิด ไม่ใช่สิ่งที่จับต้องได้"
+   },
+   {
+    "key": "C",
+    "en": "Administrative and detective",
+    "th": "Administrative และ detective",
+    "why_th": "ถูก เป็นกระบวนการของคนที่ใช้ค้นหาปัญหา"
+   },
+   {
+    "key": "D",
+    "en": "Administrative and deterrent",
+    "th": "Administrative และ deterrent",
+    "why_th": "ผิด จุดประสงค์คือค้นหา ไม่ใช่ทำให้ไม่กล้า"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "ตอบทีละแกน: ทำงานด้วยกระบวนการ = administrative, ใช้ **หา** ข้อผิดพลาด = detective",
+  "lesson": "security-controls",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d1-028",
+  "topics": [
+   "cc-d1-security-principles",
+   "security-fundamentals"
+  ],
+  "type": "multiple",
+  "difficulty": 2,
+  "stem_en": "Which TWO of the following are detective controls? (Choose two.)",
+  "stem_th": "ข้อใดเป็น detective control (เลือกสองข้อ)",
+  "choices": [
+   {
+    "key": "A",
+    "en": "A locked door",
+    "th": "ประตูที่ล็อก",
+    "why_th": "ผิด เป็น preventive"
+   },
+   {
+    "key": "B",
+    "en": "Security log review",
+    "th": "การตรวจ security log",
+    "why_th": "ถูก ใช้หาสิ่งที่เกิดขึ้น"
+   },
+   {
+    "key": "C",
+    "en": "Disk encryption",
+    "th": "การเข้ารหัสดิสก์",
+    "why_th": "ผิด เป็น preventive"
+   },
+   {
+    "key": "D",
+    "en": "Restoring from backup",
+    "th": "การกู้คืนจาก backup",
+    "why_th": "ผิด เป็น corrective"
+   },
+   {
+    "key": "E",
+    "en": "A motion sensor alarm",
+    "th": "สัญญาณเตือนจากเซ็นเซอร์จับการเคลื่อนไหว",
+    "why_th": "ถูก แจ้งเมื่อมีคนเข้ามา"
+   }
+  ],
+  "answer": [
+   "B",
+   "E"
+  ],
+  "explanation_th": "Detective **บอก** ว่ามีเหตุ ส่วน preventive **ขวาง** ไม่ให้เกิด",
+  "lesson": "security-controls",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d1-029",
+  "topics": [
+   "cc-d1-security-principles"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "An internal company policy conflicts with a national data protection law. What should the company do?",
+  "stem_th": "นโยบายภายในของบริษัทขัดกับกฎหมายคุ้มครองข้อมูลของประเทศ บริษัทควรทำอย่างไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Follow the policy because employees signed it",
+    "th": "ทำตามนโยบายเพราะพนักงานลงนามแล้ว",
+    "why_th": "ผิด การลงนามไม่ได้ยกเว้นกฎหมาย"
+   },
+   {
+    "key": "B",
+    "en": "Follow whichever one costs less",
+    "th": "เลือกทำตามข้อที่ถูกกว่า",
+    "why_th": "ผิด กฎหมายไม่ใช่ทางเลือก"
+   },
+   {
+    "key": "C",
+    "en": "Ignore both until a regulator complains",
+    "th": "ไม่ทำทั้งสองจนกว่าหน่วยงานกำกับจะเตือน",
+    "why_th": "ผิด เท่ากับจงใจฝ่าฝืน"
+   },
+   {
+    "key": "D",
+    "en": "Comply with the law and update the policy",
+    "th": "ทำตามกฎหมายและแก้นโยบาย",
+    "why_th": "ถูก กฎหมายอยู่เหนือนโยบายภายใน"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "ลำดับอำนาจ: **กฎหมาย** แล้วจึง policy, standard, procedure",
+  "lesson": "governance-policies-laws",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d1-030",
+  "topics": [
+   "cc-d1-security-principles"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "Which function was added in version 2.0 of the NIST Cybersecurity Framework?",
+  "stem_th": "ฟังก์ชันใดเพิ่มเข้ามาใน NIST Cybersecurity Framework เวอร์ชัน 2.0",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Detect",
+    "th": "Detect (ตรวจจับ)",
+    "why_th": "ผิด มีมาตั้งแต่เวอร์ชันแรก"
+   },
+   {
+    "key": "B",
+    "en": "Govern",
+    "th": "Govern (กำกับดูแล)",
+    "why_th": "ถูก เน้นทิศทางและความรับผิดชอบระดับองค์กร"
+   },
+   {
+    "key": "C",
+    "en": "Recover",
+    "th": "Recover (กู้คืน)",
+    "why_th": "ผิด มีมาตั้งแต่เวอร์ชันแรก"
+   },
+   {
+    "key": "D",
+    "en": "Certify",
+    "th": "Certify (รับรอง)",
+    "why_th": "ผิด ไม่มีฟังก์ชันนี้ใน CSF"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "CSF 2.0 (2024) มี 6 ฟังก์ชัน: **Govern**, Identify, Protect, Detect, Respond, Recover",
+  "lesson": "governance-policies-laws",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d1-031",
+  "topics": [
+   "cc-d1-security-principles"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "A manager orders a security officer to hide a customer data breach that the law requires the company to report. What is the MOST ethical action?",
+  "stem_th": "ผู้จัดการสั่งเจ้าหน้าที่ความปลอดภัยให้ปิดเรื่องข้อมูลลูกค้ารั่ว ซึ่งกฎหมายบังคับให้แจ้ง การกระทำใดถูกจรรยาบรรณที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Hide it, because service to the employer comes first",
+    "th": "ปิดเรื่อง เพราะหน้าที่ต่อนายจ้างมาก่อน",
+    "why_th": "ผิด หน้าที่ต่อนายจ้างไม่ได้ให้ทำผิดกฎหมาย"
+   },
+   {
+    "key": "B",
+    "en": "Post the customer records online to prove the breach",
+    "th": "โพสต์ข้อมูลลูกค้าเพื่อพิสูจน์ว่ารั่วจริง",
+    "why_th": "ผิด ทำให้ลูกค้าเสียหายเพิ่ม"
+   },
+   {
+    "key": "C",
+    "en": "Refuse and raise it through legal or compliance channels",
+    "th": "ปฏิเสธ และแจ้งผ่านฝ่ายกฎหมายหรือ compliance",
+    "why_th": "ถูก ปกป้องสังคมและทำตามกฎหมายผ่านช่องทางที่เหมาะสม"
+   },
+   {
+    "key": "D",
+    "en": "Resign quietly and tell no one about the breach",
+    "th": "ลาออกเงียบ ๆ โดยไม่บอกใคร",
+    "why_th": "ผิด ลูกค้ายังไม่ได้รับการคุ้มครอง"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "ใช้ canon 1 (ปกป้องสังคม) และ canon 2 (ถูกกฎหมาย) โดยเริ่มจากช่องทางที่เป็นทางการ",
+  "lesson": "isc2-code-of-ethics",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d1-032",
+  "topics": [
+   "cc-d1-security-principles"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "A company knows that its web server has a critical flaw and applies the vendor's patch promptly, as a reasonable organization would. Which concept does this BEST show?",
+  "stem_th": "บริษัทรู้ว่า web server มีช่องโหว่ร้ายแรง และแพตช์โดยเร็วตามที่องค์กรที่มีเหตุผลพึงทำ แสดงแนวคิดใดได้ดีที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Due care",
+    "th": "การดูแลตามสมควร (Due care)",
+    "why_th": "ถูก ลงมือปกป้องตามที่ควร"
+   },
+   {
+    "key": "B",
+    "en": "Due diligence",
+    "th": "การตรวจสอบอย่างรอบคอบ (Due diligence)",
+    "why_th": "ผิด คือการศึกษาให้รู้ความเสี่ยง ซึ่งทำไปแล้ว"
+   },
+   {
+    "key": "C",
+    "en": "Risk avoidance",
+    "th": "การหลีกเลี่ยงความเสี่ยง (Risk avoidance)",
+    "why_th": "ผิด ยังใช้ server ต่อ"
+   },
+   {
+    "key": "D",
+    "en": "Separation of duties",
+    "th": "การแบ่งแยกหน้าที่ (Separation of duties)",
+    "why_th": "ผิด ไม่เกี่ยวกับการแบ่งงาน"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "**Diligence = สืบให้รู้, care = ลงมือดูแล**",
+  "lesson": "isc2-code-of-ethics",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d1-033",
+  "topics": [
+   "cc-d1-security-principles"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "A candidate is offered a file of 'real' questions from a recent ISC2 exam. What should the candidate do?",
+  "stem_th": "ผู้เข้าสอบได้รับข้อเสนอไฟล์ข้อสอบ ISC2 “ของจริง” ที่เพิ่งใช้ ควรทำอย่างไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Use the file, but only as a final review",
+    "th": "ใช้ แต่เฉพาะตอนทบทวนรอบสุดท้าย",
+    "why_th": "ผิด ใช้เมื่อใดก็เป็นการทุจริต"
+   },
+   {
+    "key": "B",
+    "en": "Share the file so that all candidates are equal",
+    "th": "แบ่งปันให้ทุกคนเท่าเทียมกัน",
+    "why_th": "ผิด ทำให้การทุจริตแพร่ขยาย"
+   },
+   {
+    "key": "C",
+    "en": "Read the file and then delete it",
+    "th": "อ่านแล้วลบทิ้ง",
+    "why_th": "ผิด ได้เปรียบโดยทุจริตไปแล้ว"
+   },
+   {
+    "key": "D",
+    "en": "Decline the file and report the offer to ISC2",
+    "th": "ปฏิเสธและรายงานต่อ ISC2",
+    "why_th": "ถูก ซื่อสัตย์และปกป้องวิชาชีพ"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "ข้อสอบรั่วขัดกับ canon 2 (ซื่อสัตย์) และ canon 4 (ปกป้องวิชาชีพ)",
+  "lesson": "isc2-code-of-ethics",
   "source": {
    "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
    "url": null,
