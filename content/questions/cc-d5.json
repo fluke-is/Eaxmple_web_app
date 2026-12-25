@@ -1,0 +1,1690 @@
+[
+ {
+  "id": "cc-d5-001",
+  "topics": [
+   "cc-d5-secops-ir"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "What is the PRIMARY purpose of classifying an organization's data?",
+  "stem_th": "จุดประสงค์หลักของการจัดชั้นความลับของข้อมูลในองค์กรคืออะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "To apply one encryption standard uniformly to the stored files",
+    "th": "ใช้มาตรฐานการเข้ารหัสเดียวกับทุกไฟล์",
+    "why_th": "ผิด การจัดชั้นมีไว้เพื่อให้ปกป้องต่างกันได้"
+   },
+   {
+    "key": "B",
+    "en": "To decide which records have reached the end of their retention period",
+    "th": "ตัดสินว่าข้อมูลใดครบกำหนดเก็บรักษา",
+    "why_th": "ผิด เป็นเรื่อง retention"
+   },
+   {
+    "key": "C",
+    "en": "To match the strength of protection to each data set's sensitivity",
+    "th": "ปกป้องข้อมูลให้เข้มตามระดับความสำคัญของแต่ละชุด",
+    "why_th": "ถูก ข้อมูลสำคัญกว่าได้ control เข้มกว่า"
+   },
+   {
+    "key": "D",
+    "en": "To reduce storage costs by compressing rarely accessed records",
+    "th": "ลดค่าจัดเก็บด้วยการบีบอัดข้อมูลที่ไม่ค่อยใช้",
+    "why_th": "ผิด เป็นเรื่องประสิทธิภาพการจัดเก็บ"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "Classification ช่วยให้ปกป้องได้ **พอเหมาะ** ไม่หลวมกับข้อมูลสำคัญ และไม่สิ้นเปลืองกับข้อมูลทั่วไป",
+  "source": {
+   "name": "SaveMyCert, CC Sample Questions (แปลไทยและย่อคำอธิบาย)",
+   "url": "https://github.com/savemycert/isc2-cc-study-guide",
+   "license": "CC BY 4.0"
+  },
+  "lesson": "data-handling-lifecycle"
+ },
+ {
+  "id": "cc-d5-002",
+  "topics": [
+   "cc-d5-secops-ir"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "A company's classification policy uses four labels, listed here alphabetically: confidential, internal, public and restricted. Which label demands the STRONGEST protection?",
+  "stem_th": "นโยบายจัดชั้นข้อมูลของบริษัทมีสี่ป้าย เรียงตามตัวอักษรคือ confidential, internal, public และ restricted ป้ายใดต้องปกป้องเข้มที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Restricted",
+    "th": "Restricted (จำกัดการเข้าถึง)",
+    "why_th": "ถูก เป็นระดับสูงสุดในระบบนี้"
+   },
+   {
+    "key": "B",
+    "en": "Public",
+    "th": "Public (เปิดเผยได้)",
+    "why_th": "ผิด ต้องปกป้องน้อยที่สุด"
+   },
+   {
+    "key": "C",
+    "en": "Internal",
+    "th": "Internal (ใช้ภายใน)",
+    "why_th": "ผิด อยู่ระดับค่อนข้างต่ำ"
+   },
+   {
+    "key": "D",
+    "en": "Confidential",
+    "th": "Confidential (ลับ)",
+    "why_th": "ผิด สำคัญ แต่ยังต่ำกว่า restricted"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "ลำดับที่พบบ่อย: public, internal, confidential, **restricted** แต่ละองค์กรตั้งชื่อต่างกันได้ จึงต้องอ่านโจทย์ให้ดี",
+  "source": {
+   "name": "SaveMyCert, CC Sample Questions (แปลไทยและย่อคำอธิบาย)",
+   "url": "https://github.com/savemycert/isc2-cc-study-guide",
+   "license": "CC BY 4.0"
+  },
+  "lesson": "data-handling-lifecycle"
+ },
+ {
+  "id": "cc-d5-003",
+  "topics": [
+   "cc-d5-secops-ir",
+   "soc-analyst"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "A security team enables event recording on its servers, firewalls and identity systems. What is the PRIMARY value this provides?",
+  "stem_th": "ทีมความปลอดภัยเปิดการบันทึกเหตุการณ์บน server, firewall และระบบ identity ประโยชน์หลักคืออะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Stopping malicious connections before they reach internal hosts",
+    "th": "หยุดการเชื่อมต่ออันตรายก่อนถึงเครื่องภายใน",
+    "why_th": "ผิด เป็นหน้าที่ของ firewall หรือ IPS"
+   },
+   {
+    "key": "B",
+    "en": "Keeping stored records confidential if a server is stolen",
+    "th": "รักษาความลับของข้อมูลหาก server ถูกขโมย",
+    "why_th": "ผิด เป็นหน้าที่ของ encryption"
+   },
+   {
+    "key": "C",
+    "en": "A reviewable history of what happened, when and by whom",
+    "th": "มีประวัติให้ตรวจย้อนหลังว่าเกิดอะไร เมื่อใด และโดยใคร",
+    "why_th": "ถูก เป็นหัวใจของ logging"
+   },
+   {
+    "key": "D",
+    "en": "Closing known software weaknesses on the affected hosts",
+    "th": "ปิดจุดอ่อนของซอฟต์แวร์ที่รู้แล้ว",
+    "why_th": "ผิด เป็นหน้าที่ของ patch management"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "Log เป็นหลักฐาน ไม่ได้ปิดกั้นอะไรเอง แต่เป็นวัตถุดิบของการเฝ้าระวัง การหาความเชื่อมโยง และการสอบสวน",
+  "source": {
+   "name": "SaveMyCert, CC Sample Questions (แปลไทยและย่อคำอธิบาย)",
+   "url": "https://github.com/savemycert/isc2-cc-study-guide",
+   "license": "CC BY 4.0"
+  },
+  "lesson": "logging-siem-triage"
+ },
+ {
+  "id": "cc-d5-004",
+  "topics": [
+   "cc-d5-secops-ir",
+   "soc-analyst"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "Immediately after confirming a server compromise, the incident response team disconnects the affected server from the network to stop further data exfiltration while investigation continues. This action is part of:",
+  "stem_th": "ทันทีที่ยืนยันว่า server ถูกเจาะ ทีมตอบสนองเหตุการณ์ตัดเครื่องออกจากเครือข่ายเพื่อหยุดการส่งข้อมูลออก ขณะที่ยังสอบสวนต่อ การกระทำนี้อยู่ในขั้นใด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Detection and Analysis",
+    "th": "ตรวจจับและวิเคราะห์ (Detection and Analysis)",
+    "why_th": "ผิด ขั้นนี้จบเมื่อยืนยันเหตุแล้ว"
+   },
+   {
+    "key": "B",
+    "en": "Eradication",
+    "th": "กำจัดต้นเหตุ (Eradication)",
+    "why_th": "ผิด คือการลบมัลแวร์หรือปิดช่องโหว่"
+   },
+   {
+    "key": "C",
+    "en": "Containment",
+    "th": "จำกัดวง (Containment)",
+    "why_th": "ถูก หยุดความเสียหายไม่ให้ขยาย"
+   },
+   {
+    "key": "D",
+    "en": "Lessons Learned",
+    "th": "ถอดบทเรียน (Lessons Learned)",
+    "why_th": "ผิด ทำหลังเหตุการณ์จบ"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "ลำดับ: Preparation, Detection & Analysis, **Containment**, Eradication, Recovery, Lessons Learned คำใบ้คือ *to stop further*",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  },
+  "lesson": "incident-response"
+ },
+ {
+  "id": "cc-d5-005",
+  "topics": [
+   "cc-d5-secops-ir"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "Before deploying a change to a production database, a developer must submit a request describing the change, obtain approval from a change advisory board, and test it in a staging environment first. This process is:",
+  "stem_th": "ก่อนแก้ไขฐานข้อมูลจริง นักพัฒนาต้องส่งคำขออธิบายการเปลี่ยนแปลง ได้รับอนุมัติจากคณะกรรมการ (CAB) และทดสอบใน staging ก่อน กระบวนการนี้คืออะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Change management",
+    "th": "การจัดการการเปลี่ยนแปลง (Change management)",
+    "why_th": "ถูก ขอ อนุมัติ ทดสอบ แล้วจึงเปลี่ยน"
+   },
+   {
+    "key": "B",
+    "en": "Vulnerability management",
+    "th": "การจัดการช่องโหว่",
+    "why_th": "ผิด คือการหาและแก้จุดอ่อน"
+   },
+   {
+    "key": "C",
+    "en": "Incident response",
+    "th": "การตอบสนองต่อเหตุการณ์",
+    "why_th": "ผิด ใช้เมื่อเกิดเหตุด้านความปลอดภัย"
+   },
+   {
+    "key": "D",
+    "en": "Data classification",
+    "th": "การจัดชั้นข้อมูล",
+    "why_th": "ผิด คือการกำหนดระดับความลับ"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "**Change management** ลดความเสี่ยงที่การเปลี่ยนแปลงจะทำให้ระบบล่มหรือเกิดช่องโหว่ และควรมีแผนย้อนกลับ (rollback) ด้วย",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  },
+  "lesson": "asset-config-change-management"
+ },
+ {
+  "id": "cc-d5-006",
+  "topics": [
+   "cc-d5-secops-ir",
+   "soc-analyst"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "A SOC analyst reviews centralized logs showing failed login attempts, file access records, and firewall denials from across the organization to identify patterns indicating a coordinated attack. This activity is best supported by:",
+  "stem_th": "นักวิเคราะห์ SOC ดู log รวมศูนย์ที่มีทั้งการล็อกอินล้มเหลว การเข้าถึงไฟล์ และการปิดกั้นของ firewall จากทั้งองค์กร เพื่อหารูปแบบของการโจมตีที่ประสานกัน ระบบใดช่วยงานนี้ได้ดีที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "A DLP system",
+    "th": "DLP",
+    "why_th": "ผิด ใช้ป้องกันข้อมูลสำคัญรั่วออก"
+   },
+   {
+    "key": "B",
+    "en": "A NAC solution",
+    "th": "NAC",
+    "why_th": "ผิด ใช้ควบคุมอุปกรณ์ที่จะเข้าเครือข่าย"
+   },
+   {
+    "key": "C",
+    "en": "A VPN concentrator",
+    "th": "VPN concentrator",
+    "why_th": "ผิด ใช้รับการเชื่อมต่อ VPN"
+   },
+   {
+    "key": "D",
+    "en": "A SIEM system",
+    "th": "SIEM",
+    "why_th": "ถูก รวบรวมและหาความเชื่อมโยงของ log จากหลายแหล่ง"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "คำใบ้คือ **centralized logs** และ **patterns** ซึ่งเป็นงาน correlation ของ **SIEM**",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  },
+  "lesson": "logging-siem-triage"
+ },
+ {
+  "id": "cc-d5-007",
+  "topics": [
+   "cc-d5-secops-ir",
+   "web-security-pentest"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "After the vulnerability scan identifies a potential weakness, the company hires an ethical hacker to actively attempt to exploit that weakness under controlled conditions to determine whether it could actually be leveraged by a real attacker. This activity is:",
+  "stem_th": "หลังสแกนช่องโหว่พบจุดอ่อน บริษัทจ้าง ethical hacker ให้ลองใช้จุดอ่อนนั้นโจมตีจริงภายใต้การควบคุม เพื่อดูว่าผู้โจมตีตัวจริงจะใช้ได้หรือไม่ กิจกรรมนี้คืออะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Vulnerability scanning",
+    "th": "การสแกนช่องโหว่",
+    "why_th": "ผิด หาเพียงว่าอาจมีจุดอ่อน ไม่ได้ลองโจมตี"
+   },
+   {
+    "key": "B",
+    "en": "Penetration testing",
+    "th": "การทดสอบเจาะระบบ (Penetration testing)",
+    "why_th": "ถูก ลองโจมตีจริงโดยได้รับอนุญาต"
+   },
+   {
+    "key": "C",
+    "en": "Patch management",
+    "th": "การจัดการแพตช์",
+    "why_th": "ผิด คือการติดตั้งตัวแก้ไข"
+   },
+   {
+    "key": "D",
+    "en": "Asset management",
+    "th": "การจัดการสินทรัพย์",
+    "why_th": "ผิด คือการดูแลทะเบียนอุปกรณ์และซอฟต์แวร์"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "Vulnerability scan ตอบว่า *อาจมี* จุดอ่อนอะไร ส่วน pentest ตอบว่า *ใช้โจมตีได้จริงไหม* การทดสอบต้องได้รับอนุญาตเป็นลายลักษณ์อักษร",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  },
+  "lesson": "security-testing"
+ },
+ {
+  "id": "cc-d5-008",
+  "topics": [
+   "cc-d5-secops-ir",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "Alice wants to send Bob a confidential file using asymmetric encryption. Which key should Alice use to encrypt the file?",
+  "stem_th": "Alice ต้องการส่งไฟล์ลับให้ Bob ด้วยการเข้ารหัสแบบ asymmetric ควรใช้กุญแจใดเข้ารหัส",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Bob's private key",
+    "th": "Private key ของ Bob",
+    "why_th": "ผิด Bob ต้องเก็บไว้คนเดียว Alice ไม่ควรมี"
+   },
+   {
+    "key": "B",
+    "en": "Bob's public key",
+    "th": "Public key ของ Bob",
+    "why_th": "ถูก มีเพียง private key ของ Bob ที่ถอดได้"
+   },
+   {
+    "key": "C",
+    "en": "Alice's public key",
+    "th": "Public key ของ Alice",
+    "why_th": "ผิด จะมีเพียง Alice ที่ถอดได้"
+   },
+   {
+    "key": "D",
+    "en": "Alice's private key",
+    "th": "Private key ของ Alice",
+    "why_th": "ผิด ใช้สำหรับลงลายเซ็น ใครก็ใช้ public key ของ Alice ตรวจได้ จึงไม่เป็นความลับ"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "- ส่งความลับ: ใช้ **public key ของผู้รับ**\n- ลงลายเซ็น: ใช้ **private key ของผู้ส่ง**",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  },
+  "lesson": "cryptography-basics"
+ },
+ {
+  "id": "cc-d5-009",
+  "topics": [
+   "cc-d5-secops-ir",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "A user downloads a file and compares its SHA-256 hash with the value published by the vendor. What does a match show?",
+  "stem_th": "ผู้ใช้ดาวน์โหลดไฟล์แล้วเทียบค่า SHA-256 กับค่าที่ผู้ผลิตเผยแพร่ หากตรงกันแสดงว่าอะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "The file was encrypted while it was downloaded",
+    "th": "ไฟล์ถูกเข้ารหัสระหว่างดาวน์โหลด",
+    "why_th": "ผิด hash ไม่ใช่การเข้ารหัส"
+   },
+   {
+    "key": "B",
+    "en": "The file contains no vulnerabilities",
+    "th": "ไฟล์ไม่มีช่องโหว่",
+    "why_th": "ผิด hash ไม่ได้ตรวจคุณภาพของโค้ด"
+   },
+   {
+    "key": "C",
+    "en": "The file has not been changed since the hash was created",
+    "th": "ไฟล์ไม่ถูกแก้ไขนับจากที่สร้างค่า hash",
+    "why_th": "ถูก hash ใช้ตรวจ integrity"
+   },
+   {
+    "key": "D",
+    "en": "The user is authorized to install the file",
+    "th": "ผู้ใช้มีสิทธิ์ติดตั้งไฟล์",
+    "why_th": "ผิด เป็นเรื่อง authorization"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "Hash เป็นทางเดียว ย้อนกลับไม่ได้ และเปลี่ยนไฟล์แม้ bit เดียวค่าก็เปลี่ยน ใช้พิสูจน์ **integrity** ไม่ใช่ confidentiality",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  },
+  "lesson": "cryptography-basics"
+ },
+ {
+  "id": "cc-d5-010",
+  "topics": [
+   "cc-d5-secops-ir",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "Which type of cryptography is MOST threatened by a future large-scale quantum computer?",
+  "stem_th": "การเข้ารหัสชนิดใดเสี่ยงที่สุดหากมี quantum computer ขนาดใหญ่ในอนาคต",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Public-key algorithms such as RSA and elliptic curve",
+    "th": "อัลกอริทึม public-key เช่น RSA และ elliptic curve",
+    "why_th": "ถูก อัลกอริทึมของ Shor แก้โจทย์คณิตศาสตร์ที่เป็นฐานได้"
+   },
+   {
+    "key": "B",
+    "en": "Symmetric encryption such as AES-256",
+    "th": "การเข้ารหัสแบบ symmetric เช่น AES-256",
+    "why_th": "ผิด ได้รับผลกระทบน้อยกว่ามาก และ AES-256 ยังถือว่าแข็งแรง"
+   },
+   {
+    "key": "C",
+    "en": "Hash functions such as SHA-384",
+    "th": "ฟังก์ชัน hash เช่น SHA-384",
+    "why_th": "ผิด ได้รับผลกระทบน้อยกว่า"
+   },
+   {
+    "key": "D",
+    "en": "One-time pads with truly random keys",
+    "th": "One-time pad ที่ใช้กุญแจสุ่มแท้",
+    "why_th": "ผิด ปลอดภัยเชิงทฤษฎีหากใช้ถูกวิธี"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "**Quantum-resistant cryptography** พัฒนาขึ้นเพื่อแทน RSA และ ECC NIST ออกมาตรฐานชุดแรกในปี 2024 เช่น ML-KEM (FIPS 203) หัวข้อนี้อยู่ใน outline ข้อ 5.1",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  },
+  "lesson": "cryptography-basics"
+ },
+ {
+  "id": "cc-d5-011",
+  "topics": [
+   "cc-d5-secops-ir",
+   "soc-analyst"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "Managers and the response team meet to talk through how they would handle a ransomware scenario. No systems are touched. What type of exercise is this?",
+  "stem_th": "ผู้จัดการและทีมตอบสนองประชุมกันเพื่อพูดคุยว่าจะรับมือ ransomware อย่างไร โดยไม่แตะระบบจริง นี่คือการฝึกแบบใด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Full interruption test",
+    "th": "การทดสอบแบบหยุดระบบจริง",
+    "why_th": "ผิด ต้องปิดระบบหลักจริง"
+   },
+   {
+    "key": "B",
+    "en": "Vulnerability scan",
+    "th": "การสแกนช่องโหว่",
+    "why_th": "ผิด เป็นการใช้เครื่องมือตรวจระบบ"
+   },
+   {
+    "key": "C",
+    "en": "Red team engagement",
+    "th": "การจำลองโจมตีโดย red team",
+    "why_th": "ผิด มีการโจมตีจริงภายใต้ขอบเขตที่ตกลง"
+   },
+   {
+    "key": "D",
+    "en": "Tabletop exercise",
+    "th": "การฝึกซ้อมบนโต๊ะ (Tabletop exercise)",
+    "why_th": "ถูก เป็นการคุยตามสถานการณ์สมมติ"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "คำใบ้คือ **talk through** และ **no systems are touched** วิธีนี้ถูก เสี่ยงต่ำ และช่วยหาช่องว่างของแผนได้ดี",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  },
+  "lesson": "incident-response"
+ },
+ {
+  "id": "cc-d5-012",
+  "topics": [
+   "cc-d5-secops-ir",
+   "web-security-pentest"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "What is the main purpose of a purple team exercise?",
+  "stem_th": "จุดประสงค์หลักของการฝึกแบบ purple team คืออะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "To attack the organization without telling the defenders",
+    "th": "โจมตีองค์กรโดยไม่บอกฝ่ายป้องกัน",
+    "why_th": "ผิด ใกล้เคียงกับ red team"
+   },
+   {
+    "key": "B",
+    "en": "To have attackers and defenders work together to improve detection",
+    "th": "ให้ฝ่ายโจมตีและฝ่ายป้องกันทำงานร่วมกันเพื่อพัฒนาการตรวจจับ",
+    "why_th": "ถูก red และ blue แลกเปลี่ยนข้อมูลกันโดยตรง"
+   },
+   {
+    "key": "C",
+    "en": "To monitor and defend systems every day",
+    "th": "เฝ้าระวังและป้องกันระบบทุกวัน",
+    "why_th": "ผิด เป็นงานของ blue team"
+   },
+   {
+    "key": "D",
+    "en": "To audit financial records for fraud",
+    "th": "ตรวจบัญชีเพื่อหาการทุจริต",
+    "why_th": "ผิด ไม่เกี่ยวกับการทดสอบความปลอดภัย"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "แดง (โจมตี) + น้ำเงิน (ป้องกัน) = **ม่วง** (ร่วมมือกัน)",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  },
+  "lesson": "security-testing"
+ },
+ {
+  "id": "cc-d5-013",
+  "topics": [
+   "cc-d5-secops-ir"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "What is the MAIN security concern with software that has reached end-of-life?",
+  "stem_th": "ความกังวลด้านความปลอดภัยหลักของซอฟต์แวร์ที่หมดอายุการสนับสนุน (end-of-life) คืออะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "The software stops running on the end-of-life date",
+    "th": "ซอฟต์แวร์หยุดทำงานในวันที่หมดอายุ",
+    "why_th": "ผิด ส่วนใหญ่ยังใช้งานได้ จึงถูกมองข้าม"
+   },
+   {
+    "key": "B",
+    "en": "The license automatically becomes open source",
+    "th": "ใบอนุญาตกลายเป็น open source อัตโนมัติ",
+    "why_th": "ผิด การหมดอายุไม่เปลี่ยนใบอนุญาต"
+   },
+   {
+    "key": "C",
+    "en": "New vulnerabilities will no longer be patched by the vendor",
+    "th": "ช่องโหว่ใหม่จะไม่ได้รับแพตช์จากผู้ผลิต",
+    "why_th": "ถูก ความเสี่ยงจะเพิ่มขึ้นตามเวลา"
+   },
+   {
+    "key": "D",
+    "en": "All of its stored data is deleted by the vendor",
+    "th": "ผู้ผลิตลบข้อมูลที่เก็บไว้ทั้งหมด",
+    "why_th": "ผิด ข้อมูลยังอยู่ที่ผู้ใช้"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "แผนที่ดีคือรู้วันหมดอายุล่วงหน้าจากทะเบียนสินทรัพย์ แล้วอัปเกรดหรือเปลี่ยน ถ้ายังทำไม่ได้ให้ใช้ compensating control",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  },
+  "lesson": "asset-config-change-management"
+ },
+ {
+  "id": "cc-d5-014",
+  "topics": [
+   "cc-d5-secops-ir"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "A call center screen shows only the last four digits of a customer's card number. Which data protection technique is this?",
+  "stem_th": "หน้าจอของ call center แสดงเพียงเลขบัตร 4 หลักสุดท้ายของลูกค้า นี่คือเทคนิคปกป้องข้อมูลแบบใด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Data masking",
+    "th": "การปิดบังข้อมูล (Data masking)",
+    "why_th": "ถูก ซ่อนบางส่วน แต่ยังใช้งานได้"
+   },
+   {
+    "key": "B",
+    "en": "Data sanitization",
+    "th": "การล้างข้อมูล (Data sanitization)",
+    "why_th": "ผิด คือการทำให้กู้ข้อมูลจากสื่อไม่ได้"
+   },
+   {
+    "key": "C",
+    "en": "Hashing",
+    "th": "การทำ hash (Hashing)",
+    "why_th": "ผิด จะได้ค่าที่อ่านไม่ออก ไม่ใช่เลข 4 หลักจริง"
+   },
+   {
+    "key": "D",
+    "en": "Data labeling",
+    "th": "การติดป้ายข้อมูล (Data labeling)",
+    "why_th": "ผิด คือการระบุระดับความลับ"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "**Masking** ให้พนักงานเห็นเท่าที่ต้องใช้ จึงสอดคล้องกับ least privilege ด้วย",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  },
+  "lesson": "data-handling-lifecycle"
+ },
+ {
+  "id": "cc-d5-015",
+  "topics": [
+   "cc-d5-secops-ir",
+   "soc-analyst"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "A group defaces a government website to protest against a new law. Which type of threat actor is this?",
+  "stem_th": "กลุ่มหนึ่งเปลี่ยนหน้าเว็บของรัฐบาลเพื่อประท้วงกฎหมายใหม่ นี่คือ threat actor ประเภทใด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Organized criminal group",
+    "th": "กลุ่มอาชญากรรม",
+    "why_th": "ผิด มักมีแรงจูงใจเป็นเงิน"
+   },
+   {
+    "key": "B",
+    "en": "Malicious insider",
+    "th": "คนในที่ประสงค์ร้าย",
+    "why_th": "ผิด ต้องเป็นผู้ที่มีสิทธิ์ภายในองค์กร"
+   },
+   {
+    "key": "C",
+    "en": "Nation-state actor",
+    "th": "ผู้โจมตีระดับรัฐ",
+    "why_th": "ผิด มักทำเพื่อจารกรรมหรือยุทธศาสตร์ และพยายามไม่ให้ถูกพบ"
+   },
+   {
+    "key": "D",
+    "en": "Hacktivist",
+    "th": "นักเคลื่อนไหวทางไซเบอร์ (Hacktivist)",
+    "why_th": "ถูก แรงจูงใจเป็นการเมืองหรืออุดมการณ์"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "แยก threat actor ด้วย **แรงจูงใจ**: เงิน = อาชญากร, อุดมการณ์ = hacktivist, ยุทธศาสตร์ = รัฐ, ความแค้นหรือผลประโยชน์จากคนใน = insider",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  },
+  "lesson": "threat-actors-intelligence"
+ },
+ {
+  "id": "cc-d5-016",
+  "topics": [
+   "cc-d5-secops-ir",
+   "web-security-pentest"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "Developers want to find security flaws in source code before the application is run. Which testing method is MOST appropriate?",
+  "stem_th": "นักพัฒนาต้องการหาข้อบกพร่องด้านความปลอดภัยใน source code ก่อนรันแอป วิธีทดสอบใดเหมาะที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Dynamic application security testing (DAST)",
+    "th": "การทดสอบแบบพลวัต (DAST)",
+    "why_th": "ผิด ต้องทดสอบกับแอปที่กำลังรัน"
+   },
+   {
+    "key": "B",
+    "en": "Static application security testing (SAST)",
+    "th": "การทดสอบแบบสถิต (SAST)",
+    "why_th": "ถูก วิเคราะห์โค้ดโดยไม่ต้องรัน"
+   },
+   {
+    "key": "C",
+    "en": "Physical penetration testing",
+    "th": "การทดสอบเจาะทางกายภาพ",
+    "why_th": "ผิด ทดสอบอาคารและคน เช่น tailgating"
+   },
+   {
+    "key": "D",
+    "en": "Disaster recovery testing",
+    "th": "การทดสอบแผนกู้คืน",
+    "why_th": "ผิด ทดสอบการกู้ระบบ"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "**S**tatic = อ่านโค้ดที่ยังไม่รัน, **D**ynamic = ทดสอบขณะรัน ทั้งสองวิธีเสริมกัน",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  },
+  "lesson": "security-testing"
+ },
+ {
+  "id": "cc-d5-017",
+  "topics": [
+   "cc-d5-secops-ir"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "A company deploys a tool that monitors outbound email and USB transfers, automatically blocking any attempt to send files containing credit card numbers outside the organization without authorization. This tool is a:",
+  "stem_th": "บริษัทใช้เครื่องมือเฝ้าดูอีเมลขาออกและการคัดลอกลง USB และปิดกั้นการส่งไฟล์ที่มีเลขบัตรเครดิตออกนอกองค์กรโดยไม่ได้รับอนุญาต เครื่องมือนี้คืออะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "SIEM",
+    "th": "SIEM",
+    "why_th": "ผิด รวบรวมและเชื่อมโยง log"
+   },
+   {
+    "key": "B",
+    "en": "Data Loss Prevention (DLP) system",
+    "th": "Data Loss Prevention (DLP)",
+    "why_th": "ถูก ตรวจและปิดกั้นข้อมูลสำคัญที่กำลังออก"
+   },
+   {
+    "key": "C",
+    "en": "IDS",
+    "th": "IDS",
+    "why_th": "ผิด ตรวจจับการบุกรุกและแจ้งเตือน"
+   },
+   {
+    "key": "D",
+    "en": "NAC solution",
+    "th": "NAC",
+    "why_th": "ผิด ควบคุมอุปกรณ์ที่เข้าเครือข่าย"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "คำใบ้คือ **outbound** และการตรวจ **เนื้อหา** ของไฟล์",
+  "lesson": "data-handling-lifecycle",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  }
+ },
+ {
+  "id": "cc-d5-018",
+  "topics": [
+   "cc-d5-secops-ir"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "A company discovers during an internal review that decommissioned hard drives were sent to a recycling vendor without being wiped or physically destroyed, potentially exposing sensitive data. What security operations control failed?",
+  "stem_th": "บริษัทพบว่าฮาร์ดดิสก์ที่เลิกใช้ถูกส่งให้ผู้รับรีไซเคิลโดยไม่ได้ล้างหรือทำลาย ทำให้ข้อมูลสำคัญอาจรั่ว control ใดล้มเหลว",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Access recertification",
+    "th": "การทบทวนสิทธิ์ (Access recertification)",
+    "why_th": "ผิด เป็นเรื่องสิทธิ์ผู้ใช้"
+   },
+   {
+    "key": "B",
+    "en": "Change management",
+    "th": "การจัดการการเปลี่ยนแปลง",
+    "why_th": "ผิด เป็นเรื่องการเปลี่ยนระบบ"
+   },
+   {
+    "key": "C",
+    "en": "Media sanitization/secure disposal procedures",
+    "th": "ขั้นตอนล้างหรือทำลายสื่อ (Media sanitization)",
+    "why_th": "ถูก ต้องล้างข้อมูลก่อนออกจากองค์กร"
+   },
+   {
+    "key": "D",
+    "en": "Federated identity",
+    "th": "Federated identity",
+    "why_th": "ผิด เป็นเรื่องตัวตนข้ามองค์กร"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "สื่อที่ออกนอกองค์กรควร **purge** หรือ **destroy** และเก็บหลักฐานการทำลาย",
+  "lesson": "data-handling-lifecycle",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  }
+ },
+ {
+  "id": "cc-d5-019",
+  "topics": [
+   "cc-d5-secops-ir",
+   "soc-analyst"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "After isolating the compromised server, the team identifies and removes a backdoor the attacker had installed, and patches the vulnerability the attacker originally exploited. This work falls under:",
+  "stem_th": "หลังแยก server ที่ถูกเจาะแล้ว ทีมพบและลบ backdoor ที่ผู้โจมตีติดตั้ง และแพตช์ช่องโหว่ที่ถูกใช้ งานนี้อยู่ในขั้นใด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Eradication",
+    "th": "กำจัดต้นเหตุ (Eradication)",
+    "why_th": "ถูก ลบสิ่งที่ผู้โจมตีทิ้งไว้และปิดช่องโหว่"
+   },
+   {
+    "key": "B",
+    "en": "Containment",
+    "th": "จำกัดวง (Containment)",
+    "why_th": "ผิด ขั้นนี้ทำไปแล้วเมื่อแยกเครื่อง"
+   },
+   {
+    "key": "C",
+    "en": "Recovery",
+    "th": "กู้คืน (Recovery)",
+    "why_th": "ผิด คือการนำระบบกลับมาใช้งาน"
+   },
+   {
+    "key": "D",
+    "en": "Preparation",
+    "th": "เตรียมพร้อม (Preparation)",
+    "why_th": "ผิด ทำก่อนเกิดเหตุ"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "แยก = containment, ลบและแพตช์ = **eradication**, กลับมาใช้งาน = recovery",
+  "lesson": "incident-response",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  }
+ },
+ {
+  "id": "cc-d5-020",
+  "topics": [
+   "cc-d5-secops-ir"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "A company documents the minimum required security settings — disabled guest accounts, enabled firewall, specific password policy — that every new Windows server must meet before being deployed into production. This documented standard is a:",
+  "stem_th": "บริษัทกำหนดค่าความปลอดภัยขั้นต่ำที่ Windows server ใหม่ทุกเครื่องต้องมีก่อนใช้งานจริง เช่น ปิดบัญชี guest เปิด firewall และนโยบายรหัสผ่าน เอกสารนี้คืออะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Risk register",
+    "th": "Risk register",
+    "why_th": "ผิด บันทึกความเสี่ยง"
+   },
+   {
+    "key": "B",
+    "en": "Business impact analysis",
+    "th": "Business impact analysis",
+    "why_th": "ผิด วิเคราะห์ผลต่อธุรกิจ"
+   },
+   {
+    "key": "C",
+    "en": "Access control list",
+    "th": "Access control list",
+    "why_th": "ผิด รายการว่าใครเข้าถึงอะไรได้"
+   },
+   {
+    "key": "D",
+    "en": "Security baseline",
+    "th": "Security baseline",
+    "why_th": "ถูก ชุดค่าขั้นต่ำที่ทุกเครื่องต้องมี"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "**Minimum required settings** = baseline ใช้เทียบเพื่อหาเครื่องที่ตั้งค่าเพี้ยนไป (configuration drift)",
+  "lesson": "asset-config-change-management",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  }
+ },
+ {
+  "id": "cc-d5-021",
+  "topics": [
+   "cc-d5-secops-ir"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "After a vulnerability scan identifies over 200 findings across the environment, the security team prioritizes remediation based on which vulnerabilities are actively being exploited in the wild, affect internet-facing systems, and have the highest severity ratings. This approach reflects:",
+  "stem_th": "หลังสแกนพบช่องโหว่กว่า 200 รายการ ทีมจัดลำดับการแก้จากรายการที่กำลังถูกใช้โจมตีจริง กระทบระบบที่เปิดสู่อินเทอร์เน็ต และมีความรุนแรงสูงสุด แนวทางนี้คืออะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Random remediation",
+    "th": "การแก้ไขแบบสุ่ม",
+    "why_th": "ผิด มีเกณฑ์ชัดเจน"
+   },
+   {
+    "key": "B",
+    "en": "Risk-based vulnerability prioritization",
+    "th": "การจัดลำดับช่องโหว่ตามความเสี่ยง",
+    "why_th": "ถูก ดูทั้งโอกาส การเปิดเผย และความรุนแรง"
+   },
+   {
+    "key": "C",
+    "en": "Data classification",
+    "th": "การจัดชั้นข้อมูล",
+    "why_th": "ผิด เป็นการกำหนดระดับความลับ"
+   },
+   {
+    "key": "D",
+    "en": "Business continuity planning",
+    "th": "การวางแผนความต่อเนื่องทางธุรกิจ",
+    "why_th": "ผิด เป็นการเตรียมรับการหยุดชะงัก"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "คะแนนความรุนแรงอย่างเดียวไม่พอ ต้องดูว่าถูกโจมตีจริงไหมและระบบเปิดสู่ภายนอกหรือไม่",
+  "lesson": "asset-config-change-management",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  }
+ },
+ {
+  "id": "cc-d5-022",
+  "topics": [
+   "cc-d5-secops-ir"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "Who normally decides the classification level of a data set?",
+  "stem_th": "ปกติใครเป็นผู้ตัดสินระดับชั้นความลับของชุดข้อมูล",
+  "choices": [
+   {
+    "key": "A",
+    "en": "The data owner",
+    "th": "เจ้าของข้อมูล (Data owner)",
+    "why_th": "ถูก รับผิดชอบทางธุรกิจและรู้คุณค่าของข้อมูล"
+   },
+   {
+    "key": "B",
+    "en": "The data custodian",
+    "th": "ผู้ดูแลข้อมูล (Data custodian)",
+    "why_th": "ผิด ลงมือปกป้องตามที่ owner กำหนด"
+   },
+   {
+    "key": "C",
+    "en": "The data user",
+    "th": "ผู้ใช้ข้อมูล (Data user)",
+    "why_th": "ผิด ใช้งานตามกฎ"
+   },
+   {
+    "key": "D",
+    "en": "The internet provider",
+    "th": "ผู้ให้บริการอินเทอร์เน็ต",
+    "why_th": "ผิด ไม่เกี่ยวข้อง"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "**Owner ตัดสิน custodian ลงมือ user ทำตาม**",
+  "lesson": "data-handling-lifecycle",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d5-023",
+  "topics": [
+   "cc-d5-secops-ir"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "Why is degaussing NOT an effective way to sanitize a solid-state drive (SSD)?",
+  "stem_th": "ทำไม degaussing จึงใช้ล้างข้อมูล SSD ไม่ได้ผล",
+  "choices": [
+   {
+    "key": "A",
+    "en": "SSDs are always encrypted at the factory",
+    "th": "SSD เข้ารหัสจากโรงงานเสมอ",
+    "why_th": "ผิด ไม่ใช่ทุกรุ่น และไม่ใช่เหตุผล"
+   },
+   {
+    "key": "B",
+    "en": "SSDs erase themselves when unplugged",
+    "th": "SSD ลบตัวเองเมื่อถอดออก",
+    "why_th": "ผิด ข้อมูลยังอยู่"
+   },
+   {
+    "key": "C",
+    "en": "SSDs are too small to hold sensitive data",
+    "th": "SSD เล็กเกินกว่าจะเก็บข้อมูลสำคัญ",
+    "why_th": "ผิด ความจุไม่เกี่ยว"
+   },
+   {
+    "key": "D",
+    "en": "SSDs do not store data magnetically",
+    "th": "SSD ไม่ได้เก็บข้อมูลด้วยแม่เหล็ก",
+    "why_th": "ถูก SSD ใช้ flash memory"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "สำหรับ SSD ใช้ **cryptographic erase**, คำสั่งล้างของผู้ผลิต หรือทำลายทางกายภาพ",
+  "lesson": "data-handling-lifecycle",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d5-024",
+  "topics": [
+   "cc-d5-secops-ir",
+   "security-fundamentals"
+  ],
+  "type": "multiple",
+  "difficulty": 3,
+  "stem_en": "A digital signature on a message gives the receiver which TWO assurances? (Choose two.)",
+  "stem_th": "ลายเซ็นดิจิทัลบนข้อความให้ความมั่นใจใดแก่ผู้รับ (เลือกสองข้อ)",
+  "choices": [
+   {
+    "key": "A",
+    "en": "The message could not be read by others",
+    "th": "คนอื่นอ่านข้อความไม่ได้",
+    "why_th": "ผิด ลายเซ็นไม่ได้เข้ารหัสเนื้อหา"
+   },
+   {
+    "key": "B",
+    "en": "The message will always be delivered",
+    "th": "ข้อความจะถึงแน่นอน",
+    "why_th": "ผิด ไม่เกี่ยวกับการส่ง"
+   },
+   {
+    "key": "C",
+    "en": "The message was not altered",
+    "th": "ข้อความไม่ถูกแก้ไข",
+    "why_th": "ถูก ลายเซ็นคำนวณจาก hash ของข้อความ"
+   },
+   {
+    "key": "D",
+    "en": "The message contains no malware",
+    "th": "ข้อความไม่มีมัลแวร์",
+    "why_th": "ผิด คนส่งจริงก็ส่งไฟล์ติดมัลแวร์ได้"
+   },
+   {
+    "key": "E",
+    "en": "The message was signed with the sender's private key",
+    "th": "ข้อความลงลายเซ็นด้วย private key ของผู้ส่ง",
+    "why_th": "ถูก ตรวจได้ด้วย public key ของผู้ส่ง"
+   }
+  ],
+  "answer": [
+   "C",
+   "E"
+  ],
+  "explanation_th": "ลายเซ็นให้ **integrity, authentication, non-repudiation** ถ้าต้องการความลับต้องเข้ารหัสเพิ่ม",
+  "lesson": "cryptography-basics",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d5-025",
+  "topics": [
+   "cc-d5-secops-ir",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "Why do systems add a unique random salt to each password before hashing it?",
+  "stem_th": "ทำไมระบบจึงเติม salt แบบสุ่มเฉพาะแต่ละรหัสผ่านก่อนทำ hash",
+  "choices": [
+   {
+    "key": "A",
+    "en": "To allow the password to be decrypted later",
+    "th": "ให้ถอดรหัสผ่านกลับมาได้",
+    "why_th": "ผิด hash ย้อนกลับไม่ได้"
+   },
+   {
+    "key": "B",
+    "en": "To make the password shorter",
+    "th": "ทำให้รหัสผ่านสั้นลง",
+    "why_th": "ผิด ไม่เกี่ยวกับความยาวรหัส"
+   },
+   {
+    "key": "C",
+    "en": "To make precomputed hash tables ineffective",
+    "th": "ทำให้ตาราง hash ที่คำนวณล่วงหน้าใช้ไม่ได้",
+    "why_th": "ถูก รหัสเหมือนกันจึงได้ hash ต่างกัน"
+   },
+   {
+    "key": "D",
+    "en": "To remove the need for MFA",
+    "th": "ไม่ต้องใช้ MFA อีก",
+    "why_th": "ผิด เป็นคนละเรื่อง"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "Salt ไม่ต้องเป็นความลับ แต่ต้อง **ไม่ซ้ำกัน** ทำให้ผู้โจมตีต้องเดาทีละบัญชี",
+  "lesson": "cryptography-basics",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d5-026",
+  "topics": [
+   "cc-d5-secops-ir",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "Which type of encryption uses the same key to encrypt and decrypt data?",
+  "stem_th": "การเข้ารหัสแบบใดใช้กุญแจเดียวกันทั้งเข้ารหัสและถอดรหัส",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Symmetric",
+    "th": "Symmetric (สมมาตร)",
+    "why_th": "ถูก เช่น AES"
+   },
+   {
+    "key": "B",
+    "en": "Asymmetric",
+    "th": "Asymmetric (อสมมาตร)",
+    "why_th": "ผิด ใช้คู่กุญแจ public และ private"
+   },
+   {
+    "key": "C",
+    "en": "Hashing",
+    "th": "Hashing",
+    "why_th": "ผิด ไม่มีกุญแจและย้อนกลับไม่ได้"
+   },
+   {
+    "key": "D",
+    "en": "Tokenization",
+    "th": "Tokenization",
+    "why_th": "ผิด แทนข้อมูลด้วยค่าอื่น"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "Symmetric เร็ว เหมาะกับข้อมูลจำนวนมาก แต่ต้องหาวิธี **แลกกุญแจ** อย่างปลอดภัย",
+  "lesson": "cryptography-basics",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d5-027",
+  "topics": [
+   "cc-d5-secops-ir",
+   "soc-analyst"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "An analyst has four new alerts. Which one should be investigated FIRST?",
+  "stem_th": "นักวิเคราะห์มี alert ใหม่สี่รายการ ควรตรวจรายการใดก่อน",
+  "choices": [
+   {
+    "key": "A",
+    "en": "A test server that missed its weekly update",
+    "th": "Server ทดสอบพลาดอัปเดตประจำสัปดาห์",
+    "why_th": "ผิด ผลกระทบต่ำ"
+   },
+   {
+    "key": "B",
+    "en": "A user who mistyped a password twice and then logged in",
+    "th": "ผู้ใช้พิมพ์รหัสผิดสองครั้งแล้วเข้าได้",
+    "why_th": "ผิด มักเป็นเรื่องปกติ"
+   },
+   {
+    "key": "C",
+    "en": "A printer that is low on paper",
+    "th": "เครื่องพิมพ์กระดาษใกล้หมด",
+    "why_th": "ผิด ไม่ใช่เหตุด้านความปลอดภัย"
+   },
+   {
+    "key": "D",
+    "en": "A customer database sending large files to an unknown address",
+    "th": "ฐานข้อมูลลูกค้าส่งไฟล์ขนาดใหญ่ไปที่อยู่ที่ไม่รู้จัก",
+    "why_th": "ถูก ระบบสำคัญและความเสียหายอาจกำลังเกิด"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "จัดลำดับจาก **ความสำคัญของระบบ หลักฐาน และกำลังเกิดอยู่หรือไม่**",
+  "lesson": "logging-siem-triage",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d5-028",
+  "topics": [
+   "cc-d5-secops-ir",
+   "soc-analyst"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "A security tool raises an alert, but an analyst confirms that the activity was a normal backup job. What is this alert called?",
+  "stem_th": "เครื่องมือแจ้งเตือน แต่นักวิเคราะห์ยืนยันว่าเป็นงาน backup ปกติ alert นี้เรียกว่าอะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "False negative",
+    "th": "พลาดการแจ้ง (False negative)",
+    "why_th": "ผิด คือมีภัยแต่ไม่แจ้ง"
+   },
+   {
+    "key": "B",
+    "en": "False positive",
+    "th": "แจ้งเตือนผิด (False positive)",
+    "why_th": "ถูก แจ้งทั้งที่ไม่มีภัย"
+   },
+   {
+    "key": "C",
+    "en": "True positive",
+    "th": "แจ้งถูก (True positive)",
+    "why_th": "ผิด ต้องมีภัยจริง"
+   },
+   {
+    "key": "D",
+    "en": "True negative",
+    "th": "ไม่แจ้งอย่างถูกต้อง (True negative)",
+    "why_th": "ผิด คือไม่มีภัยและไม่แจ้ง"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "แก้ด้วยการ **ปรับกฎ** ให้รู้จักงาน backup นั้นอย่างเจาะจง ไม่ใช่ปิดกฎทั้งหมด",
+  "lesson": "logging-siem-triage",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d5-029",
+  "topics": [
+   "cc-d5-secops-ir",
+   "soc-analyst"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "Why should all servers synchronize their clocks with a trusted time source?",
+  "stem_th": "ทำไม server ทุกเครื่องควรตั้งเวลาให้ตรงกับแหล่งเวลาที่เชื่อถือได้",
+  "choices": [
+   {
+    "key": "A",
+    "en": "So that logs use less disk space",
+    "th": "เพื่อให้ log ใช้พื้นที่น้อยลง",
+    "why_th": "ผิด เวลาไม่มีผลต่อขนาด"
+   },
+   {
+    "key": "B",
+    "en": "So that users do not need passwords",
+    "th": "เพื่อให้ผู้ใช้ไม่ต้องมีรหัสผ่าน",
+    "why_th": "ผิด ไม่เกี่ยวข้อง"
+   },
+   {
+    "key": "C",
+    "en": "So that events from different logs can be put in order",
+    "th": "เพื่อเรียงเหตุการณ์จาก log หลายแหล่งได้",
+    "why_th": "ถูก เวลาไม่ตรงทำให้เชื่อมโยงเหตุการณ์ผิด"
+   },
+   {
+    "key": "D",
+    "en": "So that logs are encrypted automatically",
+    "th": "เพื่อให้ log ถูกเข้ารหัสอัตโนมัติ",
+    "why_th": "ผิด การเข้ารหัสเป็นคนละเรื่อง"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "ใช้ **NTP** กับแหล่งที่เชื่อถือได้ และ Kerberos เองก็ต้องการเวลาที่ตรงกัน",
+  "lesson": "logging-siem-triage",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d5-030",
+  "topics": [
+   "cc-d5-secops-ir",
+   "soc-analyst"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "Which item is the BEST example of an indicator of compromise (IOC)?",
+  "stem_th": "ข้อใดเป็นตัวอย่างที่ดีที่สุดของ indicator of compromise (IOC)",
+  "choices": [
+   {
+    "key": "A",
+    "en": "The hash of a known malware file found on a laptop",
+    "th": "ค่า hash ของไฟล์มัลแวร์ที่รู้จักซึ่งพบบนโน้ตบุ๊ก",
+    "why_th": "ถูก เป็นร่องรอยที่บอกว่าอาจถูกเจาะ"
+   },
+   {
+    "key": "B",
+    "en": "A policy that requires long passwords",
+    "th": "นโยบายให้ใช้รหัสผ่านยาว",
+    "why_th": "ผิด เป็น control"
+   },
+   {
+    "key": "C",
+    "en": "An attacker's motive for stealing data",
+    "th": "แรงจูงใจของผู้โจมตี",
+    "why_th": "ผิด อธิบายผู้โจมตี ไม่ใช่ร่องรอย"
+   },
+   {
+    "key": "D",
+    "en": "A list of approved software",
+    "th": "รายการซอฟต์แวร์ที่อนุญาต",
+    "why_th": "ผิด เป็นข้อมูลปกติขององค์กร"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "IOC อื่น ๆ เช่น IP หรือโดเมนอันตราย ผู้โจมตีเปลี่ยนได้ง่าย จึงควรตรวจจับ **TTP** ด้วย",
+  "lesson": "threat-actors-intelligence",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d5-031",
+  "topics": [
+   "cc-d5-secops-ir",
+   "soc-analyst"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "A security team wants to check which known attacker techniques its tools can detect. Which resource is MOST suitable?",
+  "stem_th": "ทีมความปลอดภัยต้องการตรวจว่าเครื่องมือของตนตรวจจับเทคนิคของผู้โจมตีที่รู้จักได้แค่ไหน แหล่งใดเหมาะที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "PCI DSS",
+    "th": "PCI DSS",
+    "why_th": "ผิด เป็นข้อกำหนดด้านข้อมูลบัตร"
+   },
+   {
+    "key": "B",
+    "en": "The OSI model",
+    "th": "OSI model",
+    "why_th": "ผิด อธิบายชั้นของการสื่อสาร"
+   },
+   {
+    "key": "C",
+    "en": "The ISC2 Code of Ethics",
+    "th": "ISC2 Code of Ethics",
+    "why_th": "ผิด เป็นจรรยาบรรณ"
+   },
+   {
+    "key": "D",
+    "en": "MITRE ATT&CK",
+    "th": "MITRE ATT&CK",
+    "why_th": "ถูก รวบรวม tactic และ technique จากการโจมตีจริง"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "Kill Chain ให้ภาพรวมเป็นขั้น ส่วน **ATT&CK** ให้รายละเอียดเทคนิคที่นำไปวางการตรวจจับได้",
+  "lesson": "threat-actors-intelligence",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d5-032",
+  "topics": [
+   "cc-d5-secops-ir",
+   "soc-analyst"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "An employee accidentally emails a confidential file to the wrong customer. How is this BEST described?",
+  "stem_th": "พนักงานส่งไฟล์ลับทางอีเมลผิดคนโดยไม่ตั้งใจ อธิบายได้ดีที่สุดว่าอย่างไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "A hacktivist attack",
+    "th": "การโจมตีของ hacktivist",
+    "why_th": "ผิด ไม่มีแรงจูงใจทางอุดมการณ์"
+   },
+   {
+    "key": "B",
+    "en": "An unintentional insider threat",
+    "th": "ภัยจากคนในโดยไม่ตั้งใจ",
+    "why_th": "ถูก มีสิทธิ์ถูกต้องแต่พลาด"
+   },
+   {
+    "key": "C",
+    "en": "A nation-state operation",
+    "th": "ปฏิบัติการระดับรัฐ",
+    "why_th": "ผิด ไม่มีหลักฐานเช่นนั้น"
+   },
+   {
+    "key": "D",
+    "en": "A denial-of-service attack",
+    "th": "การโจมตีให้ระบบใช้ไม่ได้",
+    "why_th": "ผิด ระบบยังใช้งานได้"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "Insider threat มีทั้งแบบ **ตั้งใจและไม่ตั้งใจ** ลดได้ด้วยการอบรม DLP และคำเตือนก่อนส่งออกนอกองค์กร",
+  "lesson": "threat-actors-intelligence",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d5-033",
+  "topics": [
+   "cc-d5-secops-ir",
+   "soc-analyst"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "A workstation is suspected of being compromised. The team may need evidence from its memory. What should be done FIRST?",
+  "stem_th": "สงสัยว่าเครื่องทำงานถูกเจาะ และทีมอาจต้องใช้หลักฐานในหน่วยความจำ ควรทำอะไรก่อน",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Turn it off immediately",
+    "th": "ปิดเครื่องทันที",
+    "why_th": "ผิด ข้อมูลในหน่วยความจำจะหาย"
+   },
+   {
+    "key": "B",
+    "en": "Reinstall the operating system",
+    "th": "ติดตั้ง OS ใหม่",
+    "why_th": "ผิด ทำลายหลักฐาน"
+   },
+   {
+    "key": "C",
+    "en": "Isolate it from the network and leave it powered on",
+    "th": "แยกออกจากเครือข่ายและเปิดเครื่องไว้",
+    "why_th": "ถูก หยุดการลามและรักษาข้อมูลในหน่วยความจำ"
+   },
+   {
+    "key": "D",
+    "en": "Let the user keep working on it",
+    "th": "ให้ผู้ใช้ทำงานต่อ",
+    "why_th": "ผิด ความเสียหายอาจลาม"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "เก็บหลักฐานที่หายเร็วก่อน (**order of volatility**) และบันทึก chain of custody",
+  "lesson": "incident-response",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d5-034",
+  "topics": [
+   "cc-d5-secops-ir",
+   "soc-analyst"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "What is the main purpose of a chain of custody record?",
+  "stem_th": "จุดประสงค์หลักของบันทึก chain of custody คืออะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "To show who handled evidence, when and why",
+    "th": "แสดงว่าใครจับต้องหลักฐาน เมื่อใด และเพราะอะไร",
+    "why_th": "ถูก ทำให้หลักฐานน่าเชื่อถือ"
+   },
+   {
+    "key": "B",
+    "en": "To list the employees who need training",
+    "th": "รายชื่อพนักงานที่ต้องอบรม",
+    "why_th": "ผิด เป็นงานด้านการอบรม"
+   },
+   {
+    "key": "C",
+    "en": "To rank systems by recovery priority",
+    "th": "จัดอันดับระบบตามลำดับการกู้",
+    "why_th": "ผิด เป็นผลของ BIA"
+   },
+   {
+    "key": "D",
+    "en": "To record the approval of software changes",
+    "th": "บันทึกการอนุมัติเปลี่ยนซอฟต์แวร์",
+    "why_th": "ผิด เป็น change management"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "ถ้ามีช่วงที่ไม่รู้ว่าหลักฐานอยู่กับใคร หลักฐานอาจใช้ในทางกฎหมายไม่ได้",
+  "lesson": "incident-response",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d5-035",
+  "topics": [
+   "cc-d5-secops-ir",
+   "web-security-pentest"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "Before a penetration test begins, what is the MOST important thing to obtain?",
+  "stem_th": "ก่อนเริ่ม penetration test สิ่งใดสำคัญที่สุดที่ต้องได้มา",
+  "choices": [
+   {
+    "key": "A",
+    "en": "A list of employee birthdays",
+    "th": "รายการวันเกิดพนักงาน",
+    "why_th": "ผิด ไม่จำเป็นและเป็นข้อมูลส่วนตัว"
+   },
+   {
+    "key": "B",
+    "en": "The newest hacking tools",
+    "th": "เครื่องมือแฮกรุ่นใหม่ที่สุด",
+    "why_th": "ผิด เครื่องมือสำคัญน้อยกว่าการอนุญาต"
+   },
+   {
+    "key": "C",
+    "en": "A public announcement of the test",
+    "th": "การประกาศทดสอบต่อสาธารณะ",
+    "why_th": "ผิด อาจทำให้ผลเพี้ยนและเปิดช่องให้ผู้โจมตี"
+   },
+   {
+    "key": "D",
+    "en": "Written authorization with a defined scope",
+    "th": "หนังสืออนุญาตที่ระบุขอบเขต",
+    "why_th": "ถูก ไม่มีสิ่งนี้อาจผิดกฎหมาย"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "ต้องมี **authorization, scope และ rules of engagement** ผู้อนุญาตต้องมีอำนาจในระบบนั้นจริง",
+  "lesson": "security-testing",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d5-036",
+  "topics": [
+   "cc-d5-secops-ir",
+   "web-security-pentest"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "During the design of a new application, a team lists what could go wrong and how to prevent it. Which activity is this?",
+  "stem_th": "ระหว่างออกแบบแอปใหม่ ทีมไล่ดูว่าอะไรผิดพลาดได้และจะป้องกันอย่างไร กิจกรรมนี้คืออะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Dynamic analysis",
+    "th": "Dynamic analysis",
+    "why_th": "ผิด ต้องมีแอปที่รันอยู่"
+   },
+   {
+    "key": "B",
+    "en": "Threat modeling",
+    "th": "Threat modeling",
+    "why_th": "ถูก หาภัยตั้งแต่ขั้นออกแบบ"
+   },
+   {
+    "key": "C",
+    "en": "Patch management",
+    "th": "Patch management",
+    "why_th": "ผิด ใช้กับระบบที่ใช้งานแล้ว"
+   },
+   {
+    "key": "D",
+    "en": "Data masking",
+    "th": "Data masking",
+    "why_th": "ผิด เป็นการซ่อนข้อมูล"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "แก้ปัญหาตอนออกแบบมักถูกกว่าแก้หลังเปิดใช้ วิธีที่นิยมคือ **STRIDE**",
+  "lesson": "security-testing",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ }
+]

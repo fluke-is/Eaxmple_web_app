@@ -1,0 +1,1213 @@
+[
+ {
+  "id": "cc-d2-001",
+  "topics": [
+   "cc-d2-security-governance"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "Which three disciplines are integrated in a GRC program?",
+  "stem_th": "โปรแกรม GRC รวมสามงานใดเข้าด้วยกัน",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Gap analysis, remediation, and certification",
+    "th": "การวิเคราะห์ช่องว่าง การแก้ไข และการรับรอง",
+    "why_th": "ผิด เป็นกิจกรรมย่อยในงาน compliance"
+   },
+   {
+    "key": "B",
+    "en": "Governance, risk management, and compliance",
+    "th": "การกำกับดูแล การบริหารความเสี่ยง และการปฏิบัติตามข้อกำหนด",
+    "why_th": "ถูก ตรงกับ Governance, Risk, Compliance"
+   },
+   {
+    "key": "C",
+    "en": "Goals, resources, and controls",
+    "th": "เป้าหมาย ทรัพยากร และมาตรการควบคุม",
+    "why_th": "ผิด เป็นคำด้านการจัดการทั่วไป"
+   },
+   {
+    "key": "D",
+    "en": "Guidance, response, and containment",
+    "th": "คำแนะนำ การตอบสนอง และการจำกัดวง",
+    "why_th": "ผิด response และ containment เป็นเรื่องของ incident response"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "**G**overnance กำหนดทิศทาง, **R**isk ดูแลความเสี่ยงให้อยู่ในระดับที่รับได้, **C**ompliance ทำตามกฎหมายและข้อกำหนด พร้อมพิสูจน์ได้",
+  "source": {
+   "name": "SaveMyCert, CC Sample Questions (แปลไทยและย่อคำอธิบาย)",
+   "url": "https://github.com/savemycert/isc2-cc-study-guide",
+   "license": "CC BY 4.0"
+  },
+  "lesson": "grc-and-metrics"
+ },
+ {
+  "id": "cc-d2-002",
+  "topics": [
+   "cc-d2-security-governance"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "In a GRC program, which activity is the PRIMARY role of governance?",
+  "stem_th": "ในโปรแกรม GRC กิจกรรมใดเป็นบทบาทหลักของ governance",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Identifying, assessing and treating risks to keep them within agreed limits",
+    "th": "ระบุ ประเมิน และจัดการความเสี่ยงให้อยู่ในขอบเขตที่ตกลงไว้",
+    "why_th": "ผิด เป็นงานด้าน risk"
+   },
+   {
+    "key": "B",
+    "en": "Running daily security operations such as patching and log monitoring",
+    "th": "ดำเนินงานความปลอดภัยรายวัน เช่น การแพตช์และเฝ้าดู log",
+    "why_th": "ผิด เป็นงานฝ่ายปฏิบัติการ"
+   },
+   {
+    "key": "C",
+    "en": "Testing controls and collecting evidence that the obligations are being met",
+    "th": "ทดสอบ control และเก็บหลักฐานว่าทำตามข้อกำหนดแล้ว",
+    "why_th": "ผิด เป็นงานด้าน compliance"
+   },
+   {
+    "key": "D",
+    "en": "Setting security direction, approving policy and assigning accountability",
+    "th": "กำหนดทิศทางความปลอดภัย อนุมัตินโยบาย และมอบหมายผู้รับผิดชอบ",
+    "why_th": "ถูก เป็นหน้าที่ของผู้นำองค์กร"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "ตัวเลือกทุกข้อเป็นงานจริง แต่เจ้าของต่างกัน **จำ:** governance กำหนดทิศทาง, risk จัดการความเสี่ยง, compliance พิสูจน์, ฝ่ายปฏิบัติการลงมือทำ",
+  "source": {
+   "name": "SaveMyCert, CC Sample Questions (แปลไทยและย่อคำอธิบาย)",
+   "url": "https://github.com/savemycert/isc2-cc-study-guide",
+   "license": "CC BY 4.0"
+  },
+  "lesson": "grc-and-metrics"
+ },
+ {
+  "id": "cc-d2-003",
+  "topics": [
+   "cc-d2-security-governance"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "Leadership asks what continuity planning is PRIMARILY meant to achieve for the organization. Which answer is MOST accurate?",
+  "stem_th": "ผู้บริหารถามว่าการวางแผนความต่อเนื่องมีเป้าหมายหลักเพื่ออะไรสำหรับองค์กร คำตอบใดถูกต้องที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Reduce the likelihood that a disruptive event happens in the first place",
+    "th": "ลดโอกาสที่เหตุการณ์จะเกิดขึ้นตั้งแต่แรก",
+    "why_th": "ผิด เป็นการลดความเสี่ยง ส่วน BC วางแผนโดยยอมรับว่าเหตุเกิดได้"
+   },
+   {
+    "key": "B",
+    "en": "Restore IT systems and data to normal operation after a disaster",
+    "th": "กู้คืนระบบ IT และข้อมูลให้เป็นปกติหลังภัยพิบัติ",
+    "why_th": "ผิด เป็นเป้าหมายของ disaster recovery"
+   },
+   {
+    "key": "C",
+    "en": "Rank each function by how long it can tolerate being unavailable",
+    "th": "จัดอันดับว่าแต่ละงานหยุดได้นานเท่าไร",
+    "why_th": "ผิด เป็นการทำ BIA ซึ่งเป็นข้อมูลตั้งต้นของแผน"
+   },
+   {
+    "key": "D",
+    "en": "Sustain critical functions at an acceptable level during a disruption",
+    "th": "รักษางานสำคัญให้ดำเนินต่อได้ในระดับที่ยอมรับได้ระหว่างเกิดเหตุ",
+    "why_th": "ถูก เป็นหัวใจของ business continuity"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "- **BC** ธุรกิจเดินต่อ *ระหว่าง* เกิดเหตุ\n- **DR** กู้ระบบ IT *หลัง* เกิดเหตุ\n- **BIA** วิเคราะห์ *ก่อน* ว่างานใดสำคัญ",
+  "source": {
+   "name": "SaveMyCert, CC Sample Questions (แปลไทยและย่อคำอธิบาย)",
+   "url": "https://github.com/savemycert/isc2-cc-study-guide",
+   "license": "CC BY 4.0"
+  },
+  "lesson": "business-continuity-disaster-recovery"
+ },
+ {
+  "id": "cc-d2-004",
+  "topics": [
+   "cc-d2-security-governance",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "The same email is sent to thousands of a bank's customers, warning that their accounts will be suspended unless they click a link and confirm their credentials. Which term BEST describes this attack?",
+  "stem_th": "อีเมลฉบับเดียวกันถูกส่งถึงลูกค้าธนาคารหลายพันคน เตือนว่าบัญชีจะถูกระงับหากไม่คลิกลิงก์และยืนยันรหัส คำใดอธิบายการโจมตีนี้ได้ดีที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Spear phishing",
+    "th": "Spear phishing (เจาะจงเป้าหมาย)",
+    "why_th": "ผิด ต้องปรับข้อความให้ตรงกับเหยื่อเฉพาะราย"
+   },
+   {
+    "key": "B",
+    "en": "Phishing",
+    "th": "Phishing (หลอกลวงทางอีเมลแบบหว่าน)",
+    "why_th": "ถูก ส่งข้อความเดียวกันถึงคนจำนวนมาก"
+   },
+   {
+    "key": "C",
+    "en": "Vishing",
+    "th": "Vishing (หลอกทางโทรศัพท์)",
+    "why_th": "ผิด ใช้เสียงผ่านการโทร"
+   },
+   {
+    "key": "D",
+    "en": "Smishing",
+    "th": "Smishing (หลอกทาง SMS)",
+    "why_th": "ผิด ใช้ข้อความ SMS"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "ดูสองอย่าง คือช่องทาง (อีเมล) และการเจาะจง (หลายพันคน ข้อความเดียวกัน) จึงเป็น **phishing** ทั่วไป",
+  "source": {
+   "name": "SaveMyCert, CC Sample Questions (แปลไทยและย่อคำอธิบาย)",
+   "url": "https://github.com/savemycert/isc2-cc-study-guide",
+   "license": "CC BY 4.0"
+  },
+  "lesson": "social-engineering-awareness"
+ },
+ {
+  "id": "cc-d2-005",
+  "topics": [
+   "cc-d2-security-governance"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "A company determines that its order-processing system must be restored within 4 hours of an outage to avoid unacceptable business impact. This 4-hour figure represents the:",
+  "stem_th": "บริษัทกำหนดว่าระบบรับคำสั่งซื้อต้องกู้คืนภายใน 4 ชั่วโมงหลังล่ม เพื่อไม่ให้ธุรกิจเสียหายเกินรับได้ ตัวเลข 4 ชั่วโมงนี้คืออะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "RTO",
+    "th": "RTO (เวลาเป้าหมายในการกู้คืน)",
+    "why_th": "ถูก คือเวลาที่ตั้งเป้าให้ระบบกลับมาใช้ได้"
+   },
+   {
+    "key": "B",
+    "en": "RPO",
+    "th": "RPO (จุดข้อมูลที่ยอมให้หาย)",
+    "why_th": "ผิด RPO วัดปริมาณข้อมูลที่ยอมเสียได้"
+   },
+   {
+    "key": "C",
+    "en": "MTBF",
+    "th": "MTBF (เวลาเฉลี่ยระหว่างการเสีย)",
+    "why_th": "ผิด วัดความทนทานของอุปกรณ์"
+   },
+   {
+    "key": "D",
+    "en": "SLA",
+    "th": "SLA (ข้อตกลงระดับบริการ)",
+    "why_th": "ผิด เป็นข้อตกลงระหว่างผู้ให้และผู้รับบริการ"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "**RTO** = ต้องกลับมาใช้ได้ภายในกี่ชั่วโมง ให้จำ T ว่า *Time* ที่ระบบหยุดได้",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  },
+  "lesson": "business-continuity-disaster-recovery"
+ },
+ {
+  "id": "cc-d2-006",
+  "topics": [
+   "cc-d2-security-governance"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "A company determines it can tolerate losing at most 15 minutes of transaction data if a system fails, meaning backups must occur at least every 15 minutes. This value is the:",
+  "stem_th": "บริษัทหนึ่งกำหนดว่าเมื่อระบบล่มยอมให้ข้อมูลธุรกรรมหายได้ไม่เกิน 15 นาที จึงต้องสำรองข้อมูลอย่างน้อยทุก 15 นาที ค่านี้คืออะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "RTO",
+    "th": "RTO (เวลาเป้าหมายในการกู้คืน)",
+    "why_th": "ผิด RTO บอกว่าต้องกู้ระบบเสร็จเมื่อใด"
+   },
+   {
+    "key": "B",
+    "en": "MTD",
+    "th": "MTD (เวลาหยุดสูงสุดที่ทนได้)",
+    "why_th": "ผิด คือเวลานานที่สุดที่งานหยุดได้ก่อนเสียหายร้ายแรง"
+   },
+   {
+    "key": "C",
+    "en": "MTTR",
+    "th": "MTTR (เวลาเฉลี่ยในการซ่อม)",
+    "why_th": "ผิด คือเวลาซ่อมโดยเฉลี่ย"
+   },
+   {
+    "key": "D",
+    "en": "RPO",
+    "th": "RPO (จุดข้อมูลที่ยอมให้หาย)",
+    "why_th": "ถูก คือปริมาณข้อมูลที่ยอมเสียได้ วัดเป็นเวลา"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "**RPO** มองย้อนกลับไปว่ายอมเสียข้อมูลย้อนหลังเท่าไร จึงกำหนดความถี่ของ backup ส่วน **RTO** มองไปข้างหน้าว่าจะกู้เสร็จเมื่อใด",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  },
+  "lesson": "business-continuity-disaster-recovery"
+ },
+ {
+  "id": "cc-d2-007",
+  "topics": [
+   "cc-d2-security-governance"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "A financial trading firm maintains a fully mirrored, continuously updated backup facility in another city, ready to take over operations within minutes of a primary site failure. This facility is a:",
+  "stem_th": "บริษัทซื้อขายหลักทรัพย์มีศูนย์สำรองอีกเมืองหนึ่ง ทำสำเนาข้อมูลเต็มรูปแบบและอัปเดตต่อเนื่อง พร้อมรับงานแทนภายในไม่กี่นาทีเมื่อศูนย์หลักล่ม ศูนย์นี้คืออะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Cold site",
+    "th": "Cold site",
+    "why_th": "ผิด มีเพียงสถานที่ ไฟ และแอร์ ยังไม่มีเครื่อง"
+   },
+   {
+    "key": "B",
+    "en": "Hot site",
+    "th": "Hot site",
+    "why_th": "ถูก พร้อมใช้แทบทันทีและข้อมูลเป็นปัจจุบัน"
+   },
+   {
+    "key": "C",
+    "en": "Warm site",
+    "th": "Warm site",
+    "why_th": "ผิด มีอุปกรณ์บางส่วน แต่ต้องใช้เวลากู้ข้อมูล"
+   },
+   {
+    "key": "D",
+    "en": "Reciprocal site",
+    "th": "Reciprocal site (ข้อตกลงใช้สถานที่ร่วมกัน)",
+    "why_th": "ผิด คือการตกลงกับองค์กรอื่นว่าจะช่วยกันเมื่อเกิดเหตุ"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "Hot เร็วที่สุดและแพงที่สุด, warm อยู่กลาง, cold ช้าที่สุดและถูกที่สุด เลือกตาม RTO ที่ต้องการ",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  },
+  "lesson": "business-continuity-disaster-recovery"
+ },
+ {
+  "id": "cc-d2-008",
+  "topics": [
+   "cc-d2-security-governance"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "A manufacturing company conducts a study identifying that its order-fulfillment process is the most critical function, that it relies on three specific systems and two key vendors, and that an outage exceeding 8 hours would cause severe financial loss. This study is a:",
+  "stem_th": "บริษัทผลิตสินค้าทำการศึกษาและพบว่างานจัดส่งคำสั่งซื้อสำคัญที่สุด พึ่งพา 3 ระบบและ 2 ผู้ขายหลัก และหากหยุดเกิน 8 ชั่วโมงจะเสียหายทางการเงินอย่างหนัก การศึกษานี้คืออะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Disaster Recovery Plan",
+    "th": "แผนกู้คืนจากภัยพิบัติ (DRP)",
+    "why_th": "ผิด DRP บอกวิธีกู้ระบบ ไม่ใช่การวิเคราะห์ความสำคัญ"
+   },
+   {
+    "key": "B",
+    "en": "Vulnerability Assessment",
+    "th": "การประเมินช่องโหว่",
+    "why_th": "ผิด ใช้หาจุดอ่อนทางเทคนิค"
+   },
+   {
+    "key": "C",
+    "en": "Business Impact Analysis",
+    "th": "การวิเคราะห์ผลกระทบทางธุรกิจ (BIA)",
+    "why_th": "ถูก ระบุงานสำคัญ สิ่งที่พึ่งพา และเวลาที่หยุดได้"
+   },
+   {
+    "key": "D",
+    "en": "Penetration Test",
+    "th": "การทดสอบเจาะระบบ",
+    "why_th": "ผิด เป็นการลองโจมตีเพื่อพิสูจน์ช่องโหว่"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "**BIA** ตอบว่างานใดสำคัญ พึ่งพาอะไร และหยุดได้นานเท่าไร ผลที่ได้ใช้กำหนด RTO, RPO และ MTD",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  },
+  "lesson": "business-continuity-disaster-recovery"
+ },
+ {
+  "id": "cc-d2-009",
+  "topics": [
+   "cc-d2-security-governance"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "Which measurement is the BEST example of a key risk indicator (KRI)?",
+  "stem_th": "การวัดใดเป็นตัวอย่างที่ดีที่สุดของ Key Risk Indicator (KRI)",
+  "choices": [
+   {
+    "key": "A",
+    "en": "The number of help desk tickets closed last month",
+    "th": "จำนวนงาน help desk ที่ปิดได้เมื่อเดือนก่อน",
+    "why_th": "ผิด วัดผลการทำงาน ไม่ได้บอกระดับความเสี่ยง"
+   },
+   {
+    "key": "B",
+    "en": "The total number of employees in the security team",
+    "th": "จำนวนคนทั้งหมดในทีมความปลอดภัย",
+    "why_th": "ผิด เป็นข้อมูลทรัพยากร ไม่ใช่สัญญาณความเสี่ยง"
+   },
+   {
+    "key": "C",
+    "en": "The rising percentage of critical servers past their patch deadline",
+    "th": "สัดส่วน server สำคัญที่เลยกำหนดแพตช์ซึ่งกำลังเพิ่มขึ้น",
+    "why_th": "ถูก เตือนล่วงหน้าว่าความเสี่ยงกำลังสูงขึ้น"
+   },
+   {
+    "key": "D",
+    "en": "The date on which the security policy was approved",
+    "th": "วันที่อนุมัตินโยบายความปลอดภัย",
+    "why_th": "ผิด เป็นข้อเท็จจริง ไม่ใช่ตัวชี้วัด"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "**KRI** เป็นสัญญาณเตือนว่าความเสี่ยงกำลังเพิ่ม ส่วน **KPI** บอกว่าทำงานได้ตามเป้าหรือไม่ หัวข้อนี้อยู่ใน outline ข้อ 2.4",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  },
+  "lesson": "grc-and-metrics"
+ },
+ {
+  "id": "cc-d2-010",
+  "topics": [
+   "cc-d2-security-governance",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "A security manager wants to know whether anti-phishing training is changing employee behavior. Which metric is MOST useful?",
+  "stem_th": "ผู้จัดการความปลอดภัยอยากรู้ว่าการอบรมต้าน phishing เปลี่ยนพฤติกรรมพนักงานได้หรือไม่ ตัวชี้วัดใดมีประโยชน์ที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "The trend in click and report rates across simulated phishing tests",
+    "th": "แนวโน้มอัตราการคลิกและการรายงานจากการทดสอบ phishing จำลอง",
+    "why_th": "ถูก วัดพฤติกรรมจริงและเทียบตามเวลาได้"
+   },
+   {
+    "key": "B",
+    "en": "The percentage of employees who completed the course",
+    "th": "สัดส่วนพนักงานที่เรียนจบ",
+    "why_th": "ผิด บอกเพียงว่าเข้าเรียน ไม่ได้บอกว่าพฤติกรรมเปลี่ยน"
+   },
+   {
+    "key": "C",
+    "en": "The number of slides included in the training",
+    "th": "จำนวนสไลด์ในการอบรม",
+    "why_th": "ผิด ไม่เกี่ยวกับผลลัพธ์"
+   },
+   {
+    "key": "D",
+    "en": "The number of phishing emails blocked by the mail filter",
+    "th": "จำนวนอีเมล phishing ที่ตัวกรองปิดกั้นได้",
+    "why_th": "ผิด วัดประสิทธิภาพของเครื่องมือ ไม่ใช่คน"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "คำสำคัญคือ **changing behavior** จึงต้องวัดสิ่งที่คนทำจริง ไม่ใช่แค่การเข้าเรียน",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  },
+  "lesson": "social-engineering-awareness"
+ },
+ {
+  "id": "cc-d2-011",
+  "topics": [
+   "cc-d2-security-governance"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "A fire breaks out in a data center during working hours. What is the FIRST priority?",
+  "stem_th": "เกิดไฟไหม้ใน data center ระหว่างเวลาทำงาน สิ่งใดสำคัญอันดับแรก",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Remove the backup tapes",
+    "th": "นำเทปสำรองข้อมูลออกมา",
+    "why_th": "ผิด ข้อมูลสำคัญน้อยกว่าชีวิต"
+   },
+   {
+    "key": "B",
+    "en": "Fail over to the alternate site",
+    "th": "สลับไปใช้ศูนย์สำรอง",
+    "why_th": "ผิด ทำหลังจากคนปลอดภัยแล้ว"
+   },
+   {
+    "key": "C",
+    "en": "Notify customers of a possible outage",
+    "th": "แจ้งลูกค้าว่าอาจมีบริการขัดข้อง",
+    "why_th": "ผิด จำเป็น แต่ไม่ใช่อันดับแรก"
+   },
+   {
+    "key": "D",
+    "en": "Ensure that all people are safe",
+    "th": "ทำให้ทุกคนปลอดภัย",
+    "why_th": "ถูก ชีวิตคนมาก่อนเสมอ"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "ถ้ามีตัวเลือกเรื่องความปลอดภัยของคนในสถานการณ์อันตราย ข้อนั้นมาก่อนระบบ ข้อมูล และธุรกิจ",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  },
+  "lesson": "business-continuity-disaster-recovery"
+ },
+ {
+  "id": "cc-d2-012",
+  "topics": [
+   "cc-d2-security-governance",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "A caller claiming to be from IT support asks an employee to read out a one-time login code to 'fix' the account. What is the BEST response?",
+  "stem_th": "มีคนโทรมาอ้างว่าเป็นฝ่าย IT ขอให้พนักงานอ่านรหัสเข้าระบบแบบใช้ครั้งเดียวเพื่อ “แก้ไข” บัญชี ควรตอบสนองอย่างไรดีที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Provide the code, because it expires within a minute",
+    "th": "บอกรหัส เพราะหมดอายุในหนึ่งนาที",
+    "why_th": "ผิด ผู้โจมตีใช้รหัสได้ทันทีระหว่างคุย"
+   },
+   {
+    "key": "B",
+    "en": "Refuse, end the call and report it through a known official channel",
+    "th": "ปฏิเสธ วางสาย และรายงานผ่านช่องทางทางการที่รู้จัก",
+    "why_th": "ถูก ไม่ให้รหัส และตรวจสอบผ่านช่องทางที่เชื่อถือได้"
+   },
+   {
+    "key": "C",
+    "en": "Ask the caller for an employee number, then provide the code",
+    "th": "ขอเลขพนักงานของผู้โทร แล้วจึงบอกรหัส",
+    "why_th": "ผิด เลขพนักงานหามาอ้างได้ และไม่ควรบอกรหัสแก่ใคร"
+   },
+   {
+    "key": "D",
+    "en": "Call back using the number that the caller gives",
+    "th": "โทรกลับตามเบอร์ที่ผู้โทรให้มา",
+    "why_th": "ผิด เบอร์นั้นอาจเป็นของผู้โจมตี"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "นี่คือ **vishing** ที่หลอกเอารหัส MFA ฝ่าย IT ตัวจริงไม่จำเป็นต้องขอรหัส การตรวจสอบต้องใช้ช่องทางที่เราหาเอง",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  },
+  "lesson": "social-engineering-awareness"
+ },
+ {
+  "id": "cc-d2-013",
+  "topics": [
+   "cc-d2-security-governance"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "A mid-sized company maintains an empty data center space with power, cooling, and network connectivity already installed, but no servers or data currently present, to reduce ongoing costs while still enabling faster recovery than starting from nothing. This is a:",
+  "stem_th": "บริษัทขนาดกลางมีพื้นที่ data center ว่าง มีไฟ แอร์ และเครือข่ายพร้อม แต่ยังไม่มี server หรือข้อมูล เพื่อลดค่าใช้จ่ายและยังกู้คืนได้เร็วกว่าเริ่มจากศูนย์ นี่คืออะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Hot site",
+    "th": "Hot site",
+    "why_th": "ผิด ต้องมีอุปกรณ์และข้อมูลพร้อม"
+   },
+   {
+    "key": "B",
+    "en": "Warm site",
+    "th": "Warm site",
+    "why_th": "ผิด ต้องมีอุปกรณ์บางส่วนแล้ว"
+   },
+   {
+    "key": "C",
+    "en": "Cold site",
+    "th": "Cold site",
+    "why_th": "ถูก มีเพียงสถานที่และสาธารณูปโภค"
+   },
+   {
+    "key": "D",
+    "en": "Mutual aid site",
+    "th": "Mutual aid site",
+    "why_th": "ผิด คือข้อตกลงช่วยเหลือกันระหว่างองค์กร"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "คำใบ้คือ **no servers or data currently present** จึงเป็น cold site",
+  "lesson": "business-continuity-disaster-recovery",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  }
+ },
+ {
+  "id": "cc-d2-014",
+  "topics": [
+   "cc-d2-security-governance"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "A company performs a full backup of all data every Sunday night, and each subsequent night captures only the data that changed since Sunday's full backup, meaning Wednesday's backup includes all changes from Monday through Wednesday. This backup strategy is:",
+  "stem_th": "บริษัททำ full backup ทุกคืนวันอาทิตย์ และคืนถัด ๆ ไปเก็บเฉพาะข้อมูลที่เปลี่ยนตั้งแต่ full backup วันอาทิตย์ ชุดของวันพุธจึงรวมการเปลี่ยนแปลงตั้งแต่จันทร์ถึงพุธ วิธีนี้คืออะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Differential backup",
+    "th": "Differential backup",
+    "why_th": "ถูก เทียบกับ full ครั้งล่าสุดเสมอ ชุดจึงโตขึ้นทุกวัน"
+   },
+   {
+    "key": "B",
+    "en": "Full backup only",
+    "th": "Full backup อย่างเดียว",
+    "why_th": "ผิด แบบนี้เก็บทั้งหมดทุกคืน"
+   },
+   {
+    "key": "C",
+    "en": "Incremental backup",
+    "th": "Incremental backup",
+    "why_th": "ผิด แบบนี้เทียบกับ backup ครั้งก่อนหน้า ชุดวันพุธจะมีเฉพาะของวันพุธ"
+   },
+   {
+    "key": "D",
+    "en": "Continuous backup",
+    "th": "Continuous backup",
+    "why_th": "ผิด เก็บต่อเนื่องเกือบทันที ไม่ใช่รายคืน"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "- Differential กู้ด้วย full + ชุดล่าสุด\n- Incremental กู้ด้วย full + ทุกชุดตามลำดับ",
+  "lesson": "business-continuity-disaster-recovery",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  }
+ },
+ {
+  "id": "cc-d2-015",
+  "topics": [
+   "cc-d2-security-governance"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "A company's disaster recovery test reveals that backup tapes stored offsite were corrupted and could not be restored, even though backups were being performed on schedule. What should the organization have been doing to catch this issue earlier?",
+  "stem_th": "การทดสอบ disaster recovery พบว่าเทป backup ที่เก็บนอกสถานที่เสียหายและกู้ไม่ได้ แม้ทำ backup ตามตาราง องค์กรควรทำอะไรเพื่อให้พบปัญหานี้เร็วกว่านี้",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Increasing backup frequency",
+    "th": "เพิ่มความถี่ของ backup",
+    "why_th": "ผิด ได้ชุดที่เสียมากขึ้นโดยไม่รู้ตัว"
+   },
+   {
+    "key": "B",
+    "en": "Switching to a hot site",
+    "th": "เปลี่ยนไปใช้ hot site",
+    "why_th": "ผิด ไม่ได้ตรวจว่า backup ใช้ได้"
+   },
+   {
+    "key": "C",
+    "en": "Extending the RPO",
+    "th": "ขยาย RPO",
+    "why_th": "ผิด เท่ากับยอมเสียข้อมูลมากขึ้น"
+   },
+   {
+    "key": "D",
+    "en": "Conducting regular restoration/recovery testing of backups",
+    "th": "ทดสอบการกู้คืนจาก backup เป็นประจำ",
+    "why_th": "ถูก พิสูจน์ว่ากู้ได้จริง"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "Backup สำเร็จไม่ได้แปลว่ากู้สำเร็จ ต้อง **ลองกู้จริง**",
+  "lesson": "business-continuity-disaster-recovery",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  }
+ },
+ {
+  "id": "cc-d2-016",
+  "topics": [
+   "cc-d2-security-governance"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "A company passes its annual compliance audit. Which statement is MOST accurate?",
+  "stem_th": "บริษัทผ่านการตรวจ compliance ประจำปี ข้อความใดถูกต้องที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "It can no longer be breached this year",
+    "th": "ปีนี้จะไม่ถูกเจาะแน่นอน",
+    "why_th": "ผิด ไม่มีการตรวจใดรับประกันได้"
+   },
+   {
+    "key": "B",
+    "en": "It met the audited requirements, but risk remains",
+    "th": "ผ่านข้อกำหนดที่ตรวจ แต่ยังมีความเสี่ยงอยู่",
+    "why_th": "ถูก compliance ไม่เท่ากับปลอดภัยทั้งหมด"
+   },
+   {
+    "key": "C",
+    "en": "It no longer needs a risk management program",
+    "th": "ไม่ต้องบริหารความเสี่ยงอีก",
+    "why_th": "ผิด ความเสี่ยงเปลี่ยนตลอดเวลา"
+   },
+   {
+    "key": "D",
+    "en": "It has transferred its risk to the auditor",
+    "th": "โอนความเสี่ยงให้ผู้ตรวจแล้ว",
+    "why_th": "ผิด ผู้ตรวจไม่ได้รับความเสี่ยงแทน"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "Audit บอกสภาพ ณ ช่วงที่ตรวจตามเกณฑ์ที่ใช้ **compliant ไม่เท่ากับ secure**",
+  "lesson": "grc-and-metrics",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d2-017",
+  "topics": [
+   "cc-d2-security-governance"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "Who is ULTIMATELY accountable for an organization's cybersecurity risk?",
+  "stem_th": "ใครรับผิดชอบสูงสุดต่อความเสี่ยงไซเบอร์ขององค์กร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "The firewall administrator",
+    "th": "ผู้ดูแล firewall",
+    "why_th": "ผิด รับผิดชอบงานปฏิบัติการ"
+   },
+   {
+    "key": "B",
+    "en": "The cloud service provider",
+    "th": "ผู้ให้บริการ cloud",
+    "why_th": "ผิด รับผิดชอบเฉพาะส่วนตามสัญญา"
+   },
+   {
+    "key": "C",
+    "en": "The board and senior management",
+    "th": "คณะกรรมการและผู้บริหารระดับสูง",
+    "why_th": "ถูก มอบงานได้ แต่ความรับผิดชอบสุดท้ายยังอยู่"
+   },
+   {
+    "key": "D",
+    "en": "The external auditor",
+    "th": "ผู้ตรวจสอบภายนอก",
+    "why_th": "ผิด มีหน้าที่ตรวจและรายงาน"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "คำว่า **ultimately accountable** ชี้ไปที่ผู้บริหารสูงสุด งานมอบได้ accountability มอบไม่ได้",
+  "lesson": "grc-and-metrics",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d2-018",
+  "topics": [
+   "cc-d2-security-governance"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "A security manager must brief the board on cyber risk for the first time. Which content is MOST appropriate?",
+  "stem_th": "ผู้จัดการความปลอดภัยต้องรายงานความเสี่ยงไซเบอร์ต่อบอร์ดเป็นครั้งแรก เนื้อหาใดเหมาะที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Top risks, business impact and decisions needed",
+    "th": "ความเสี่ยงสำคัญ ผลต่อธุรกิจ และเรื่องที่ต้องตัดสินใจ",
+    "why_th": "ถูก ตรงกับหน้าที่ของบอร์ด"
+   },
+   {
+    "key": "B",
+    "en": "A raw export of last month's firewall logs",
+    "th": "log ของ firewall เดือนก่อนแบบดิบ",
+    "why_th": "ผิด ละเอียดเกินและตัดสินใจไม่ได้"
+   },
+   {
+    "key": "C",
+    "en": "The number of packets blocked every day",
+    "th": "จำนวน packet ที่ปิดกั้นแต่ละวัน",
+    "why_th": "ผิด ไม่บอกผลต่อธุรกิจ"
+   },
+   {
+    "key": "D",
+    "en": "Configuration files for the main routers",
+    "th": "ไฟล์ตั้งค่าของ router หลัก",
+    "why_th": "ผิด เป็นข้อมูลทางเทคนิคและไม่ควรเผยแพร่"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "เลือกข้อมูลให้ตรงผู้อ่าน บอร์ดต้องการ **ความเสี่ยง ผลกระทบ และการตัดสินใจ**",
+  "lesson": "grc-and-metrics",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d2-019",
+  "topics": [
+   "cc-d2-security-governance"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "A SOC manager wants a continuously updated visual display of open alerts and system status. Which tool fits BEST?",
+  "stem_th": "ผู้จัดการ SOC ต้องการภาพแสดง alert ที่ยังเปิดอยู่และสถานะระบบที่อัปเดตต่อเนื่อง เครื่องมือใดเหมาะที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "An annual report",
+    "th": "รายงานประจำปี",
+    "why_th": "ผิด ไม่ทันเหตุการณ์"
+   },
+   {
+    "key": "B",
+    "en": "A risk policy",
+    "th": "นโยบายความเสี่ยง",
+    "why_th": "ผิด เป็นเอกสารกำหนดทิศทาง"
+   },
+   {
+    "key": "C",
+    "en": "A balanced scorecard",
+    "th": "Balanced scorecard",
+    "why_th": "ผิด ใช้เทียบผลกับเป้าหมายเป็นรอบ ไม่ใช่ดูสด"
+   },
+   {
+    "key": "D",
+    "en": "A dashboard",
+    "th": "Dashboard",
+    "why_th": "ถูก แสดงสถานะปัจจุบันแบบต่อเนื่อง"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "**ตอนนี้เป็นอย่างไร** = dashboard, **เทียบเป้า** = scorecard, **อธิบายละเอียด** = report",
+  "lesson": "grc-and-metrics",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d2-020",
+  "topics": [
+   "cc-d2-security-governance"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "A KRI threshold states that no more than 5% of critical systems may have overdue patches. This month's value is 11%. What should happen NEXT?",
+  "stem_th": "KRI กำหนดว่าระบบสำคัญที่แพตช์เกินกำหนดต้องไม่เกิน 5% เดือนนี้อยู่ที่ 11% ควรทำอะไรต่อไป",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Raise the threshold to 15% so that it is met",
+    "th": "เพิ่มเกณฑ์เป็น 15% ให้ผ่าน",
+    "why_th": "ผิด ซ่อนปัญหาโดยไม่ลดความเสี่ยง"
+   },
+   {
+    "key": "B",
+    "en": "Escalate to the risk owner and act on the cause",
+    "th": "แจ้งเจ้าของความเสี่ยงและแก้ที่สาเหตุ",
+    "why_th": "ถูก เกณฑ์มีไว้กระตุ้นให้ลงมือ"
+   },
+   {
+    "key": "C",
+    "en": "Wait for the next annual audit",
+    "th": "รอการตรวจประจำปี",
+    "why_th": "ผิด ปล่อยให้ความเสี่ยงค้างอยู่"
+   },
+   {
+    "key": "D",
+    "en": "Remove the metric from the report",
+    "th": "ตัดตัวชี้วัดออกจากรายงาน",
+    "why_th": "ผิด ทำให้ผู้บริหารมองไม่เห็นปัญหา"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "KRI มีค่าเมื่อข้ามเกณฑ์แล้ว **มีคนลงมือ** การเปลี่ยนเกณฑ์ต้องมาจาก risk appetite ไม่ใช่เพื่อให้ผ่าน",
+  "lesson": "grc-and-metrics",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d2-021",
+  "topics": [
+   "cc-d2-security-governance"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "A process has a maximum tolerable downtime (MTD) of 12 hours. Which recovery time objective (RTO) is acceptable?",
+  "stem_th": "กระบวนการหนึ่งมี MTD 12 ชั่วโมง RTO ใดยอมรับได้",
+  "choices": [
+   {
+    "key": "A",
+    "en": "16 hours",
+    "th": "16 ชั่วโมง",
+    "why_th": "ผิด เกินเวลาที่ธุรกิจทนได้"
+   },
+   {
+    "key": "B",
+    "en": "24 hours",
+    "th": "24 ชั่วโมง",
+    "why_th": "ผิด เกิน MTD สองเท่า"
+   },
+   {
+    "key": "C",
+    "en": "8 hours",
+    "th": "8 ชั่วโมง",
+    "why_th": "ถูก สั้นกว่า MTD และมีเวลาเผื่อ"
+   },
+   {
+    "key": "D",
+    "en": "36 hours",
+    "th": "36 ชั่วโมง",
+    "why_th": "ผิด เกิน MTD สามเท่า"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "**RTO ต้องน้อยกว่า MTD** เพราะหลังกู้ระบบเสร็จยังต้องใช้เวลาตรวจข้อมูลและตามงานค้าง",
+  "lesson": "business-continuity-disaster-recovery",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d2-022",
+  "topics": [
+   "cc-d2-security-governance",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "An attacker emails the finance director by name, mentions a real project, and asks for an urgent payment. Which attack is this?",
+  "stem_th": "ผู้โจมตีส่งอีเมลถึงผู้อำนวยการฝ่ายการเงินโดยระบุชื่อ อ้างถึงโครงการจริง และขอให้จ่ายเงินด่วน นี่คือการโจมตีแบบใด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Spear phishing",
+    "th": "Spear phishing",
+    "why_th": "ถูก เจาะจงบุคคลและใช้ข้อมูลจริง"
+   },
+   {
+    "key": "B",
+    "en": "Smishing",
+    "th": "Smishing",
+    "why_th": "ผิด ใช้ SMS"
+   },
+   {
+    "key": "C",
+    "en": "Tailgating",
+    "th": "Tailgating",
+    "why_th": "ผิด คือการเดินตามเข้าอาคาร"
+   },
+   {
+    "key": "D",
+    "en": "Baiting",
+    "th": "Baiting",
+    "why_th": "ผิด คือการวางของล่อ เช่น USB"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "**ชื่อจริง + โครงการจริง** = เจาะจง เมื่อเป้าหมายเป็นผู้บริหารระดับสูง บางตำราเรียก whaling",
+  "lesson": "social-engineering-awareness",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d2-023",
+  "topics": [
+   "cc-d2-security-governance",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "According to current NIST guidance (SP 800-63B-4), when should users be required to change a password?",
+  "stem_th": "ตามแนวทางปัจจุบันของ NIST (SP 800-63B-4) ควรบังคับให้ผู้ใช้เปลี่ยนรหัสผ่านเมื่อใด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Every 30 days",
+    "th": "ทุก 30 วัน",
+    "why_th": "ผิด NIST ห้ามบังคับเปลี่ยนตามรอบ"
+   },
+   {
+    "key": "B",
+    "en": "Every 90 days",
+    "th": "ทุก 90 วัน",
+    "why_th": "ผิด เป็นแนวปฏิบัติเดิมที่ยังพบได้"
+   },
+   {
+    "key": "C",
+    "en": "Every time the user logs in",
+    "th": "ทุกครั้งที่ล็อกอิน",
+    "why_th": "ผิด เป็นลักษณะของ one-time password"
+   },
+   {
+    "key": "D",
+    "en": "When there is evidence that it was compromised",
+    "th": "เมื่อมีหลักฐานว่ารหัสรั่ว",
+    "why_th": "ถูก เปลี่ยนตามเหตุ ไม่ใช่ตามรอบ"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "การบังคับเปลี่ยนบ่อยทำให้คนตั้งรหัสเดาง่าย เช่น เพิ่มเลขท้าย ถ้าโจทย์อ้างนโยบายขององค์กร ให้ตอบตามโจทย์",
+  "lesson": "social-engineering-awareness",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d2-024",
+  "topics": [
+   "cc-d2-security-governance",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "An employee clicks a link in a phishing email and then reports it within minutes. What is the BEST response from the organization?",
+  "stem_th": "พนักงานคลิกลิงก์ใน phishing แล้วรายงานภายในไม่กี่นาที องค์กรควรตอบสนองอย่างไรดีที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Publish the employee's name as a warning",
+    "th": "ประกาศชื่อเพื่อเตือนคนอื่น",
+    "why_th": "ผิด ทำให้คนอื่นไม่กล้ารายงาน"
+   },
+   {
+    "key": "B",
+    "en": "Thank the employee and start the response process",
+    "th": "ขอบคุณและเริ่มกระบวนการตอบสนอง",
+    "why_th": "ถูก ส่งเสริมการรายงานและลดความเสียหาย"
+   },
+   {
+    "key": "C",
+    "en": "Take no action, because it was reported",
+    "th": "ไม่ต้องทำอะไร เพราะรายงานแล้ว",
+    "why_th": "ผิด บัญชีหรือเครื่องอาจถูกยึดแล้ว"
+   },
+   {
+    "key": "D",
+    "en": "Block all email for the whole company",
+    "th": "ปิดอีเมลทั้งบริษัท",
+    "why_th": "ผิด กระทบธุรกิจเกินจำเป็น"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "วัฒนธรรมที่ดีทำให้คน **กล้ารายงาน** การรายงานเร็วมีค่ากว่าการลงโทษ",
+  "lesson": "social-engineering-awareness",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d2-025",
+  "topics": [
+   "cc-d2-security-governance",
+   "security-fundamentals"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "A person in a delivery uniform carrying boxes follows an employee through a secured door. What should the employee do?",
+  "stem_th": "คนในชุดพนักงานส่งของถือกล่องเดินตามพนักงานผ่านประตูที่ควบคุม พนักงานควรทำอย่างไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Hold the door, because the uniform looks real",
+    "th": "เปิดประตูให้ เพราะชุดดูเหมือนจริง",
+    "why_th": "ผิด ชุดหาได้ง่าย"
+   },
+   {
+    "key": "B",
+    "en": "Lend the person an employee badge",
+    "th": "ให้ยืมบัตรพนักงาน",
+    "why_th": "ผิด บัตรเป็นของเฉพาะบุคคล"
+   },
+   {
+    "key": "C",
+    "en": "Politely direct the person to reception to sign in",
+    "th": "พาไปลงทะเบียนที่แผนกต้อนรับอย่างสุภาพ",
+    "why_th": "ถูก สุภาพและทำตามขั้นตอน"
+   },
+   {
+    "key": "D",
+    "en": "Ignore it, because security is another team's job",
+    "th": "ไม่สนใจ เพราะเป็นงานของทีมอื่น",
+    "why_th": "ผิด ความปลอดภัยเป็นหน้าที่ทุกคน"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "นี่คือ **tailgating** ที่ใช้ความเกรงใจ (บางตำราเรียก piggybacking เมื่อพนักงานยินยอมให้เข้า)",
+  "lesson": "social-engineering-awareness",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d2-026",
+  "topics": [
+   "cc-d2-security-governance",
+   "security-fundamentals"
+  ],
+  "type": "multiple",
+  "difficulty": 3,
+  "stem_en": "Which TWO actions BEST reduce the risk of business email compromise payments? (Choose two.)",
+  "stem_th": "การกระทำใดลดความเสี่ยงจากการหลอกให้โอนเงินทางอีเมล (BEC) ได้ดีที่สุด (เลือกสองข้อ)",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Reply to the email and ask if it is genuine",
+    "th": "ตอบอีเมลนั้นถามว่าจริงไหม",
+    "why_th": "ผิด อาจกำลังคุยกับผู้โจมตี"
+   },
+   {
+    "key": "B",
+    "en": "Pay quickly when the request is marked urgent",
+    "th": "รีบจ่ายเมื่อระบุว่าด่วน",
+    "why_th": "ผิด ความเร่งด่วนเป็นเทคนิคหลอก"
+   },
+   {
+    "key": "C",
+    "en": "Confirm new bank details by calling a known number",
+    "th": "ยืนยันบัญชีใหม่โดยโทรเบอร์ที่รู้จัก",
+    "why_th": "ถูก ใช้ช่องทางอื่นที่ผู้โจมตีไม่ได้ควบคุม"
+   },
+   {
+    "key": "D",
+    "en": "Increase the size of the mailboxes",
+    "th": "เพิ่มขนาดกล่องอีเมล",
+    "why_th": "ผิด ไม่เกี่ยวข้อง"
+   },
+   {
+    "key": "E",
+    "en": "Require a second person to approve large payments",
+    "th": "ให้คนที่สองอนุมัติการจ่ายก้อนใหญ่",
+    "why_th": "ถูก เป็น separation of duties"
+   }
+  ],
+  "answer": [
+   "C",
+   "E"
+  ],
+  "explanation_th": "BEC มักไม่มีมัลแวร์ให้ตรวจ จึงต้องใช้ **กระบวนการ** เป็นด่าน",
+  "lesson": "social-engineering-awareness",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ }
+]

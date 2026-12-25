@@ -1,0 +1,190 @@
+[
+ {
+  "slug": "cyber-security",
+  "parent": null,
+  "order": 1,
+  "title_th": "ความปลอดภัยไซเบอร์",
+  "title_en": "Cyber Security",
+  "summary_th": "เรียนความปลอดภัยไซเบอร์ตั้งแต่ศูนย์จนพร้อมสมัครงาน เริ่มจากเครือข่ายพื้นฐาน ต่อด้วยหลักความปลอดภัย และเตรียมสอบใบรับรอง พร้อมโจทย์สองภาษาและเฉลยละเอียด",
+  "lessons": []
+ },
+ {
+  "slug": "network-basics",
+  "parent": "cyber-security",
+  "order": 1,
+  "title_th": "เครือข่ายพื้นฐาน",
+  "title_en": "Network Fundamentals",
+  "summary_th": "พื้นฐานเครือข่ายสำหรับผู้เริ่มต้น OSI, IP address, DNS, TCP/UDP, firewall, VPN และ Zero Trust เนื้อหาชุดเดียวกันใช้เตรียมสอบ ISC2 CC โดเมน 4 ได้",
+  "lessons": [
+   "what-is-a-network",
+   "osi-and-tcpip-models",
+   "ip-addressing",
+   "mac-arp-dhcp-dns",
+   "tcp-udp-ports",
+   "firewall-ids-vpn",
+   "segmentation-zero-trust",
+   "wireless-iot-ics"
+  ]
+ },
+ {
+  "slug": "linux-windows-basics",
+  "parent": "cyber-security",
+  "order": 2,
+  "title_th": "Linux และ Windows พื้นฐาน",
+  "title_en": "Linux and Windows Basics",
+  "summary_th": "ใช้ command line จัดการไฟล์ ผู้ใช้ สิทธิ์ และอ่าน log บน Linux และ Windows ทักษะที่งานความปลอดภัยใช้ทุกวัน",
+  "lessons": []
+ },
+ {
+  "slug": "security-fundamentals",
+  "parent": "cyber-security",
+  "order": 3,
+  "title_th": "หลักความปลอดภัยพื้นฐาน",
+  "title_en": "Security Fundamentals",
+  "summary_th": "CIA triad ความเสี่ยง ประเภทของ control การควบคุมสิทธิ์ และการเข้ารหัส ความรู้แกนกลางที่ใช้ร่วมกับทุกใบรับรอง",
+  "lessons": [
+   "cia-triad-aaa",
+   "risk-management",
+   "security-controls",
+   "access-control-models",
+   "authentication-mfa-sso",
+   "cryptography-basics",
+   "social-engineering-awareness"
+  ]
+ },
+ {
+  "slug": "cloud-security-basics",
+  "parent": "cyber-security",
+  "order": 4,
+  "title_th": "ความปลอดภัยบน Cloud",
+  "title_en": "Cloud Security Basics",
+  "summary_th": "รู้จัก IaaS, PaaS, SaaS รูปแบบการติดตั้ง และการแบ่งความรับผิดชอบระหว่างผู้ให้บริการกับลูกค้า",
+  "lessons": [
+   "cloud-computing-basics",
+   "cloud-shared-responsibility"
+  ]
+ },
+ {
+  "slug": "isc2-cc",
+  "parent": "cyber-security",
+  "order": 5,
+  "title_th": "เตรียมสอบ ISC2 CC",
+  "title_en": "ISC2 Certified in Cybersecurity (CC)",
+  "summary_th": "เตรียมสอบ ISC2 CC ตาม outline ฉบับ 1 กันยายน 2026 ครบ 5 โดเมน โจทย์ภาษาอังกฤษพร้อมคำแปลไทย เฉลย และเหตุผลของทุกตัวเลือก",
+  "lessons": [
+   "cc-exam-guide-2026",
+   "cc-exam-english-keywords"
+  ]
+ },
+ {
+  "slug": "cc-d1-security-principles",
+  "parent": "isc2-cc",
+  "order": 1,
+  "title_th": "โดเมน 1: หลักการความปลอดภัย",
+  "title_en": "Domain 1: Security Principles",
+  "summary_th": "CIA, AAA, การบริหารความเสี่ยง governance ประเภทของ control และจรรยาบรรณ ISC2 คิดเป็น 24% ของข้อสอบ CC",
+  "lessons": [
+   "cia-triad-aaa",
+   "risk-management",
+   "governance-policies-laws",
+   "security-controls",
+   "isc2-code-of-ethics"
+  ]
+ },
+ {
+  "slug": "cc-d2-security-governance",
+  "parent": "isc2-cc",
+  "order": 2,
+  "title_th": "โดเมน 2: การกำกับดูแลความปลอดภัย",
+  "title_en": "Domain 2: Security Governance",
+  "summary_th": "GRC, business continuity, disaster recovery การสร้างความตระหนัก และการวัดผลด้วย KRI คิดเป็น 17.3% ของข้อสอบ CC",
+  "lessons": [
+   "grc-and-metrics",
+   "business-continuity-disaster-recovery",
+   "social-engineering-awareness"
+  ]
+ },
+ {
+  "slug": "cc-d3-iam",
+  "parent": "isc2-cc",
+  "order": 3,
+  "title_th": "โดเมน 3: การจัดการตัวตนและสิทธิ์",
+  "title_en": "Domain 3: Identity and Access Management (IAM) Concepts",
+  "summary_th": "วงจรชีวิตของบัญชีผู้ใช้ least privilege การแบ่งแยกหน้าที่ และ access control model คิดเป็น 20% ของข้อสอบ CC",
+  "lessons": [
+   "identity-lifecycle",
+   "access-control-models",
+   "authentication-mfa-sso"
+  ]
+ },
+ {
+  "slug": "cc-d4-network-cloud",
+  "parent": "isc2-cc",
+  "order": 4,
+  "title_th": "โดเมน 4: เครือข่ายและ Cloud",
+  "title_en": "Domain 4: Networking and Cloud Security Concepts",
+  "summary_th": "OSI, IP, firewall, Wi-Fi, IoT การแบ่งส่วนเครือข่าย Zero Trust และ cloud คิดเป็น 21.3% ของข้อสอบ CC",
+  "lessons": [
+   "what-is-a-network",
+   "osi-and-tcpip-models",
+   "ip-addressing",
+   "mac-arp-dhcp-dns",
+   "tcp-udp-ports",
+   "firewall-ids-vpn",
+   "segmentation-zero-trust",
+   "wireless-iot-ics",
+   "cloud-computing-basics",
+   "cloud-shared-responsibility"
+  ]
+ },
+ {
+  "slug": "cc-d5-secops-ir",
+  "parent": "isc2-cc",
+  "order": 5,
+  "title_th": "โดเมน 5: ปฏิบัติการและตอบสนองเหตุการณ์",
+  "title_en": "Domain 5: Security Operations and Incident Response",
+  "summary_th": "การปกป้องข้อมูล การเข้ารหัส log, threat intelligence, incident response และการทดสอบความปลอดภัย คิดเป็น 17.3% ของข้อสอบ CC",
+  "lessons": [
+   "data-handling-lifecycle",
+   "cryptography-basics",
+   "logging-siem-triage",
+   "threat-actors-intelligence",
+   "incident-response",
+   "asset-config-change-management",
+   "security-testing"
+  ]
+ },
+ {
+  "slug": "soc-analyst",
+  "parent": "cyber-security",
+  "order": 6,
+  "title_th": "เส้นทาง SOC Analyst",
+  "title_en": "SOC Analyst Path",
+  "summary_th": "ฝึกอ่าน log ใช้ SIEM คัดกรอง alert วิเคราะห์ phishing และเขียนรายงานเหตุการณ์ สำหรับสมัครงาน SOC ระดับเริ่มต้น",
+  "lessons": [
+   "logging-siem-triage",
+   "threat-actors-intelligence",
+   "incident-response"
+  ]
+ },
+ {
+  "slug": "web-security-pentest",
+  "parent": "cyber-security",
+  "order": 7,
+  "title_th": "ความปลอดภัยเว็บและการทดสอบเจาะระบบ",
+  "title_en": "Web Security and Penetration Testing",
+  "summary_th": "เข้าใจช่องโหว่เว็บที่พบบ่อยและวิธีป้องกัน ฝึกทดสอบเจาะระบบในแล็บที่ได้รับอนุญาตเท่านั้น",
+  "lessons": [
+   "security-testing"
+  ]
+ },
+ {
+  "slug": "career-prep",
+  "parent": "cyber-security",
+  "order": 8,
+  "title_th": "เตรียมสมัครงานสายไซเบอร์",
+  "title_en": "Cybersecurity Career Preparation",
+  "summary_th": "ทำ portfolio และ home lab เขียนเรซูเม่ ฝึกตอบสัมภาษณ์ และเลือกเส้นทางอาชีพกับใบรับรองขั้นต่อไป",
+  "lessons": []
+ }
+]
