@@ -1,0 +1,44 @@
+[
+ {
+  "slug": "isc2-cc",
+  "topic": "isc2-cc",
+  "title_th": "ข้อสอบจำลอง ISC2 CC",
+  "title_en": "ISC2 Certified in Cybersecurity (CC)",
+  "summary_th": "ข้อสอบจำลอง ISC2 CC ตามรูปแบบฉบับ 1 กันยายน 2026 จำนวน 100-125 ข้อ เวลา 2 ชั่วโมง ปรับความยากตามคำตอบ และกลับไปแก้ข้อเดิมไม่ได้",
+  "min_questions": 100,
+  "max_questions": 125,
+  "minutes": 120,
+  "pass_score": 700,
+  "max_score": 1000,
+  "adaptive": true,
+  "allow_back": false,
+  "domains": [
+   {
+    "topic": "cc-d1-security-principles",
+    "weight": 24
+   },
+   {
+    "topic": "cc-d2-security-governance",
+    "weight": 17.3
+   },
+   {
+    "topic": "cc-d3-iam",
+    "weight": 20
+   },
+   {
+    "topic": "cc-d4-network-cloud",
+    "weight": 21.3
+   },
+   {
+    "topic": "cc-d5-secops-ir",
+    "weight": 17.3
+   }
+  ],
+  "notes_th": "- ข้อสอบจริงมี 100-125 ข้อ เวลา 2 ชั่วโมง และใช้ระบบ CAT ที่ปรับความยากตามคำตอบ\n- ข้ามข้อแล้วกลับมาทำทีหลังไม่ได้\n- คะแนนผ่านคือ 700 จาก 1000 ซึ่งเป็นคะแนนปรับสเกล ไม่ใช่ 70% ของจำนวนข้อ\n- มีข้อสอบภาษาอังกฤษ จีนตัวย่อ ญี่ปุ่น เยอรมัน และสเปน ไม่มีภาษาไทย\n- น้ำหนักโดเมนตามเอกสารทางการรวมได้ 99.9% เพราะการปัดเศษ\n- วิธีคำนวณคะแนนจริงของ ISC2 ไม่เปิดเผย คะแนนในเว็บนี้จึงเป็นค่าประมาณสำหรับฝึกฝน",
+  "source": {
+   "name": "ISC2 CC Certification Exam Outline (effective September 1, 2026)",
+   "url": "https://www.isc2.org/certifications/cc/cc-certification-exam-outline",
+   "checked": "2026-12-25"
+  }
+ }
+]

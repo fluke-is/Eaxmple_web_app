@@ -1,0 +1,384 @@
+[
+ {
+  "id": "net-001",
+  "topics": [
+   "network-basics",
+   "cc-d4-network-cloud"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "A user can reach a web server by typing its IP address but not by typing its name. Which service should be checked FIRST?",
+  "stem_th": "ผู้ใช้เข้า web server ได้เมื่อพิมพ์ IP address แต่เข้าไม่ได้เมื่อพิมพ์ชื่อ ควรตรวจบริการใดก่อน",
+  "choices": [
+   {
+    "key": "A",
+    "en": "DHCP",
+    "th": "DHCP",
+    "why_th": "ผิด เครื่องมี IP ที่ใช้งานได้อยู่แล้ว"
+   },
+   {
+    "key": "B",
+    "en": "DNS",
+    "th": "DNS",
+    "why_th": "ถูก การเชื่อมต่อใช้ได้ แต่แปลงชื่อเป็น IP ไม่ได้"
+   },
+   {
+    "key": "C",
+    "en": "ARP",
+    "th": "ARP",
+    "why_th": "ผิด ถ้า ARP เสียจะเข้าด้วย IP ไม่ได้เช่นกัน"
+   },
+   {
+    "key": "D",
+    "en": "NAT",
+    "th": "NAT",
+    "why_th": "ผิด ถ้า NAT เสียจะเข้าด้วย IP ภายนอกไม่ได้"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "เข้าด้วย IP ได้แปลว่าชั้น 1-4 ทำงาน เหลือเพียงการแปลงชื่อ จึงเป็น **DNS** ลองตรวจด้วยคำสั่ง `nslookup`",
+  "lesson": "mac-arp-dhcp-dns",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "net-002",
+  "topics": [
+   "network-basics",
+   "cc-d4-network-cloud"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "At which OSI layer do TCP and UDP port numbers operate?",
+  "stem_th": "Port number ของ TCP และ UDP ทำงานที่ OSI ชั้นใด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Application (Layer 7)",
+    "th": "Application (ชั้น 7)",
+    "why_th": "ผิด เป็นที่อยู่ของ HTTP และ DNS ซึ่งใช้ port แต่ port อยู่ใน header ของชั้น 4"
+   },
+   {
+    "key": "B",
+    "en": "Network (Layer 3)",
+    "th": "Network (ชั้น 3)",
+    "why_th": "ผิด ใช้ IP address"
+   },
+   {
+    "key": "C",
+    "en": "Transport (Layer 4)",
+    "th": "Transport (ชั้น 4)",
+    "why_th": "ถูก TCP และ UDP อยู่ชั้นนี้ และใช้ port ระบุโปรแกรม"
+   },
+   {
+    "key": "D",
+    "en": "Data Link (Layer 2)",
+    "th": "Data Link (ชั้น 2)",
+    "why_th": "ผิด ใช้ MAC address"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "ชั้น 2 = MAC, ชั้น 3 = IP, ชั้น 4 = port",
+  "lesson": "osi-and-tcpip-models",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "net-003",
+  "topics": [
+   "network-basics",
+   "cc-d4-network-cloud"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "Which address is a private IPv4 address?",
+  "stem_th": "ที่อยู่ใดเป็น private IPv4 address",
+  "choices": [
+   {
+    "key": "A",
+    "en": "172.20.5.10",
+    "th": "172.20.5.10",
+    "why_th": "ถูก อยู่ในช่วง 172.16.0.0 - 172.31.255.255"
+   },
+   {
+    "key": "B",
+    "en": "172.32.5.10",
+    "th": "172.32.5.10",
+    "why_th": "ผิด เลยช่วงที่จบที่ 172.31"
+   },
+   {
+    "key": "C",
+    "en": "192.169.1.10",
+    "th": "192.169.1.10",
+    "why_th": "ผิด ช่วง private คือ 192.168"
+   },
+   {
+    "key": "D",
+    "en": "11.0.0.10",
+    "th": "11.0.0.10",
+    "why_th": "ผิด ช่วง private คือ 10.x.x.x"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "Private มีสามช่วงตาม RFC 1918: `10.0.0.0/8`, `172.16.0.0/12`, `192.168.0.0/16`",
+  "lesson": "ip-addressing",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "net-004",
+  "topics": [
+   "network-basics",
+   "cc-d4-network-cloud"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "How many bits are in an IPv6 address?",
+  "stem_th": "IPv6 address มีกี่ bit",
+  "choices": [
+   {
+    "key": "A",
+    "en": "32",
+    "th": "32",
+    "why_th": "ผิด เป็นของ IPv4"
+   },
+   {
+    "key": "B",
+    "en": "48",
+    "th": "48",
+    "why_th": "ผิด เป็นของ MAC address"
+   },
+   {
+    "key": "C",
+    "en": "64",
+    "th": "64",
+    "why_th": "ผิด เป็นขนาดส่วนเครือข่ายที่พบบ่อยใน IPv6 ไม่ใช่ทั้งที่อยู่"
+   },
+   {
+    "key": "D",
+    "en": "128",
+    "th": "128",
+    "why_th": "ถูก"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "IPv4 = 32 bit, MAC = 48 bit, IPv6 = **128 bit**",
+  "lesson": "ip-addressing",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "net-005",
+  "topics": [
+   "network-basics"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "How many usable host addresses are in a /26 IPv4 subnet?",
+  "stem_th": "Subnet IPv4 ขนาด /26 มีที่อยู่ให้เครื่องใช้ได้กี่ที่อยู่",
+  "choices": [
+   {
+    "key": "A",
+    "en": "64",
+    "th": "64",
+    "why_th": "ผิด เป็นจำนวนทั้งหมด ยังไม่ได้ลบ network และ broadcast"
+   },
+   {
+    "key": "B",
+    "en": "62",
+    "th": "62",
+    "why_th": "ถูก 2^6 - 2 = 62"
+   },
+   {
+    "key": "C",
+    "en": "30",
+    "th": "30",
+    "why_th": "ผิด เป็นของ /27"
+   },
+   {
+    "key": "D",
+    "en": "126",
+    "th": "126",
+    "why_th": "ผิด เป็นของ /25"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "32 - 26 = 6 bit สำหรับเครื่อง ได้ 2^6 = 64 แล้วลบ 2 เหลือ **62** ข้อนี้เป็นทักษะสำหรับงานจริง จึงไม่รวมในข้อสอบจำลอง CC",
+  "lesson": "ip-addressing",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "net-006",
+  "topics": [
+   "network-basics",
+   "cc-d4-network-cloud"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "What is the correct order of the TCP three-way handshake?",
+  "stem_th": "ลำดับที่ถูกต้องของ TCP three-way handshake คืออะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "SYN, ACK, SYN-ACK",
+    "th": "SYN, ACK, SYN-ACK",
+    "why_th": "ผิด server ต้องตอบ SYN-ACK ก่อน"
+   },
+   {
+    "key": "B",
+    "en": "ACK, SYN, SYN-ACK",
+    "th": "ACK, SYN, SYN-ACK",
+    "why_th": "ผิด ต้องเริ่มด้วย SYN"
+   },
+   {
+    "key": "C",
+    "en": "SYN, SYN-ACK, ACK",
+    "th": "SYN, SYN-ACK, ACK",
+    "why_th": "ถูก ขอเชื่อมต่อ ตอบรับ แล้วยืนยัน"
+   },
+   {
+    "key": "D",
+    "en": "SYN-ACK, SYN, ACK",
+    "th": "SYN-ACK, SYN, ACK",
+    "why_th": "ผิด SYN-ACK เป็นคำตอบ จึงมาก่อน SYN ไม่ได้"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "Client ส่ง SYN, server ตอบ SYN-ACK, client ส่ง ACK ถ้ามี SYN จำนวนมากแต่ไม่มี ACK ปิดท้าย ให้สงสัย **SYN flood**",
+  "lesson": "tcp-udp-ports",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "net-007",
+  "topics": [
+   "network-basics",
+   "cc-d4-network-cloud"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "A live voice call can tolerate a few lost packets but not long delays. Which transport protocol is usually the BEST fit?",
+  "stem_th": "การโทรด้วยเสียงแบบสดยอมให้ packet หายได้บ้าง แต่ทนความหน่วงนานไม่ได้ โปรโตคอลชั้น transport ใดมักเหมาะที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "UDP",
+    "th": "UDP",
+    "why_th": "ถูก ภาระน้อย ไม่ต้องรอส่งซ้ำ"
+   },
+   {
+    "key": "B",
+    "en": "TCP",
+    "th": "TCP",
+    "why_th": "ผิด การรอส่งซ้ำและเรียงลำดับทำให้เสียงหน่วง"
+   },
+   {
+    "key": "C",
+    "en": "ARP",
+    "th": "ARP",
+    "why_th": "ผิด ไม่ใช่โปรโตคอลชั้น transport"
+   },
+   {
+    "key": "D",
+    "en": "SMTP",
+    "th": "SMTP",
+    "why_th": "ผิด ใช้ส่งอีเมล อยู่ชั้น application"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "งานสดที่เน้นทันเวลา = **UDP** งานที่ข้อมูลต้องครบ = **TCP**",
+  "lesson": "tcp-udp-ports",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "net-008",
+  "topics": [
+   "network-basics",
+   "cc-d4-network-cloud"
+  ],
+  "type": "multiple",
+  "difficulty": 2,
+  "stem_en": "Which TWO protocols encrypt data in transit by default? (Choose two.)",
+  "stem_th": "โปรโตคอลใดเข้ารหัสข้อมูลระหว่างส่งโดยพื้นฐาน (เลือกสองข้อ)",
+  "choices": [
+   {
+    "key": "A",
+    "en": "SSH",
+    "th": "SSH",
+    "why_th": "ถูก ใช้ port 22"
+   },
+   {
+    "key": "B",
+    "en": "Telnet",
+    "th": "Telnet",
+    "why_th": "ผิด ส่งข้อความธรรมดา"
+   },
+   {
+    "key": "C",
+    "en": "FTP",
+    "th": "FTP",
+    "why_th": "ผิด ส่งทั้งรหัสผ่านและไฟล์โดยไม่เข้ารหัส"
+   },
+   {
+    "key": "D",
+    "en": "HTTPS",
+    "th": "HTTPS",
+    "why_th": "ถูก ใช้ TLS บน port 443"
+   },
+   {
+    "key": "E",
+    "en": "HTTP",
+    "th": "HTTP",
+    "why_th": "ผิด ไม่เข้ารหัส"
+   }
+  ],
+  "answer": [
+   "A",
+   "D"
+  ],
+  "explanation_th": "จำคู่ที่ใช้แทนกัน: Telnet เป็น SSH, HTTP เป็น HTTPS, FTP เป็น SFTP หรือ FTPS",
+  "lesson": "tcp-udp-ports",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ }
+]

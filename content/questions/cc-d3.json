@@ -1,0 +1,549 @@
+[
+ {
+  "id": "cc-d3-001",
+  "topics": [
+   "cc-d3-iam"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "Which sequence correctly lists the phases of the identity life cycle in order?",
+  "stem_th": "ลำดับใดเรียงขั้นตอนของ identity life cycle ได้ถูกต้อง",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Review, provisioning, roles definition, deprovisioning",
+    "th": "ทบทวน, จัดสรรสิทธิ์, กำหนดบทบาท, ยกเลิกสิทธิ์",
+    "why_th": "ผิด ยังไม่มีสิทธิ์ให้ทบทวน"
+   },
+   {
+    "key": "B",
+    "en": "Deprovisioning, review, provisioning, roles definition",
+    "th": "ยกเลิกสิทธิ์, ทบทวน, จัดสรรสิทธิ์, กำหนดบทบาท",
+    "why_th": "ผิด เรียงกลับด้านทั้งหมด"
+   },
+   {
+    "key": "C",
+    "en": "Roles definition, provisioning, review, deprovisioning",
+    "th": "กำหนดบทบาท, จัดสรรสิทธิ์, ทบทวน, ยกเลิกสิทธิ์",
+    "why_th": "ถูก กำหนดก่อน ให้สิทธิ์ ตรวจซ้ำ แล้วถอนเมื่อเลิกใช้"
+   },
+   {
+    "key": "D",
+    "en": "Provisioning, roles definition, deprovisioning, review",
+    "th": "จัดสรรสิทธิ์, กำหนดบทบาท, ยกเลิกสิทธิ์, ทบทวน",
+    "why_th": "ผิด ต้องรู้ก่อนว่าบทบาทต้องใช้สิทธิ์อะไร"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "**จำ:** define, grant, check, remove = กำหนด ให้ ตรวจ ถอน หัวข้อนี้อยู่ใน outline ฉบับกันยายน 2026 ข้อ 3.1",
+  "source": {
+   "name": "SaveMyCert, CC Sample Questions (แปลไทยและย่อคำอธิบาย)",
+   "url": "https://github.com/savemycert/isc2-cc-study-guide",
+   "license": "CC BY 4.0"
+  }
+ },
+ {
+  "id": "cc-d3-002",
+  "topics": [
+   "cc-d3-iam"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "In the Joiner-Mover-Leaver (JML) model, which identity life cycle activity corresponds to the Joiner event?",
+  "stem_th": "ในโมเดล Joiner-Mover-Leaver (JML) กิจกรรมใดใน identity life cycle ตรงกับเหตุการณ์ Joiner",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Revoking access left over from the person's previous role",
+    "th": "เพิกถอนสิทธิ์ที่ค้างจากตำแหน่งเดิม",
+    "why_th": "ผิด เป็นเรื่องของ Mover"
+   },
+   {
+    "key": "B",
+    "en": "Creating an account with the access that its role defines",
+    "th": "สร้างบัญชีพร้อมสิทธิ์ตามที่บทบาทกำหนด",
+    "why_th": "ถูก คนเข้าใหม่ต้องได้บัญชีและสิทธิ์"
+   },
+   {
+    "key": "C",
+    "en": "Disabling the account and removing its group memberships",
+    "th": "ปิดบัญชีและถอดออกจากกลุ่ม",
+    "why_th": "ผิด เป็นเรื่องของ Leaver"
+   },
+   {
+    "key": "D",
+    "en": "Confirming the account's access during a periodic review",
+    "th": "ยืนยันสิทธิ์ของบัญชีในการทบทวนตามรอบ",
+    "why_th": "ผิด เป็นการ review บัญชีที่มีอยู่แล้ว"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "Joiner = provisioning, Mover = ทบทวนและปรับสิทธิ์, Leaver = deprovisioning",
+  "source": {
+   "name": "SaveMyCert, CC Sample Questions (แปลไทยและย่อคำอธิบาย)",
+   "url": "https://github.com/savemycert/isc2-cc-study-guide",
+   "license": "CC BY 4.0"
+  }
+ },
+ {
+  "id": "cc-d3-003",
+  "topics": [
+   "cc-d3-iam"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "Which statement BEST describes the principle of least privilege (PoLP)?",
+  "stem_th": "ข้อความใดอธิบายหลัก least privilege (PoLP) ได้ดีที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "The system grants access by comparing security labels with clearances",
+    "th": "ระบบให้สิทธิ์โดยเทียบป้ายความลับกับระดับการเข้าถึงของผู้ใช้",
+    "why_th": "ผิด เป็น mandatory access control"
+   },
+   {
+    "key": "B",
+    "en": "Users receive the access they are likely to need in future roles",
+    "th": "ผู้ใช้ได้สิทธิ์ที่น่าจะต้องใช้ในตำแหน่งอนาคต",
+    "why_th": "ผิด เป็นการให้สิทธิ์เกินจำเป็น"
+   },
+   {
+    "key": "C",
+    "en": "Users receive the minimum access their current job duties require",
+    "th": "ผู้ใช้ได้สิทธิ์น้อยที่สุดเท่าที่งานปัจจุบันต้องใช้",
+    "why_th": "ถูก ตรงตามนิยาม"
+   },
+   {
+    "key": "D",
+    "en": "Sensitive processes are divided between two or more different people",
+    "th": "แบ่งกระบวนการสำคัญให้คนสองคนขึ้นไป",
+    "why_th": "ผิด เป็น separation of duties"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "คำสำคัญคือ **minimum** และ **current** ให้เท่าที่ต้องใช้ตอนนี้ ไม่ให้เผื่อ",
+  "source": {
+   "name": "SaveMyCert, CC Sample Questions (แปลไทยและย่อคำอธิบาย)",
+   "url": "https://github.com/savemycert/isc2-cc-study-guide",
+   "license": "CC BY 4.0"
+  }
+ },
+ {
+  "id": "cc-d3-004",
+  "topics": [
+   "cc-d3-iam"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "A contractor starts on Monday. IT verifies her identity, creates her account, and assigns the access profile already approved for the contractor role. Which identity life cycle phase does this describe?",
+  "stem_th": "ผู้รับจ้างเริ่มงานวันจันทร์ ฝ่าย IT ยืนยันตัวตน สร้างบัญชี และให้ชุดสิทธิ์ที่อนุมัติไว้แล้วสำหรับบทบาทผู้รับจ้าง ขั้นตอนนี้อยู่ในช่วงใดของ identity life cycle",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Provisioning",
+    "th": "การจัดสรรบัญชีและสิทธิ์ (Provisioning)",
+    "why_th": "ถูก เป็นการสร้างบัญชีและให้สิทธิ์แก่คนใหม่"
+   },
+   {
+    "key": "B",
+    "en": "Deprovisioning",
+    "th": "การยกเลิกบัญชีและสิทธิ์ (Deprovisioning)",
+    "why_th": "ผิด เป็นการถอนสิทธิ์"
+   },
+   {
+    "key": "C",
+    "en": "Review",
+    "th": "การทบทวน (Review)",
+    "why_th": "ผิด ใช้กับสิทธิ์ที่มีอยู่แล้ว"
+   },
+   {
+    "key": "D",
+    "en": "Roles definition",
+    "th": "การกำหนดบทบาท (Roles definition)",
+    "why_th": "ผิด บทบาทถูกกำหนดและอนุมัติไว้ก่อนแล้ว ครั้งนี้เพียงนำมาใช้"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "ตัวหลอกคือ roles definition เพราะโจทย์พูดถึงบทบาท แต่คำว่า **already approved** บอกว่าขั้นนั้นจบไปแล้ว",
+  "source": {
+   "name": "SaveMyCert, CC Sample Questions (แปลไทยและย่อคำอธิบาย)",
+   "url": "https://github.com/savemycert/isc2-cc-study-guide",
+   "license": "CC BY 4.0"
+  }
+ },
+ {
+  "id": "cc-d3-005",
+  "topics": [
+   "cc-d3-iam"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "A file owner on a shared drive personally decides to grant \"read\" access to a colleague for a specific folder, without needing IT or a central authority's approval. This access control model is:",
+  "stem_th": "เจ้าของไฟล์บน shared drive ตัดสินใจให้สิทธิ์อ่านโฟลเดอร์หนึ่งแก่เพื่อนร่วมงานด้วยตัวเอง โดยไม่ต้องขออนุมัติจาก IT หรือส่วนกลาง นี่คือ access control model ใด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Discretionary Access Control",
+    "th": "Discretionary Access Control (DAC)",
+    "why_th": "ถูก เจ้าของข้อมูลตัดสินใจเอง"
+   },
+   {
+    "key": "B",
+    "en": "Mandatory Access Control",
+    "th": "Mandatory Access Control (MAC)",
+    "why_th": "ผิด MAC ควบคุมโดยส่วนกลางตามป้ายความลับ"
+   },
+   {
+    "key": "C",
+    "en": "Role-Based Access Control",
+    "th": "Role-Based Access Control (RBAC)",
+    "why_th": "ผิด RBAC ให้สิทธิ์ตามบทบาทงาน"
+   },
+   {
+    "key": "D",
+    "en": "Attribute-Based Access Control",
+    "th": "Attribute-Based Access Control (ABAC)",
+    "why_th": "ผิด ABAC ใช้หลายเงื่อนไข เช่น แผนก อุปกรณ์ เวลา"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "**Discretionary** แปลว่าตามดุลยพินิจ คำใบ้คือ *owner decides*",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  }
+ },
+ {
+  "id": "cc-d3-006",
+  "topics": [
+   "cc-d3-iam"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "A defense contractor's classified document management system assigns \"Top Secret,\" \"Secret,\" and \"Confidential\" labels to files, and users can only access documents at or below their assigned clearance level, as set centrally by security administrators. This is:",
+  "stem_th": "ระบบเอกสารลับของผู้รับเหมาด้านกลาโหมติดป้าย Top Secret, Secret และ Confidential ผู้ใช้เปิดได้เฉพาะเอกสารที่ไม่เกินระดับ clearance ของตน ซึ่งผู้ดูแลส่วนกลางเป็นผู้กำหนด นี่คือแบบใด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Discretionary Access Control",
+    "th": "Discretionary Access Control (DAC)",
+    "why_th": "ผิด ผู้ใช้หรือเจ้าของไฟล์ไม่ได้ตัดสินใจเอง"
+   },
+   {
+    "key": "B",
+    "en": "Role-Based Access Control",
+    "th": "Role-Based Access Control (RBAC)",
+    "why_th": "ผิด ไม่ได้ใช้บทบาทงานเป็นตัวตัดสิน"
+   },
+   {
+    "key": "C",
+    "en": "Rule-Based Access Control",
+    "th": "Rule-Based Access Control",
+    "why_th": "ผิด ใช้กฎทั่วไป เช่น กฎ firewall ไม่ใช่ป้ายกับ clearance"
+   },
+   {
+    "key": "D",
+    "en": "Mandatory Access Control",
+    "th": "Mandatory Access Control (MAC)",
+    "why_th": "ถูก ใช้ป้ายเทียบกับ clearance และบังคับจากส่วนกลาง"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "เห็น **label** กับ **clearance** คู่กัน ให้นึกถึง **MAC** ซึ่งพบบ่อยในหน่วยงานทหารและรัฐบาล",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  }
+ },
+ {
+  "id": "cc-d3-007",
+  "topics": [
+   "cc-d3-iam"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "A company's accounts payable clerk can both create new vendor records and approve payments to those vendors without any second review. A fraud investigation later reveals this clerk created a fake vendor and paid themselves. Which control failure enabled this?",
+  "stem_th": "พนักงานบัญชีเจ้าหนี้สร้างข้อมูลผู้ขายใหม่ได้และอนุมัติจ่ายเงินให้ผู้ขายนั้นได้เองโดยไม่มีคนตรวจ ต่อมาพบว่าพนักงานสร้างผู้ขายปลอมแล้วจ่ายเงินให้ตัวเอง ความบกพร่องของ control ใดเปิดช่องให้เกิดเหตุนี้",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Lack of least privilege",
+    "th": "ขาดหลัก least privilege",
+    "why_th": "ไม่ใช่คำตอบที่ดีที่สุด ปัญหาหลักคือสองงานที่ขัดกันอยู่ที่คนเดียว"
+   },
+   {
+    "key": "B",
+    "en": "Lack of separation of duties",
+    "th": "ขาดการแบ่งแยกหน้าที่ (Separation of duties)",
+    "why_th": "ถูก คนเดียวไม่ควรทำทั้งสร้างผู้ขายและอนุมัติจ่าย"
+   },
+   {
+    "key": "C",
+    "en": "Lack of defense in depth",
+    "th": "ขาด defense in depth",
+    "why_th": "ผิด หมายถึงการป้องกันหลายชั้น กว้างเกินไปสำหรับโจทย์นี้"
+   },
+   {
+    "key": "D",
+    "en": "Lack of non-repudiation",
+    "th": "ขาด non-repudiation",
+    "why_th": "ผิด ไม่ใช่เรื่องการปฏิเสธการกระทำ"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "**Separation of duties** แบ่งงานสำคัญให้หลายคน การทุจริตจึงต้องร่วมมือกันมากกว่าหนึ่งคน (collusion)",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  }
+ },
+ {
+  "id": "cc-d3-008",
+  "topics": [
+   "cc-d3-iam"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "To log into the company VPN, an employee must enter their password and then approve a push notification sent to their registered smartphone. This combination is an example of:",
+  "stem_th": "พนักงานเข้า VPN บริษัทโดยใส่รหัสผ่าน แล้วกดอนุมัติแจ้งเตือนที่ส่งไปยังสมาร์ตโฟนที่ลงทะเบียนไว้ การรวมกันนี้คืออะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Single-factor authentication",
+    "th": "การยืนยันตัวตนปัจจัยเดียว",
+    "why_th": "ผิด ใช้สองปัจจัย"
+   },
+   {
+    "key": "B",
+    "en": "Single sign-on",
+    "th": "Single sign-on (SSO)",
+    "why_th": "ผิด คือการล็อกอินครั้งเดียวแล้วใช้ได้หลายระบบ"
+   },
+   {
+    "key": "C",
+    "en": "Two-factor (multi-factor) authentication",
+    "th": "การยืนยันตัวตนหลายปัจจัย (MFA)",
+    "why_th": "ถูก สิ่งที่รู้ (รหัสผ่าน) และสิ่งที่มี (โทรศัพท์)"
+   },
+   {
+    "key": "D",
+    "en": "Federated identity",
+    "th": "Federated identity",
+    "why_th": "ผิด คือการใช้ตัวตนข้ามองค์กร"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "ปัจจัยต้อง **ต่างประเภทกัน** คือ สิ่งที่รู้ สิ่งที่มี สิ่งที่เป็น รหัสผ่านกับ PIN เป็นสิ่งที่รู้ทั้งคู่ จึงไม่ใช่ MFA",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  }
+ },
+ {
+  "id": "cc-d3-009",
+  "topics": [
+   "cc-d3-iam"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "During a security review, it's discovered that dozens of employees who changed departments over the past two years still retain access rights from their previous roles, resulting in excessive accumulated permissions. This situation is best described as a failure to:",
+  "stem_th": "การตรวจสอบพบว่าพนักงานหลายสิบคนที่ย้ายแผนกในสองปีที่ผ่านมายังมีสิทธิ์จากตำแหน่งเดิม ทำให้สิทธิ์สะสมเกินจำเป็น สถานการณ์นี้คือความล้มเหลวในเรื่องใด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Conduct periodic access recertification and update permissions upon role change",
+    "th": "ทบทวนสิทธิ์ตามรอบ และปรับสิทธิ์เมื่อเปลี่ยนบทบาท",
+    "why_th": "ถูก สิทธิ์เดิมควรถูกถอนเมื่อย้ายงาน"
+   },
+   {
+    "key": "B",
+    "en": "Enforce mandatory access control",
+    "th": "บังคับใช้ mandatory access control",
+    "why_th": "ผิด ไม่ใช่เรื่องของป้ายความลับ"
+   },
+   {
+    "key": "C",
+    "en": "Implement biometric authentication",
+    "th": "ใช้การยืนยันตัวตนด้วยชีวมิติ",
+    "why_th": "ผิด การยืนยันตัวตนไม่ได้แก้เรื่องสิทธิ์เกิน"
+   },
+   {
+    "key": "D",
+    "en": "Enforce dual control",
+    "th": "บังคับใช้ dual control",
+    "why_th": "ผิด คือการต้องใช้คนสองคนทำงานหนึ่งพร้อมกัน"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "การสะสมสิทธิ์แบบนี้เรียกว่า **privilege creep** แก้ด้วย access review ตามรอบ และถอนสิทธิ์เดิมทันทีเมื่อย้ายตำแหน่ง",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  }
+ },
+ {
+  "id": "cc-d3-010",
+  "topics": [
+   "cc-d3-iam"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "An employee moves from finance to marketing. Which action BEST follows the principle of least privilege?",
+  "stem_th": "พนักงานย้ายจากฝ่ายการเงินไปฝ่ายการตลาด การกระทำใดเป็นไปตามหลัก least privilege มากที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Add the marketing access and keep the finance access as a backup",
+    "th": "เพิ่มสิทธิ์การตลาด และเก็บสิทธิ์การเงินไว้เผื่อ",
+    "why_th": "ผิด ทำให้เกิด privilege creep"
+   },
+   {
+    "key": "B",
+    "en": "Leave the access unchanged until the next annual review",
+    "th": "คงสิทธิ์เดิมไว้จนถึงรอบทบทวนประจำปี",
+    "why_th": "ผิด สิทธิ์เกินจะค้างอยู่นาน"
+   },
+   {
+    "key": "C",
+    "en": "Remove the finance access and grant only what the marketing role needs",
+    "th": "ถอนสิทธิ์ฝ่ายการเงิน และให้เฉพาะสิทธิ์ที่งานการตลาดต้องใช้",
+    "why_th": "ถูก สิทธิ์ตรงกับงานปัจจุบันเท่านั้น"
+   },
+   {
+    "key": "D",
+    "en": "Share a marketing colleague's account until access is approved",
+    "th": "ใช้บัญชีของเพื่อนฝ่ายการตลาดไปก่อน",
+    "why_th": "ผิด การใช้บัญชีร่วมทำให้ระบุผู้กระทำไม่ได้"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "เหตุการณ์ **Mover** ต้องทำสองอย่างคู่กัน คือถอนของเดิมและให้ของใหม่ คนมักลืมข้อแรก",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d3-011",
+  "topics": [
+   "cc-d3-iam"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "An administrator is dismissed for suspected data theft. What should be done with the user account FIRST?",
+  "stem_th": "ผู้ดูแลระบบถูกเลิกจ้างเพราะสงสัยว่าขโมยข้อมูล ควรทำอะไรกับบัญชีผู้ใช้เป็นอันดับแรก",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Disable the account immediately and preserve its data",
+    "th": "ปิดการใช้งานบัญชีทันทีและเก็บรักษาข้อมูลไว้",
+    "why_th": "ถูก หยุดการเข้าถึงและยังมีหลักฐานให้สอบสวน"
+   },
+   {
+    "key": "B",
+    "en": "Delete the account and all of its files",
+    "th": "ลบบัญชีและไฟล์ทั้งหมด",
+    "why_th": "ผิด อาจทำลายหลักฐาน"
+   },
+   {
+    "key": "C",
+    "en": "Reset the password at the end of the month",
+    "th": "เปลี่ยนรหัสผ่านตอนสิ้นเดือน",
+    "why_th": "ผิด ช้าเกินไป และสิทธิ์ยังอยู่"
+   },
+   {
+    "key": "D",
+    "en": "Move the account to a different department",
+    "th": "ย้ายบัญชีไปแผนกอื่น",
+    "why_th": "ผิด ยังเข้าระบบได้"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "**Disable ก่อน delete** การปิดบัญชีหยุดความเสี่ยงได้ทันที และยังเก็บหลักฐานไว้ โดยเฉพาะบัญชีสิทธิ์สูง",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d3-012",
+  "topics": [
+   "cc-d3-iam"
+  ],
+  "type": "multiple",
+  "difficulty": 2,
+  "stem_en": "Which TWO combinations qualify as multi-factor authentication? (Choose two.)",
+  "stem_th": "การรวมกันแบบใดนับเป็น multi-factor authentication (เลือกสองข้อ)",
+  "choices": [
+   {
+    "key": "A",
+    "en": "A password and a hardware security key",
+    "th": "รหัสผ่านและ security key",
+    "why_th": "ถูก สิ่งที่รู้ + สิ่งที่มี"
+   },
+   {
+    "key": "B",
+    "en": "A password and a PIN",
+    "th": "รหัสผ่านและ PIN",
+    "why_th": "ผิด เป็นสิ่งที่รู้ทั้งคู่"
+   },
+   {
+    "key": "C",
+    "en": "A fingerprint and a face scan",
+    "th": "ลายนิ้วมือและการสแกนใบหน้า",
+    "why_th": "ผิด เป็นสิ่งที่เป็นทั้งคู่"
+   },
+   {
+    "key": "D",
+    "en": "A smart card and a fingerprint",
+    "th": "สมาร์ตการ์ดและลายนิ้วมือ",
+    "why_th": "ถูก สิ่งที่มี + สิ่งที่เป็น"
+   },
+   {
+    "key": "E",
+    "en": "A PIN and the answer to a security question",
+    "th": "PIN และคำตอบของคำถามลับ",
+    "why_th": "ผิด เป็นสิ่งที่รู้ทั้งคู่"
+   }
+  ],
+  "answer": [
+   "A",
+   "D"
+  ],
+  "explanation_th": "นับ **ประเภท** ไม่ใช่นับจำนวน: สิ่งที่รู้ (know), สิ่งที่มี (have), สิ่งที่เป็น (are)",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ }
+]

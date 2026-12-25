@@ -1,0 +1,1028 @@
+[
+ {
+  "id": "cc-d4-001",
+  "topics": [
+   "cc-d4-network-cloud",
+   "network-basics"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "A network switch receives an Ethernet frame and forwards it to the correct port based on the destination MAC address stored in its forwarding table. This occurs at which layer?",
+  "stem_th": "Switch ได้รับ Ethernet frame แล้วส่งต่อไปยัง port ที่ถูกต้องโดยดู MAC address ปลายทางในตารางของตัวเอง เหตุการณ์นี้เกิดที่ชั้นใด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Layer 1",
+    "th": "ชั้น 1",
+    "why_th": "ผิด ชั้น Physical เป็นเรื่องสัญญาณและสาย"
+   },
+   {
+    "key": "B",
+    "en": "Layer 3",
+    "th": "ชั้น 3",
+    "why_th": "ผิด ชั้น Network ใช้ IP address"
+   },
+   {
+    "key": "C",
+    "en": "Layer 4",
+    "th": "ชั้น 4",
+    "why_th": "ผิด ชั้น Transport ใช้ port number ของ TCP/UDP"
+   },
+   {
+    "key": "D",
+    "en": "Layer 2",
+    "th": "ชั้น 2",
+    "why_th": "ถูก ชั้น Data Link ใช้ MAC address และ frame"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "คำสำคัญคือ **frame**, **MAC address** และ **switch** ทั้งหมดอยู่ชั้น 2 ระวังคำว่า port ในโจทย์ หมายถึงช่องเสียบบน switch ไม่ใช่ port ของ TCP",
+  "lesson": "osi-and-tcpip-models",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  }
+ },
+ {
+  "id": "cc-d4-002",
+  "topics": [
+   "cc-d4-network-cloud",
+   "network-basics"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "How many layers does the OSI reference model contain?",
+  "stem_th": "OSI reference model มีกี่ชั้น",
+  "choices": [
+   {
+    "key": "A",
+    "en": "5",
+    "th": "5",
+    "why_th": "ผิด บางตำราใช้โมเดลผสม 5 ชั้น แต่ไม่ใช่ OSI"
+   },
+   {
+    "key": "B",
+    "en": "8",
+    "th": "8",
+    "why_th": "ผิด OSI จบที่ชั้น 7"
+   },
+   {
+    "key": "C",
+    "en": "4",
+    "th": "4",
+    "why_th": "ผิด เป็นของ TCP/IP model"
+   },
+   {
+    "key": "D",
+    "en": "7",
+    "th": "7",
+    "why_th": "ถูก Physical, Data Link, Network, Transport, Session, Presentation, Application"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "OSI = 7 ชั้น, TCP/IP = 4 ชั้น",
+  "lesson": "osi-and-tcpip-models",
+  "source": {
+   "name": "SaveMyCert, CC Sample Questions (แปลไทยและย่อคำอธิบาย)",
+   "url": "https://github.com/savemycert/isc2-cc-study-guide",
+   "license": "CC BY 4.0"
+  }
+ },
+ {
+  "id": "cc-d4-003",
+  "topics": [
+   "cc-d4-network-cloud",
+   "network-basics"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "Which OSI layer is responsible for logical addressing and for choosing the path a packet takes toward a destination on a different subnet?",
+  "stem_th": "OSI ชั้นใดรับผิดชอบที่อยู่เชิงตรรกะ และเลือกเส้นทางให้ packet ไปยังปลายทางที่อยู่คนละ subnet",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Layer 3, Network",
+    "th": "ชั้น 3 Network",
+    "why_th": "ถูก ใช้ IP address และ routing"
+   },
+   {
+    "key": "B",
+    "en": "Layer 7, Application",
+    "th": "ชั้น 7 Application",
+    "why_th": "ผิด เป็นโปรโตคอลของโปรแกรม เช่น HTTP และ DNS"
+   },
+   {
+    "key": "C",
+    "en": "Layer 4, Transport",
+    "th": "ชั้น 4 Transport",
+    "why_th": "ผิด ส่งระหว่างโปรแกรมด้วย TCP/UDP และ port"
+   },
+   {
+    "key": "D",
+    "en": "Layer 2, Data Link",
+    "th": "ชั้น 2 Data Link",
+    "why_th": "ผิด ใช้ MAC address ภายในเครือข่ายเดียวกัน"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "**Logical address** คือ IP address และการเลือกเส้นทางคือ routing ทั้งคู่อยู่ชั้น 3 ส่วนชั้น 2 เป็นตัวหลอกเพราะมีที่อยู่เหมือนกัน แต่เป็น MAC",
+  "lesson": "osi-and-tcpip-models",
+  "source": {
+   "name": "SaveMyCert, CC Sample Questions (แปลไทยและย่อคำอธิบาย)",
+   "url": "https://github.com/savemycert/isc2-cc-study-guide",
+   "license": "CC BY 4.0"
+  }
+ },
+ {
+  "id": "cc-d4-004",
+  "topics": [
+   "cc-d4-network-cloud",
+   "network-basics"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "What is the PRIMARY security benefit of dividing a network into separate segments?",
+  "stem_th": "ประโยชน์ด้านความปลอดภัยหลักของการแบ่งเครือข่ายเป็นส่วน ๆ คืออะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "It confines an attacker to the zone where they first got in",
+    "th": "จำกัดผู้โจมตีให้อยู่ในโซนที่เข้ามาครั้งแรก",
+    "why_th": "ถูก ลด lateral movement และขอบเขตความเสียหาย"
+   },
+   {
+    "key": "B",
+    "en": "It encrypts traffic so that captured packets are unreadable",
+    "th": "เข้ารหัส traffic ให้ packet ที่ถูกดักอ่านไม่ได้",
+    "why_th": "ผิด เป็นหน้าที่ของ encryption"
+   },
+   {
+    "key": "C",
+    "en": "It adds redundant paths so one failed link does not cause an outage",
+    "th": "เพิ่มเส้นทางสำรอง ลิงก์เดียวเสียระบบจึงไม่ล่ม",
+    "why_th": "ผิด เป็นเรื่อง redundancy"
+   },
+   {
+    "key": "D",
+    "en": "It authenticates each user before a request is allowed",
+    "th": "ยืนยันตัวตนผู้ใช้ก่อนอนุญาตทุกคำขอ",
+    "why_th": "ผิด เป็นแนวทาง Zero Trust และ identity"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "Segmentation ไม่ได้ป้องกันการถูกเจาะครั้งแรก แต่กันไม่ให้ลาม ถ้าเห็น *lateral movement*, *contain* หรือ *blast radius* ให้นึกถึงข้อนี้",
+  "lesson": "segmentation-zero-trust",
+  "source": {
+   "name": "SaveMyCert, CC Sample Questions (แปลไทยและย่อคำอธิบาย)",
+   "url": "https://github.com/savemycert/isc2-cc-study-guide",
+   "license": "CC BY 4.0"
+  }
+ },
+ {
+  "id": "cc-d4-005",
+  "topics": [
+   "cc-d4-network-cloud",
+   "network-basics"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "A small office has 20 devices but only one public IP address from its ISP. All devices can access the internet simultaneously because the router translates their private internal addresses to the single public address. This technology is:",
+  "stem_th": "สำนักงานเล็กมี 20 เครื่องแต่ได้ public IP เดียวจาก ISP ทุกเครื่องใช้อินเทอร์เน็ตพร้อมกันได้เพราะ router แปลง private address เป็น public address เดียว เทคโนโลยีนี้คืออะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "DHCP",
+    "th": "DHCP",
+    "why_th": "ผิด ใช้แจก IP ให้เครื่อง"
+   },
+   {
+    "key": "B",
+    "en": "NAT",
+    "th": "NAT",
+    "why_th": "ถูก แปลงที่อยู่ระหว่าง private กับ public"
+   },
+   {
+    "key": "C",
+    "en": "DNS",
+    "th": "DNS",
+    "why_th": "ผิด ใช้แปลงชื่อเป็น IP"
+   },
+   {
+    "key": "D",
+    "en": "VLAN tagging",
+    "th": "VLAN tagging",
+    "why_th": "ผิด ใช้แยก VLAN บน switch"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "คำสำคัญคือ **translates private addresses to public** การให้หลายเครื่องใช้ IP เดียวโดยแยกด้วย port มีชื่อเฉพาะว่า PAT ซึ่งเป็น NAT แบบหนึ่ง",
+  "lesson": "ip-addressing",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  }
+ },
+ {
+  "id": "cc-d4-006",
+  "topics": [
+   "cc-d4-network-cloud",
+   "network-basics"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "When an employee types \"www.company.com\" into their browser, a service translates that name into the corresponding IP address so the browser can connect to the correct server. This service is:",
+  "stem_th": "เมื่อพนักงานพิมพ์ “www.company.com” ในเบราว์เซอร์ บริการหนึ่งจะแปลงชื่อนั้นเป็น IP address เพื่อให้เชื่อมต่อ server ที่ถูกต้อง บริการนี้คืออะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "DHCP",
+    "th": "DHCP",
+    "why_th": "ผิด แจก IP ให้เครื่องของเรา"
+   },
+   {
+    "key": "B",
+    "en": "ARP",
+    "th": "ARP",
+    "why_th": "ผิด แปลง IP เป็น MAC"
+   },
+   {
+    "key": "C",
+    "en": "DNS",
+    "th": "DNS",
+    "why_th": "ถูก แปลงชื่อเป็น IP"
+   },
+   {
+    "key": "D",
+    "en": "NAT",
+    "th": "NAT",
+    "why_th": "ผิด แปลง IP หนึ่งเป็นอีก IP หนึ่ง"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "ชื่อเป็น IP = **DNS**, IP เป็น MAC = **ARP**, ขอ IP ให้เครื่อง = **DHCP**",
+  "lesson": "mac-arp-dhcp-dns",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  }
+ },
+ {
+  "id": "cc-d4-007",
+  "topics": [
+   "cc-d4-network-cloud",
+   "network-basics"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "When a new laptop connects to the corporate network, it automatically receives an IP address, subnet mask, default gateway, and DNS server settings without any manual configuration. This is enabled by:",
+  "stem_th": "โน้ตบุ๊กใหม่ต่อเครือข่ายบริษัทแล้วได้รับ IP address, subnet mask, default gateway และค่า DNS server โดยอัตโนมัติ สิ่งใดทำให้เกิดขึ้นได้",
+  "choices": [
+   {
+    "key": "A",
+    "en": "DHCP",
+    "th": "DHCP",
+    "why_th": "ถูก แจกค่าเครือข่ายให้อัตโนมัติ"
+   },
+   {
+    "key": "B",
+    "en": "DNS",
+    "th": "DNS",
+    "why_th": "ผิด DNS เป็นหนึ่งในค่าที่ได้รับ ไม่ใช่ผู้แจก"
+   },
+   {
+    "key": "C",
+    "en": "ARP",
+    "th": "ARP",
+    "why_th": "ผิด ใช้หา MAC address"
+   },
+   {
+    "key": "D",
+    "en": "SNMP",
+    "th": "SNMP",
+    "why_th": "ผิด ใช้เฝ้าดูและจัดการอุปกรณ์เครือข่าย"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "คำใบ้คือ **automatically receives an IP address** ขั้นตอนของ DHCP จำว่า DORA: Discover, Offer, Request, Acknowledge",
+  "lesson": "mac-arp-dhcp-dns",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  }
+ },
+ {
+  "id": "cc-d4-008",
+  "topics": [
+   "cc-d4-network-cloud",
+   "network-basics"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "A device needs to send data to another device on the same local network and must first determine which physical (MAC) address corresponds to the destination's known IP address. This lookup uses:",
+  "stem_th": "อุปกรณ์ต้องส่งข้อมูลให้อีกเครื่องในเครือข่ายเดียวกัน จึงต้องหาก่อนว่า MAC address ใดตรงกับ IP address ปลายทางที่รู้อยู่แล้ว การค้นหานี้ใช้อะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "DNS",
+    "th": "DNS",
+    "why_th": "ผิด แปลงชื่อเป็น IP"
+   },
+   {
+    "key": "B",
+    "en": "DHCP",
+    "th": "DHCP",
+    "why_th": "ผิด แจก IP"
+   },
+   {
+    "key": "C",
+    "en": "SNMP",
+    "th": "SNMP",
+    "why_th": "ผิด ใช้จัดการอุปกรณ์"
+   },
+   {
+    "key": "D",
+    "en": "ARP",
+    "th": "ARP",
+    "why_th": "ถูก หา MAC จาก IP ที่รู้แล้ว"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "รู้ **IP** อยากได้ **MAC** ใช้ **ARP** เสมอ ใช้ได้เฉพาะภายใน LAN เดียวกัน",
+  "lesson": "mac-arp-dhcp-dns",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  }
+ },
+ {
+  "id": "cc-d4-009",
+  "topics": [
+   "cc-d4-network-cloud",
+   "network-basics"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "A network administrator disables Telnet access to all network switches and routers, replacing it with a protocol that encrypts the administrative session and credentials. This replacement protocol is:",
+  "stem_th": "ผู้ดูแลเครือข่ายปิด Telnet บน switch และ router ทั้งหมด แล้วใช้โปรโตคอลที่เข้ารหัส session และรหัสผ่านของผู้ดูแลแทน โปรโตคอลนั้นคืออะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "FTP",
+    "th": "FTP",
+    "why_th": "ผิด ใช้ส่งไฟล์และไม่เข้ารหัส"
+   },
+   {
+    "key": "B",
+    "en": "SSH",
+    "th": "SSH",
+    "why_th": "ถูก ควบคุมเครื่องระยะไกลแบบเข้ารหัส ใช้ port 22"
+   },
+   {
+    "key": "C",
+    "en": "HTTP",
+    "th": "HTTP",
+    "why_th": "ผิด ไม่เข้ารหัส"
+   },
+   {
+    "key": "D",
+    "en": "SNMP v1",
+    "th": "SNMP v1",
+    "why_th": "ผิด ใช้เฝ้าดูอุปกรณ์ และเวอร์ชันนี้ไม่เข้ารหัส"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "Telnet (port 23) ส่งรหัสผ่านเป็นข้อความธรรมดา ให้เปลี่ยนเป็น **SSH (port 22)**",
+  "lesson": "tcp-udp-ports",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  }
+ },
+ {
+  "id": "cc-d4-010",
+  "topics": [
+   "cc-d4-network-cloud",
+   "network-basics"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "A SOC receives an alert from a monitoring tool indicating a potential SQL injection attempt against a web server, but the tool takes no action to stop the traffic — it only logs and alerts. This tool is most likely a(n):",
+  "stem_th": "SOC ได้รับแจ้งเตือนว่าอาจมีการทำ SQL injection กับ web server แต่เครื่องมือไม่ได้หยุด traffic เพียงบันทึกและแจ้งเตือน เครื่องมือนี้น่าจะเป็นอะไรมากที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "IPS",
+    "th": "IPS",
+    "why_th": "ผิด IPS จะปิดกั้นด้วย"
+   },
+   {
+    "key": "B",
+    "en": "Next-gen firewall in blocking mode",
+    "th": "Next-gen firewall ในโหมดปิดกั้น",
+    "why_th": "ผิด โหมดนี้จะหยุด traffic"
+   },
+   {
+    "key": "C",
+    "en": "IDS",
+    "th": "IDS",
+    "why_th": "ถูก ตรวจจับและแจ้งเตือนเท่านั้น"
+   },
+   {
+    "key": "D",
+    "en": "VPN concentrator",
+    "th": "VPN concentrator",
+    "why_th": "ผิด ใช้รับการเชื่อมต่อ VPN จำนวนมาก"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "**D**etection ตรวจพบ ส่วน **P**revention ป้องกัน คำใบ้คือ *takes no action to stop*",
+  "lesson": "firewall-ids-vpn",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  }
+ },
+ {
+  "id": "cc-d4-011",
+  "topics": [
+   "cc-d4-network-cloud",
+   "network-basics"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "Two branch offices establish a permanent, encrypted connection between their respective firewalls so that devices on both networks can communicate securely as if on the same network, without individual users initiating VPN connections. This is a:",
+  "stem_th": "สองสาขาตั้งการเชื่อมต่อแบบเข้ารหัสถาวรระหว่าง firewall ของแต่ละฝั่ง อุปกรณ์ทั้งสองเครือข่ายจึงคุยกันได้อย่างปลอดภัยโดยผู้ใช้ไม่ต้องเปิด VPN เอง นี่คืออะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Site-to-site VPN",
+    "th": "Site-to-site VPN",
+    "why_th": "ถูก เชื่อมเครือข่ายกับเครือข่าย"
+   },
+   {
+    "key": "B",
+    "en": "Remote-access VPN",
+    "th": "Remote-access VPN",
+    "why_th": "ผิด เชื่อมผู้ใช้ทีละคนเข้าองค์กร"
+   },
+   {
+    "key": "C",
+    "en": "Split-tunnel VPN",
+    "th": "Split-tunnel VPN",
+    "why_th": "ผิด บอกวิธีแบ่ง traffic ไม่ใช่การเชื่อมสองสาขา"
+   },
+   {
+    "key": "D",
+    "en": "SSL VPN for individual users",
+    "th": "SSL VPN สำหรับผู้ใช้รายบุคคล",
+    "why_th": "ผิด ผู้ใช้ต้องเชื่อมต่อเอง"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "ดูที่ปลายทั้งสองข้าง firewall กับ firewall = **site-to-site**, ผู้ใช้กับองค์กร = **remote access**",
+  "lesson": "firewall-ids-vpn",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  }
+ },
+ {
+  "id": "cc-d4-012",
+  "topics": [
+   "cc-d4-network-cloud",
+   "network-basics"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "Malware on a laptop sends stolen data to an attacker over TCP port 443. The port-based firewall allows the traffic. Which control would BEST distinguish this traffic from normal web browsing?",
+  "stem_th": "มัลแวร์บนโน้ตบุ๊กส่งข้อมูลที่ขโมยไปให้ผู้โจมตีผ่าน TCP port 443 และ firewall แบบดู port ปล่อยผ่าน มาตรการใดแยก traffic นี้ออกจากการใช้เว็บปกติได้ดีที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "A rule that blocks all traffic on TCP port 443",
+    "th": "กฎที่ปิดกั้น TCP port 443 ทั้งหมด",
+    "why_th": "ผิด ทำให้เว็บ HTTPS ใช้ไม่ได้ และไม่ได้แยกแยะ traffic"
+   },
+   {
+    "key": "B",
+    "en": "A firewall that performs application-level inspection",
+    "th": "Firewall ที่ตรวจระดับแอปพลิเคชัน",
+    "why_th": "ถูก ดูว่าเป็นแอปหรือพฤติกรรมอะไร ไม่ได้ดูเพียงเลข port"
+   },
+   {
+    "key": "C",
+    "en": "Network address translation on the router",
+    "th": "NAT บน router",
+    "why_th": "ผิด เพียงแปลง IP"
+   },
+   {
+    "key": "D",
+    "en": "A longer DHCP lease time for laptops",
+    "th": "เพิ่มเวลาเช่า IP ของ DHCP",
+    "why_th": "ผิด ไม่เกี่ยวกับการตรวจ traffic"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "การเปิด port 443 คือเปิดให้ทุกอย่างที่วิ่งบน port นั้น **Application filtering** จึงจำเป็น ทั้งนี้ข้อมูลที่เข้ารหัสอาจต้องใช้ TLS inspection ร่วมด้วย",
+  "lesson": "firewall-ids-vpn",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d4-013",
+  "topics": [
+   "cc-d4-network-cloud",
+   "network-basics"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "A company hosts its public-facing website on a server placed in a separate network segment, isolated with firewall rules from the internal corporate network, so that if the web server is compromised, attackers cannot directly reach internal systems. This segment is a:",
+  "stem_th": "บริษัทวางเว็บไซต์สาธารณะบน server ในส่วนเครือข่ายที่แยกออกมา มีกฎ firewall กั้นจากเครือข่ายภายใน หาก web server ถูกเจาะ ผู้โจมตีจะเข้าระบบภายในโดยตรงไม่ได้ ส่วนนี้คืออะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "VLAN only",
+    "th": "VLAN เพียงอย่างเดียว",
+    "why_th": "ผิด VLAN เป็นเทคนิคแบ่ง LAN แต่โซนที่วางบริการสาธารณะมีชื่อเฉพาะ"
+   },
+   {
+    "key": "B",
+    "en": "VPN",
+    "th": "VPN",
+    "why_th": "ผิด เป็นอุโมงค์เข้ารหัส"
+   },
+   {
+    "key": "C",
+    "en": "Honeypot",
+    "th": "Honeypot",
+    "why_th": "ผิด เป็นระบบล่อผู้โจมตี"
+   },
+   {
+    "key": "D",
+    "en": "DMZ",
+    "th": "DMZ",
+    "why_th": "ถูก โซนกั้นระหว่างอินเทอร์เน็ตกับเครือข่ายภายใน"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "**DMZ** หรือ screened subnet ใช้วางสิ่งที่คนนอกต้องเข้าถึง เช่น เว็บและ mail gateway",
+  "lesson": "segmentation-zero-trust",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  }
+ },
+ {
+  "id": "cc-d4-014",
+  "topics": [
+   "cc-d4-network-cloud",
+   "network-basics"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "A company with employees spread across three floors of a building wants to logically separate the Finance department's traffic from the Marketing department's traffic on the same physical switches, without running new cabling. The best solution is:",
+  "stem_th": "บริษัทมีพนักงานกระจายสามชั้น ต้องการแยก traffic ของฝ่ายการเงินกับฝ่ายการตลาดเชิงตรรกะบน switch ชุดเดิมโดยไม่เดินสายใหม่ วิธีใดเหมาะที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "NAT",
+    "th": "NAT",
+    "why_th": "ผิด แปลง IP ไม่ได้แยกฝ่าย"
+   },
+   {
+    "key": "B",
+    "en": "VLANs",
+    "th": "VLAN",
+    "why_th": "ถูก แยกเครือข่ายเชิงตรรกะบนอุปกรณ์เดิม"
+   },
+   {
+    "key": "C",
+    "en": "A cold site",
+    "th": "Cold site",
+    "why_th": "ผิด เป็นสถานที่สำรองยามภัยพิบัติ"
+   },
+   {
+    "key": "D",
+    "en": "A honeypot",
+    "th": "Honeypot",
+    "why_th": "ผิด เป็นระบบล่อผู้โจมตี"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "คำใบ้คือ **logically separate** และ **same physical switches** จึงเป็น VLAN",
+  "lesson": "segmentation-zero-trust",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  }
+ },
+ {
+  "id": "cc-d4-015",
+  "topics": [
+   "cc-d4-network-cloud",
+   "network-basics"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "A financial institution redesigns its network so that every access request — whether from inside or outside the building — must be authenticated and authorized individually, with no location automatically treated as trusted. This approach reflects:",
+  "stem_th": "สถาบันการเงินออกแบบเครือข่ายใหม่ให้ทุกคำขอเข้าถึง ไม่ว่ามาจากในหรือนอกอาคาร ต้องยืนยันตัวตนและตรวจสิทธิ์เป็นรายครั้ง ไม่มีตำแหน่งใดถูกไว้ใจโดยอัตโนมัติ แนวทางนี้คืออะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Perimeter-based security",
+    "th": "ความปลอดภัยแบบเน้นขอบเขต (Perimeter-based)",
+    "why_th": "ผิด แบบนี้ไว้ใจสิ่งที่อยู่ภายใน"
+   },
+   {
+    "key": "B",
+    "en": "Discretionary access control",
+    "th": "Discretionary access control",
+    "why_th": "ผิด คือการที่เจ้าของข้อมูลให้สิทธิ์เอง"
+   },
+   {
+    "key": "C",
+    "en": "A zero trust architecture",
+    "th": "สถาปัตยกรรม Zero Trust",
+    "why_th": "ถูก ตรวจทุกคำขอโดยไม่สนตำแหน่ง"
+   },
+   {
+    "key": "D",
+    "en": "A flat network design",
+    "th": "เครือข่ายแบบแบน (Flat network)",
+    "why_th": "ผิด ทุกเครื่องคุยกันได้หมด ตรงข้ามกับสิ่งที่ต้องการ"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "**Never trust, always verify** คำใบ้คือ *no location automatically treated as trusted*",
+  "lesson": "segmentation-zero-trust",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  }
+ },
+ {
+  "id": "cc-d4-016",
+  "topics": [
+   "cc-d4-network-cloud",
+   "network-basics"
+  ],
+  "type": "single",
+  "difficulty": 3,
+  "stem_en": "A company wants to control traffic between individual virtual servers in the same data center, even when they share a subnet. Which approach BEST meets this need?",
+  "stem_th": "บริษัทต้องการควบคุม traffic ระหว่าง virtual server แต่ละตัวใน data center เดียวกัน แม้อยู่ใน subnet เดียวกัน แนวทางใดเหมาะที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "A single perimeter firewall",
+    "th": "Firewall ตัวเดียวที่ขอบเครือข่าย",
+    "why_th": "ผิด มองไม่เห็น traffic ระหว่างเครื่องภายใน"
+   },
+   {
+    "key": "B",
+    "en": "A site-to-site VPN",
+    "th": "Site-to-site VPN",
+    "why_th": "ผิด ใช้เชื่อมสองเครือข่ายที่อยู่ไกลกัน"
+   },
+   {
+    "key": "C",
+    "en": "Microsegmentation",
+    "th": "Microsegmentation",
+    "why_th": "ถูก กำหนดกฎได้ถึงระดับเครื่องหรือ workload"
+   },
+   {
+    "key": "D",
+    "en": "A guest wireless network",
+    "th": "เครือข่าย Wi-Fi สำหรับแขก",
+    "why_th": "ผิด ใช้แยกผู้มาเยือน"
+   }
+  ],
+  "answer": [
+   "C"
+  ],
+  "explanation_th": "VLAN แยกเป็นกลุ่ม ส่วน **microsegmentation** แยกถึงระดับเครื่อง จึงคุม traffic ภายในกลุ่มเดียวกันได้ และเป็นเครื่องมือสำคัญของ Zero Trust",
+  "lesson": "segmentation-zero-trust",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d4-017",
+  "topics": [
+   "cc-d4-network-cloud",
+   "network-basics"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "A company's IT team is upgrading the office wireless network and wants to select the most secure available protocol, offering stronger protections against offline password-guessing attacks than previous standards. They should choose:",
+  "stem_th": "ทีม IT กำลังอัปเกรด Wi-Fi และต้องการโปรโตคอลที่ปลอดภัยที่สุดที่มี ซึ่งทนต่อการเดารหัสแบบ offline ได้ดีกว่ามาตรฐานก่อนหน้า ควรเลือกอะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "WPA3",
+    "th": "WPA3",
+    "why_th": "ถูก ใช้ SAE ซึ่งทนต่อการเดารหัสแบบ offline"
+   },
+   {
+    "key": "B",
+    "en": "WEP",
+    "th": "WEP",
+    "why_th": "ผิด ถูกเจาะได้ง่าย"
+   },
+   {
+    "key": "C",
+    "en": "WPA",
+    "th": "WPA",
+    "why_th": "ผิด ล้าสมัย"
+   },
+   {
+    "key": "D",
+    "en": "WPA2",
+    "th": "WPA2",
+    "why_th": "ผิด ยังใช้ได้ แต่แบบใช้รหัสร่วมเสี่ยงต่อการเดารหัสแบบ offline"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "ความแข็งแรงเรียงจากน้อยไปมาก: WEP, WPA, WPA2, **WPA3**",
+  "lesson": "wireless-iot-ics",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  }
+ },
+ {
+  "id": "cc-d4-018",
+  "topics": [
+   "cc-d4-network-cloud",
+   "network-basics"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "A factory controller runs an outdated operating system. The vendor no longer provides patches, and the device cannot be replaced this year. What is the BEST way to reduce the risk?",
+  "stem_th": "ตัวควบคุมในโรงงานใช้ OS เก่า ผู้ผลิตไม่ออกแพตช์แล้ว และเปลี่ยนเครื่องภายในปีนี้ไม่ได้ วิธีใดลดความเสี่ยงได้ดีที่สุด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Isolate it on a restricted network segment and monitor its traffic",
+    "th": "แยกไว้ในส่วนเครือข่ายที่จำกัดการเข้าถึง และเฝ้าดู traffic",
+    "why_th": "ถูก เป็น compensating control ที่ทำงานต่อได้"
+   },
+   {
+    "key": "B",
+    "en": "Connect it to the office network so that IT can watch it",
+    "th": "ต่อเข้าเครือข่ายสำนักงานให้ IT ดูแลได้",
+    "why_th": "ผิด เพิ่มช่องทางถูกโจมตี"
+   },
+   {
+    "key": "C",
+    "en": "Take no action, because factory devices are not attacked",
+    "th": "ไม่ต้องทำอะไร เพราะอุปกรณ์โรงงานไม่ถูกโจมตี",
+    "why_th": "ผิด ICS เป็นเป้าหมายจริง"
+   },
+   {
+    "key": "D",
+    "en": "Turn it off permanently until next year",
+    "th": "ปิดถาวรจนถึงปีหน้า",
+    "why_th": "ผิด หยุดการผลิตโดยยังมีทางเลือกที่เหมาะสมกว่า"
+   }
+  ],
+  "answer": [
+   "A"
+  ],
+  "explanation_th": "อุปกรณ์ ICS ที่แพตช์ไม่ได้ให้ **แยก จำกัด และเฝ้าดู** พร้อมวางแผนเปลี่ยนในระยะยาว",
+  "lesson": "wireless-iot-ics",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ },
+ {
+  "id": "cc-d4-019",
+  "topics": [
+   "cc-d4-network-cloud"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "Which essential cloud characteristic allows a customer to provision computing resources automatically, without requiring human interaction with the cloud provider?",
+  "stem_th": "คุณลักษณะสำคัญข้อใดของ cloud ที่ให้ลูกค้าจัดสรรทรัพยากรได้อัตโนมัติ โดยไม่ต้องติดต่อเจ้าหน้าที่ของผู้ให้บริการ",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Measured service",
+    "th": "การวัดปริมาณการใช้ (Measured service)",
+    "why_th": "ผิด เกี่ยวกับการคิดเงินตามการใช้"
+   },
+   {
+    "key": "B",
+    "en": "Broad network access",
+    "th": "เข้าถึงได้ผ่านเครือข่ายอย่างกว้างขวาง (Broad network access)",
+    "why_th": "ผิด เกี่ยวกับการเข้าถึงจากหลายอุปกรณ์"
+   },
+   {
+    "key": "C",
+    "en": "Multi-tenant resource pooling",
+    "th": "การใช้ทรัพยากรร่วมกันของผู้เช่าหลายราย (Resource pooling)",
+    "why_th": "ผิด เกี่ยวกับการแบ่งใช้ฮาร์ดแวร์"
+   },
+   {
+    "key": "D",
+    "en": "On-demand self-service",
+    "th": "บริการตนเองตามต้องการ (On-demand self-service)",
+    "why_th": "ถูก ลูกค้าสั่งใช้เองได้ทันที"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "คุณลักษณะ 5 ข้อตาม NIST: on-demand self-service, broad network access, resource pooling, rapid elasticity, measured service",
+  "source": {
+   "name": "SaveMyCert, CC Sample Questions (แปลไทยและย่อคำอธิบาย)",
+   "url": "https://github.com/savemycert/isc2-cc-study-guide",
+   "license": "CC BY 4.0"
+  }
+ },
+ {
+  "id": "cc-d4-020",
+  "topics": [
+   "cc-d4-network-cloud"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "After migrating to an IaaS provider, a company's security team clarifies with the provider that while the provider secures the physical data center and hypervisor, the company remains responsible for patching its own virtual machine operating systems and securing its data. This division of responsibility is defined by:",
+  "stem_th": "หลังย้ายไปใช้ IaaS ทีมความปลอดภัยตกลงกับผู้ให้บริการว่า ผู้ให้บริการดูแล data center และ hypervisor ส่วนบริษัทต้องแพตช์ OS ของ virtual machine และปกป้องข้อมูลเอง การแบ่งหน้าที่นี้กำหนดโดยอะไร",
+  "choices": [
+   {
+    "key": "A",
+    "en": "The Business Impact Analysis",
+    "th": "การวิเคราะห์ผลกระทบทางธุรกิจ (BIA)",
+    "why_th": "ผิด ใช้หางานสำคัญของธุรกิจ"
+   },
+   {
+    "key": "B",
+    "en": "The Code of Ethics",
+    "th": "จรรยาบรรณ (Code of Ethics)",
+    "why_th": "ผิด เป็นหลักปฏิบัติของผู้ประกอบวิชาชีพ"
+   },
+   {
+    "key": "C",
+    "en": "The RTO/RPO framework",
+    "th": "กรอบ RTO/RPO",
+    "why_th": "ผิด เป็นเป้าหมายการกู้คืน"
+   },
+   {
+    "key": "D",
+    "en": "The shared responsibility model",
+    "th": "Shared responsibility model",
+    "why_th": "ถูก แบ่งความรับผิดชอบระหว่างผู้ให้บริการกับลูกค้า"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "ใน **IaaS** ลูกค้าดูแลมากที่สุด, **PaaS** ลดลง, **SaaS** น้อยที่สุด แต่ข้อมูลและสิทธิ์ผู้ใช้เป็นหน้าที่ลูกค้าเสมอ",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  }
+ },
+ {
+  "id": "cc-d4-021",
+  "topics": [
+   "cc-d4-network-cloud"
+  ],
+  "type": "single",
+  "difficulty": 1,
+  "stem_en": "A startup rents virtual servers from a cloud provider, installing and managing its own operating system, middleware, and applications, while the provider manages the physical hardware, storage, and networking underneath. This cloud service model is:",
+  "stem_th": "สตาร์ตอัปเช่า virtual server จาก cloud แล้วติดตั้งและดูแล OS, middleware และแอปเอง ส่วนผู้ให้บริการดูแลฮาร์ดแวร์ storage และเครือข่ายเบื้องล่าง นี่คือ service model ใด",
+  "choices": [
+   {
+    "key": "A",
+    "en": "SaaS",
+    "th": "SaaS",
+    "why_th": "ผิด ผู้ให้บริการดูแลถึงระดับแอป"
+   },
+   {
+    "key": "B",
+    "en": "IaaS",
+    "th": "IaaS",
+    "why_th": "ถูก เช่าโครงสร้างพื้นฐาน แล้วดูแล OS ขึ้นไปเอง"
+   },
+   {
+    "key": "C",
+    "en": "PaaS",
+    "th": "PaaS",
+    "why_th": "ผิด ผู้ให้บริการดูแล OS และ runtime"
+   },
+   {
+    "key": "D",
+    "en": "FaaS",
+    "th": "FaaS",
+    "why_th": "ผิด ส่งเพียงโค้ดไปให้รัน ไม่ต้องดูแล server"
+   }
+  ],
+  "answer": [
+   "B"
+  ],
+  "explanation_th": "ดูว่าใครดูแล **OS** ถ้าลูกค้าดูแลเองคือ IaaS",
+  "source": {
+   "name": "Mahmoud Noureddine, ISC2 CC Practice Exam (แปลไทย เรียงตัวเลือกใหม่ เขียนคำอธิบายใหม่)",
+   "url": "https://github.com/MahmoudNoureddine/isc2-cc-practice-exam",
+   "license": "MIT"
+  }
+ },
+ {
+  "id": "cc-d4-022",
+  "topics": [
+   "cc-d4-network-cloud"
+  ],
+  "type": "single",
+  "difficulty": 2,
+  "stem_en": "A company uses a SaaS customer management application. Which security task remains the company's responsibility?",
+  "stem_th": "บริษัทใช้แอปจัดการลูกค้าแบบ SaaS งานด้านความปลอดภัยใดยังเป็นหน้าที่ของบริษัท",
+  "choices": [
+   {
+    "key": "A",
+    "en": "Patching the application's source code",
+    "th": "แพตช์โค้ดของแอป",
+    "why_th": "ผิด ผู้ให้บริการ SaaS เป็นผู้ดูแล"
+   },
+   {
+    "key": "B",
+    "en": "Updating the operating system of the servers",
+    "th": "อัปเดต OS ของ server",
+    "why_th": "ผิด ผู้ให้บริการเป็นผู้ดูแล"
+   },
+   {
+    "key": "C",
+    "en": "Guarding the provider's data center",
+    "th": "รักษาความปลอดภัย data center ของผู้ให้บริการ",
+    "why_th": "ผิด ผู้ให้บริการเป็นผู้ดูแล"
+   },
+   {
+    "key": "D",
+    "en": "Managing which users can access the data",
+    "th": "จัดการว่าผู้ใช้คนใดเข้าถึงข้อมูลได้",
+    "why_th": "ถูก ผู้ใช้ สิทธิ์ และข้อมูลเป็นหน้าที่ลูกค้าเสมอ"
+   }
+  ],
+  "answer": [
+   "D"
+  ],
+  "explanation_th": "แม้เป็น SaaS ลูกค้ายังรับผิดชอบ **ข้อมูลและการให้สิทธิ์ผู้ใช้** ข้อมูลรั่วบน cloud หลายครั้งเกิดจากการตั้งสิทธิ์ผิดฝั่งลูกค้า",
+  "source": {
+   "name": "เขียนขึ้นใหม่ตาม ISC2 CC Exam Outline (1 ก.ย. 2026)",
+   "url": null,
+   "license": "original"
+  }
+ }
+]
