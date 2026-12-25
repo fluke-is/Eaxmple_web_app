@@ -34,7 +34,7 @@ export type AttemptItem = {
   };
 };
 export type Attempt = {
-  id: string; mode: 'practice' | 'simulation'; title_th: string; exam: string | null; topic: string | null;
+  id: string; mode: 'practice' | 'simulation'; title_th: string; exam: string | null; topics: string[];
   adaptive: boolean; allow_back: boolean; thai_help: boolean; min_questions: number; max_questions: number;
   started_at: string; finished_at: string | null; seconds_left: number | null; answered: number; items: AttemptItem[];
   result: null | {

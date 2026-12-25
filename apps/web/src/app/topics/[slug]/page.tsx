@@ -42,8 +42,8 @@ export default async function Topic({ params }: Props) {
       )}
       {t.question_count > 0 && (
         <div className="mt-6 flex flex-wrap items-start gap-3">
-          <StartButton body={{ mode: 'practice', topic: t.slug, count: 10 }}>ฝึก {Math.min(10, t.question_count)} ข้อจากหัวข้อนี้</StartButton>
-          <Link className="btn" href={`/practice?topic=${t.slug}`}>ตั้งค่าการฝึกเอง</Link>
+          <StartButton body={{ mode: 'practice', topics: [t.slug], count: 10 }}>ฝึกโจทย์โมดูลนี้ {Math.min(10, t.question_count)} ข้อ</StartButton>
+          <Link className="btn" href={`/practice?topic=${t.slug}`}>เลือกจำนวนและความยาก</Link>
         </div>
       )}
 

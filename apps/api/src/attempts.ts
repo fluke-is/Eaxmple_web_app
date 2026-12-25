@@ -7,7 +7,7 @@ import { one, pool, rows, tx, type Db } from './db.js';
 import { HttpError, notFound } from './errors.js';
 
 type Attempt = {
-  id: string; mode: 'practice' | 'simulation'; title_th: string; exam_id: number | null; exam_slug: string | null; topic_slug: string | null;
+  id: string; mode: 'practice' | 'simulation'; title_th: string; exam_id: number | null; exam_slug: string | null; topic_slugs: string[];
   min_questions: number; max_questions: number; pass_score: number | null; max_score: number | null;
   adaptive: boolean; allow_back: boolean; thai_help: boolean;
   started_at: Date; expires_at: Date | null; finished_at: Date | null; score: number | null; passed: boolean | null;
@@ -36,8 +36,7 @@ const sameSet = (a: string[], b: string[]) => a.length === b.length && a.every((
 
 // ---------- อ่านรอบทำข้อสอบ ----------
 
-const ATTEMPT_SQL = `SELECT a.*, e.slug AS exam_slug, t.slug AS topic_slug FROM attempts a
-  LEFT JOIN exams e ON e.id = a.exam_id LEFT JOIN topics t ON t.id = a.topic_id`;
+const ATTEMPT_SQL = `SELECT a.*, e.slug AS exam_slug FROM attempts a LEFT JOIN exams e ON e.id = a.exam_id`;
 
 /** ล็อกแถวไว้ตลอด transaction การกดซ้ำหรือเปิดสองแท็บจึงเรียงคิวกัน */
 async function lockAttempt(db: Db, id: string, res: Response): Promise<Attempt> {
@@ -108,7 +107,7 @@ function attemptView(a: Attempt, items: Item[]) {
     }
   }
   return {
-    id: a.id, mode: a.mode, title_th: a.title_th, exam: a.exam_slug, topic: a.topic_slug,
+    id: a.id, mode: a.mode, title_th: a.title_th, exam: a.exam_slug, topics: a.topic_slugs,
     adaptive: a.adaptive, allow_back: a.allow_back, thai_help: a.thai_help,
     min_questions: a.min_questions, max_questions: a.max_questions,
     started_at: a.started_at, finished_at: a.finished_at,
@@ -158,15 +157,19 @@ const expired = (a: Attempt) => a.finished_at === null && a.expires_at !== null 
 
 // ---------- เริ่มรอบ ----------
 
+const MAX_PRACTICE = 500;
+const topicSlugs = z.array(z.string().max(100)).min(1).max(100);
+const filter = z.enum(['all', 'new', 'wrong']).default('all');
+
 const startBody = z.discriminatedUnion('mode', [
   z.object({
     mode: z.literal('practice'),
-    topic: z.string().optional(),
+    topics: topicSlugs.optional(),
     lesson: z.string().optional(),
-    count: z.number().int().min(1).max(200).default(10),
+    count: z.number().int().min(1).max(MAX_PRACTICE).default(10),
     difficulty: z.union([z.literal(1), z.literal(2), z.literal(3)]).nullish(),
-    filter: z.enum(['all', 'new', 'wrong']).default('all'),
-  }).refine((b) => Boolean(b.topic) !== Boolean(b.lesson), 'เลือกหัวข้อหรือบทเรียนอย่างใดอย่างหนึ่ง'),
+    filter,
+  }).refine((b) => Boolean(b.topics) !== Boolean(b.lesson), 'เลือกหัวข้อหรือบทเรียนอย่างใดอย่างหนึ่ง'),
   z.object({ mode: z.literal('simulation'), exam: z.string(), thai_help: z.boolean().default(false) }),
 ]);
 
@@ -180,30 +183,45 @@ async function addItems(db: Db, attemptId: string, fromSeq: number, questions: (
 
 const KEYS_SQL = `ARRAY(SELECT c->>'key' FROM jsonb_array_elements(q.choices) c)`;
 
-async function startPractice(res: Response, body: Extract<z.infer<typeof startBody>, { mode: 'practice' }>): Promise<string> {
-  const scope = body.topic
-    ? await one<{ id: number; title_th: string }>(pool, 'SELECT id, title_th FROM topics WHERE slug = $1 AND published', [body.topic])
-    : await one<{ id: number; title_th: string }>(pool, 'SELECT id, title_th FROM lessons WHERE slug = $1 AND published', [body.lesson]);
-  if (!scope) throw notFound(body.topic ? 'หัวข้อนี้' : 'บทเรียนนี้');
+// คำตอบครั้งล่าสุดของผู้เรียน ($1) ต่อโจทย์แต่ละข้อ
+const LATEST_SQL = `SELECT DISTINCT ON (i.question_id) i.question_id, i.correct
+  FROM attempts a JOIN attempt_items i ON i.attempt_id = a.id
+  WHERE a.learner_id = $1 AND i.answered_at IS NOT NULL ORDER BY i.question_id, i.answered_at DESC`;
 
+/** โจทย์ที่ตรงเงื่อนไข: $1 ผู้เรียน, $2 หัวข้อ (รวมหัวข้อย่อย), $3 บทเรียน, $4 ความยาก, $5 ตัวกรอง */
+const PRACTICE_SQL = `FROM questions q LEFT JOIN (${LATEST_SQL}) last ON last.question_id = q.id
+  WHERE q.published
+    AND ($2::bigint[] IS NULL OR q.id IN (SELECT qt.question_id FROM question_topics qt
+      WHERE qt.topic_id IN (SELECT s FROM unnest($2::bigint[]) r, topic_subtree(r) s)))
+    AND ($3::bigint IS NULL OR q.id IN (SELECT question_id FROM lesson_questions WHERE lesson_id = $3))
+    AND ($4::int IS NULL OR q.difficulty = $4)
+    AND CASE $5 WHEN 'new' THEN last.correct IS NULL WHEN 'wrong' THEN last.correct = false ELSE true END`;
+
+type Scope = { id: number; slug: string; title_th: string };
+
+async function findTopics(slugs: string[]): Promise<Scope[]> {
+  const wanted = [...new Set(slugs)];
+  const found = await rows<Scope>(pool, 'SELECT id, slug, title_th FROM topics WHERE slug = ANY($1) AND published ORDER BY position, id', [wanted]);
+  if (found.length !== wanted.length) throw notFound('หัวข้อที่เลือก');
+  return found;
+}
+
+const practiceTitle = (t: Scope[]) => (t.length <= 2 ? t.map((x) => x.title_th).join(' และ ') : `${t[0]!.title_th} และอีก ${t.length - 1} หัวข้อ`);
+
+async function startPractice(res: Response, body: Extract<z.infer<typeof startBody>, { mode: 'practice' }>): Promise<string> {
+  const topics = body.topics ? await findTopics(body.topics) : [];
+  const lesson = body.lesson ? await one<Scope>(pool, 'SELECT id, slug, title_th FROM lessons WHERE slug = $1 AND published', [body.lesson]) : undefined;
+  if (body.lesson && !lesson) throw notFound('บทเรียนนี้');
+
+  // ผลแยกตามหัวข้อ: เลือกหัวข้อเดียวแยกตามหัวข้อย่อย เลือกหลายหัวข้อแยกตามหัวข้อที่เลือก
   const picked = await rows<{ id: number; keys: string[]; domain: number | null }>(
     pool,
     `SELECT q.id, ${KEYS_SQL} AS keys,
-       ${body.topic
-         ? `(SELECT c.id FROM topics c WHERE c.parent_id = $1 AND EXISTS (SELECT 1 FROM question_topics x WHERE x.question_id = q.id
-              AND x.topic_id IN (SELECT topic_subtree(c.id))) ORDER BY c.position, c.id LIMIT 1)`
-         : 'NULL::bigint'} AS domain
-     FROM questions q
-     LEFT JOIN LATERAL (SELECT i.correct FROM attempt_items i JOIN attempts a ON a.id = i.attempt_id
-       WHERE a.learner_id = $2 AND i.question_id = q.id AND i.correct IS NOT NULL ORDER BY i.answered_at DESC LIMIT 1) last ON true
-     WHERE q.published
-       AND ${body.topic
-         ? 'EXISTS (SELECT 1 FROM question_topics qt WHERE qt.question_id = q.id AND qt.topic_id IN (SELECT topic_subtree($1)))'
-         : 'EXISTS (SELECT 1 FROM lesson_questions lq WHERE lq.question_id = q.id AND lq.lesson_id = $1)'}
-       AND ($3::int IS NULL OR q.difficulty = $3)
-       AND CASE $4 WHEN 'new' THEN last.correct IS NULL WHEN 'wrong' THEN last.correct = false ELSE true END
-     ORDER BY random() LIMIT $5`,
-    [scope.id, currentLearner(res)?.id ?? null, body.difficulty ?? null, body.filter, body.lesson ? 200 : body.count],
+       (SELECT c.id FROM topics c WHERE CASE WHEN cardinality($2::bigint[]) = 1 THEN c.parent_id = ANY($2) ELSE c.id = ANY($2) END
+          AND EXISTS (SELECT 1 FROM question_topics x WHERE x.question_id = q.id AND x.topic_id IN (SELECT topic_subtree(c.id)))
+          ORDER BY c.position, c.id LIMIT 1) AS domain
+     ${PRACTICE_SQL} ORDER BY random() LIMIT $6`,
+    [currentLearner(res)?.id ?? null, lesson ? null : topics.map((t) => t.id), lesson?.id ?? null, body.difficulty ?? null, body.filter, lesson ? MAX_PRACTICE : body.count],
   );
   if (!picked.length) {
     throw new HttpError(409, {
@@ -216,8 +234,8 @@ async function startPractice(res: Response, body: Extract<z.infer<typeof startBo
   return tx(async (db) => {
     const a = await one<{ id: string }>(
       db,
-      `INSERT INTO attempts (learner_id, mode, title_th, topic_id, min_questions, max_questions) VALUES ($1, 'practice', $2, $3, $4, $4) RETURNING id`,
-      [learner.id, scope.title_th, body.topic ? scope.id : null, picked.length],
+      `INSERT INTO attempts (learner_id, mode, title_th, topic_id, topic_slugs, min_questions, max_questions) VALUES ($1, 'practice', $2, $3, $4, $5, $5) RETURNING id`,
+      [learner.id, lesson?.title_th ?? practiceTitle(topics), topics.length === 1 ? topics[0]!.id : null, topics.map((t) => t.slug), picked.length],
     );
     await addItems(db, a!.id, 1, picked);
     return a!.id;
@@ -293,6 +311,38 @@ attemptsRouter.post('/attempts', async (req, res) => {
   const body = startBody.parse(req.body);
   const id = body.mode === 'practice' ? await startPractice(res, body) : await startSimulation(res, body);
   res.status(201).json({ id });
+});
+
+const listParam = z.preprocess((v) => (typeof v === 'string' ? v.split(',') : v), topicSlugs);
+const countQuery = z.object({ topics: listParam, difficulty: z.coerce.number().int().min(1).max(3).optional(), filter });
+
+/** จำนวนข้อที่จะได้จากตัวเลือกนี้ ข้อที่อยู่หลายหัวข้อนับครั้งเดียว */
+attemptsRouter.get('/practice/count', async (req, res) => {
+  const q = countQuery.parse(req.query);
+  const topics = await findTopics(q.topics);
+  const found = await one<{ count: number }>(pool, `SELECT count(*) AS count ${PRACTICE_SQL}`, [
+    currentLearner(res)?.id ?? null, topics.map((t) => t.id), null, q.difficulty ?? null, q.filter,
+  ]);
+  res.json(found);
+});
+
+/** ความคืบหน้าต่อหัวข้อ นับจากคำตอบล่าสุดของแต่ละข้อ */
+attemptsRouter.get('/practice/progress', async (_req, res) => {
+  const learner = currentLearner(res);
+  if (!learner) {
+    res.json({});
+    return;
+  }
+  const list = await rows<{ slug: string; tried: number; correct: number }>(
+    pool,
+    `WITH last AS (${LATEST_SQL})
+     SELECT t.slug, count(DISTINCT q.id) AS tried, count(DISTINCT q.id) FILTER (WHERE last.correct) AS correct
+     FROM topics t JOIN question_topics qt ON qt.topic_id IN (SELECT topic_subtree(t.id))
+     JOIN questions q ON q.id = qt.question_id AND q.published JOIN last ON last.question_id = q.id
+     WHERE t.published GROUP BY t.id`,
+    [learner.id],
+  );
+  res.json(Object.fromEntries(list.map(({ slug, ...p }) => [slug, p])));
 });
 
 attemptsRouter.get('/attempts', async (_req, res) => {

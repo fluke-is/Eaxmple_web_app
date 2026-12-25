@@ -23,6 +23,7 @@ export function TopicRow({ topic, heading: H = 'h3' }: { topic: TopicNode; headi
           {countText(topic)}
           {topic.done_count > 0 && <span className="text-good"> เรียนจบแล้ว {topic.done_count} บท</span>}
         </p>
+        {topic.question_count > 0 && <Link className="link inline-block py-2" href={`/practice?topic=${topic.slug}`}>ฝึกโจทย์โมดูลนี้<span className="sr-only"> {topic.title_th}</span></Link>}
         {topic.children.length > 0 && (
           <ul className="mt-3 flex flex-wrap gap-2">
             {topic.children.map((c) => (

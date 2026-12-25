@@ -42,6 +42,7 @@ export function Result({ attempt: a }: { attempt: Attempt }) {
                 <li key={d.slug}>
                   <p className="flex flex-wrap justify-between gap-x-4"><Link className="hover:underline" href={`/topics/${d.slug}`}>{d.title_th}</Link><span>{d.correct}/{d.total} ข้อ ({p}%)</span></p>
                   <span className="wire wire-2 mt-1 flex h-2.5 overflow-hidden" aria-hidden><span data-on className="wire wire-2 rounded-none" style={{ width: `${p}%` }} /></span>
+                  <Link className="link inline-block py-2" href={`/practice?topic=${d.slug}`}>ฝึกเฉพาะโมดูลนี้<span className="sr-only"> {d.title_th}</span></Link>
                 </li>
               );
             })}
@@ -52,7 +53,7 @@ export function Result({ attempt: a }: { attempt: Attempt }) {
         </section>
       )}
       <div className="mt-8 flex flex-wrap gap-3">
-        <Link className="btn btn-main" href={a.exam ? `/exams/${a.exam}` : a.topic ? `/practice?topic=${a.topic}` : '/practice'}>{a.exam ? 'สอบอีกรอบ' : 'ฝึกอีกรอบ'}</Link>
+        <Link className="btn btn-main" href={a.exam ? `/exams/${a.exam}` : `/practice${a.topics.length ? `?${a.topics.map((t) => `topic=${t}`).join('&')}` : ''}`}>{a.exam ? 'สอบอีกรอบ' : 'ฝึกอีกรอบ'}</Link>
         <Link className="btn" href="/history">ดูผลทั้งหมด</Link>
       </div>
 

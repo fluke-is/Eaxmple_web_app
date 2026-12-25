@@ -42,7 +42,7 @@ describe('เนื้อหา', () => {
 describe('โหมดฝึก', () => {
   it('ไม่ส่งเฉลยก่อนตอบ และส่งเฉลยพร้อมคำอธิบายหลังตอบ', async () => {
     const a = agent();
-    const id = await start(a, { mode: 'practice', topic: 'd2', count: 5 });
+    const id = await start(a, { mode: 'practice', topics: ['d2'], count: 5 });
     const before = await a.get(`/api/attempts/${id}`);
     expect(before.body.items).toHaveLength(5);
     expect(before.text).not.toMatch(/ลับ|"answer"/);
@@ -56,7 +56,7 @@ describe('โหมดฝึก', () => {
   it('ข้อหลายคำตอบต้องถูกครบ', async () => {
     const a = agent();
     for (const [response, correct] of [[['A'], false], [['C', 'A'], true]] as const) {
-      const id = await start(a, { mode: 'practice', topic: 'network', count: 50 });
+      const id = await start(a, { mode: 'practice', topics: ['network'], count: 50 });
       const seq = (await get(a, id)).items.find((i: { question: { type: string } }) => i.question.type === 'multiple').seq;
       const { body } = await answer(a, id, seq, [...response]);
       expect(body.items[seq - 1].reveal.correct).toBe(correct);
@@ -67,10 +67,54 @@ describe('โหมดฝึก', () => {
     const id = await start(a, { mode: 'practice', lesson: 'shared' });
     await answer(a, id, 1, ['B']);
     await answer(a, id, 2, ['A']);
-    const wrong = await start(a, { mode: 'practice', topic: 'd1', count: 50, filter: 'wrong' });
+    const wrong = await start(a, { mode: 'practice', topics: ['d1'], count: 50, filter: 'wrong' });
     expect((await get(a, wrong)).items).toHaveLength(1);
-    const fresh = await start(a, { mode: 'practice', topic: 'd1', count: 50, filter: 'new' });
+    const fresh = await start(a, { mode: 'practice', topics: ['d1'], count: 50, filter: 'new' });
     expect((await get(a, fresh)).items).toHaveLength(18);
+  });
+});
+
+describe('ฝึกเฉพาะโมดูล', () => {
+  const codes = async (a: Agent, id: string) => {
+    const { body } = await a.post(`/api/attempts/${id}/finish`).send({});
+    return body.items.map((i: { reveal: { code: string } }) => i.reveal.code) as string[];
+  };
+  const answerAll = async (a: Agent, id: string) => {
+    for (const i of (await get(a, id)).items) await answer(a, id, i.seq, i.question.type === 'single' ? ['A'] : ['A', 'C']);
+  };
+  it('ได้เฉพาะโจทย์ของโมดูลที่เลือก', async () => {
+    const a = agent();
+    const id = await start(a, { mode: 'practice', topics: ['d2'], count: 500 });
+    await answerAll(a, id);
+    const got = await codes(a, id);
+    expect(got).toHaveLength(20);
+    expect(got.every((c) => c.startsWith('p'))).toBe(true);
+  });
+  it('เลือกหลายโมดูลแล้วข้อที่ใช้ร่วมกันไม่ซ้ำ และผลแยกตามโมดูลที่เลือก', async () => {
+    const a = agent();
+    const count = await a.get('/api/practice/count?topics=d1,network');
+    const id = await start(a, { mode: 'practice', topics: ['d1', 'network'], count: 500 });
+    await answerAll(a, id);
+    const view = await get(a, id);
+    expect(view.topics.sort()).toEqual(['d1', 'network']);
+    const { body } = await a.post(`/api/attempts/${id}/finish`).send({});
+    expect(new Set(await codes(a, id)).size).toBe(21);
+    expect(count.body).toEqual({ count: 21 });
+    expect(body.result.domains.reduce((n: number, d: { total: number }) => n + d.total, 0)).toBe(21);
+  });
+  it('ความคืบหน้านับจากคำตอบล่าสุด และจำนวนข้อตรงกับตัวกรอง', async () => {
+    const a = agent();
+    const id = await start(a, { mode: 'practice', lesson: 'shared' });
+    await answer(a, id, 1, ['A']);
+    await answer(a, id, 2, ['B']);
+    expect((await a.get('/api/practice/progress')).body).toMatchObject({ d1: { tried: 2, correct: 1 }, root: { tried: 2, correct: 1 } });
+    expect((await a.get('/api/practice/count?topics=d1&filter=wrong')).body).toEqual({ count: 1 });
+    expect((await a.get('/api/practice/count?topics=d1&filter=new')).body).toEqual({ count: 18 });
+    expect((await agent().get('/api/practice/progress')).body).toEqual({});
+  });
+  it('ไม่รับหัวข้อที่ไม่มีหรือไม่ได้เลือกอะไร', async () => {
+    await agent().post('/api/attempts').send({ mode: 'practice', topics: ['d1', 'nowhere'] }).expect(404);
+    await agent().post('/api/attempts').send({ mode: 'practice', topics: [] }).expect(400);
   });
 });
 
@@ -145,20 +189,20 @@ describe('บัญชีและสิทธิ์', () => {
   it('คนอื่นเปิดหรือตอบรอบของเราไม่ได้', async () => {
     const mine = agent();
     const other = agent();
-    const id = await start(mine, { mode: 'practice', topic: 'd1' });
-    await start(other, { mode: 'practice', topic: 'd1' });
+    const id = await start(mine, { mode: 'practice', topics: ['d1'] });
+    await start(other, { mode: 'practice', topics: ['d1'] });
     await other.get(`/api/attempts/${id}`).expect(404);
     await answer(other, id, 1, ['A']).expect(404);
     await request(app).get(`/api/attempts/${id}`).expect(404);
   });
   it('สมัครแล้วประวัติเดิมอยู่ครบ และเข้าจากเครื่องอื่นแล้วประวัติรวมกัน', async () => {
     const a = agent();
-    await start(a, { mode: 'practice', topic: 'd1' });
+    await start(a, { mode: 'practice', topics: ['d1'] });
     await a.post('/api/auth/register').send(account).expect(201);
     expect((await a.get('/api/attempts')).body).toHaveLength(1);
 
     const b = agent();
-    await start(b, { mode: 'practice', topic: 'd2' });
+    await start(b, { mode: 'practice', topics: ['d2'] });
     await b.post('/api/auth/login').send({ ...account, password: 'wrong-password' }).expect(401);
     await b.post('/api/auth/login').send(account).expect(200);
     expect((await b.get('/api/attempts')).body).toHaveLength(2);
